@@ -4,6 +4,20 @@
  * Decodes SEGA's KPC tile-based image format into RGBA pixel data.
  * Supports 4bpp and 8bpp tiles with palette, tilemap flipping,
  * and auto-cropping to non-transparent content.
+ *
+ * The header fields are read the way the ROM's parser reads them (arm9
+ * 0x0200598c; sgst-explo img-extractor-tools/IMAGE_FORMATS.md has the full
+ * header):
+ *   0x0A: bit 0 set = the map block is LZ10-compressed
+ *   0x0B: bit 0 set = the tile block is LZ10-compressed
+ *   0x0C: map width in tiles (u16)
+ *   0x0E: map height in tiles (u16)
+ *   0x10: map block size (stored bytes), 0x14: its offset
+ *   0x1D: 0 = 4bpp tiles (32 bytes each), anything else = 8bpp (64 bytes)
+ *   0x5C: tile block size (stored bytes), 0x60: its offset
+ *   0x80: palette size in bytes, 0x84: its offset
+ * The tile depth is not worked out from the block sizes: a tile block can
+ * hold more tiles than the map uses.
  */
 
 import {lz10Decompress} from '@/utils/nfp-unpack';
@@ -21,12 +35,17 @@ export type DecodedImage = {
 // Helpers
 // ============================================================================
 
+/**
+ * Read one block. `compressed` is the block's bit in the header mask; a
+ * stream that does not decode as LZ10 is read as stored bytes.
+ */
 function readBlock(
 	buf: Uint8Array,
 	offset: number,
 	rawSize: number,
+	compressed: boolean,
 ): Uint8Array {
-	if (buf[offset] === 0x10) {
+	if (compressed) {
 		const dec = lz10Decompress(buf, offset);
 		if (dec) return dec;
 	}
@@ -62,23 +81,19 @@ export function decodeKpc(buf: Uint8Array, crop = false): DecodedImage {
 	const palSize = view.getUint32(0x80, true);
 	const palOff = view.getUint32(0x84, true);
 
-	// Read tilemap and tile data — LZ10 compressed or raw
-	const tilemapDec = readBlock(buf, dataStart, tilemapSize);
+	// Read tilemap and tile data — LZ10 compressed or raw, by the header masks
+	const mapCompressed = ((buf[0x0a] ?? 0) & 1) !== 0;
+	const tilesCompressed = ((buf[0x0b] ?? 0) & 1) !== 0;
+	const tilemapDec = readBlock(buf, dataStart, tilemapSize, mapCompressed);
 	const tilemap = new Uint16Array(
 		tilemapDec.buffer,
 		tilemapDec.byteOffset,
 		tilemapDec.length / 2,
 	);
-	const tileDec = readBlock(buf, tileDataOff, tileDataSize);
+	const tileDec = readBlock(buf, tileDataOff, tileDataSize, tilesCompressed);
 
-	// Detect 4bpp vs 8bpp
-	let maxTile = 0;
-	for (let i = 0; i < tilemap.length; i += 1) {
-		const t = (tilemap[i] ?? 0) & 0x3_ff;
-		if (t > maxTile) maxTile = t;
-	}
-	const bpt = maxTile > 0 ? Math.round(tileDec.length / (maxTile + 1)) : 32;
-	const bpp = bpt >= 48 ? 8 : 4;
+	// Tile depth from the header flag
+	const bpp = (buf[0x1d] ?? 0) === 0 ? 4 : 8;
 	const bytesPerTile = bpp === 4 ? 32 : 64;
 
 	// Parse RGB555 palette
