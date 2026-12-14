@@ -7,7 +7,7 @@
     {
         "slug": "duel-menu",
         "title": "DUEL menu",
-        "caption": "The DUEL menu, where you choose DRILLS or TUTORIALS. Its title and both buttons are now in English."
+        "caption": "The DUEL menu, where you choose DUELS or TUTORIALS. Its title and both buttons are now in English."
     },
     {
         "slug": "game-info-menu",
@@ -21,13 +21,13 @@
     },
     {
         "slug": "drill-list",
-        "title": "Drill list",
-        "caption": "Choosing a drill. The DIFFICULTY frame, the Easy, Normal and Hard medallions and the ENEMY LORDS label are now in English."
+        "title": "DUELS list",
+        "caption": "Choosing a stage in DUELS. The DIFFICULTY frame, the Easy, Normal and Hard medallions and the ENEMY LORDS label are now in English."
     },
     {
         "slug": "sage-training",
         "title": "Sage training",
-        "caption": "Your sage trains before a drill. The gauge labels, the training buttons and the EXP counter are now in English."
+        "caption": "Your sage trains before a battle in DUELS. The gauge labels, the training buttons and the EXP counter are now in English."
     },
     {
         "slug": "battle-lineup",

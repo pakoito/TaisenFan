@@ -9,7 +9,7 @@ const WHATS_NEW: readonly string[] = [
 	'Battles: the board, the line-up before a fight, the placement prompts and the labels of the live battle.',
 	'Results and mastery: KILLS, EXP and the score page, the MASTERY screen and all 56 mastery titles.',
 	'The Card Gallery and Deck Building: headers, tabs, sort labels, the Heaven, Earth and Man icons, and all 212 card names of the gallery.',
-	"DUEL's drill list with its EASY, NORMAL and HARD medallions, the sage's training panel, and the CONQUEST map's gold, regions, goals and faction labels.",
+	"The DUELS list with its EASY, NORMAL and HARD medallions, the sage's training panel, and the CONQUEST map's gold, regions, goals and faction labels.",
 ];
 
 export function Home() {
@@ -119,7 +119,7 @@ export function Home() {
 				<div className='mt-6 grid grid-cols-2 gap-6 md:grid-cols-4'>
 					<StatBlock label='Card Gallery' value='212 Card Names' />
 					<StatBlock label='Name & Skill Plates' value='1,416 Plates' />
-					<StatBlock label='DUEL Drill List' value='Easy · Normal · Hard' />
+					<StatBlock label='DUELS List' value='Easy · Normal · Hard' />
 					<StatBlock label='CONQUEST Map' value='Gold · Regions · Goals' />
 				</div>
 			</section>
