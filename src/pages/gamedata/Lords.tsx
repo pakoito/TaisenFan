@@ -11,6 +11,7 @@ import {
 	RARITIES,
 	TRAITS,
 	type Trait,
+	traitLabel,
 	UNIT_TYPES,
 } from '@/types/gamedata';
 import {getFactionLabel} from '@/utils/faction';
@@ -20,7 +21,7 @@ const FACTION_OPTS = FACTIONS.map(f => ({value: f, label: getFactionLabel(f)}));
 const UNIT_OPTS = UNIT_TYPES.map(u => ({value: u, label: u}));
 const RARITY_OPTS = RARITIES.map(r => ({value: r, label: r}));
 const ATTR_OPTS = ATTRIBUTES.map(a => ({value: a, label: a}));
-const TRAIT_OPTS = TRAITS.map(t => ({value: t, label: t}));
+const TRAIT_OPTS = TRAITS.map(t => ({value: t, label: traitLabel(t)}));
 
 // biome-ignore lint/complexity/noExcessiveLinesPerFunction: page component with filter state
 export function Lords() {
@@ -126,7 +127,7 @@ export function Lords() {
 					value={rarity}
 				/>
 				<SelectFilter
-					label='Attr'
+					label='Affinity'
 					onChange={setAttribute}
 					options={ATTR_OPTS}
 					value={attribute}

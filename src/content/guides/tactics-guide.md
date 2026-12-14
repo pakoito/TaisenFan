@@ -95,7 +95,7 @@ Every non-Horse deck needs at least one Spear. Without Spears, enemy Horse will 
 
 **High-POW Spear**
 - Combat anchor - apply pressure while allies support
-- Lead the advance into enemy territory
+- Lead the advance into the enemy's half
 - Siege threat that demands response
 
 **Low-POW Spear**
@@ -295,13 +295,13 @@ Option 2 is often better. You control your revival timing.
 
 ### After Every Match
 
-1. **Why did you win or lose?** (Matchup? Skill difference? Mistakes? Duel luck?)
+1. **Why did you win or lose?** (Matchup? Skill difference? Mistakes? Clash luck?)
 2. **What did your opponent do well?** (Copy their good moves in training)
 3. **What mistakes did you make?** (Fix one thing at a time)
 
 ### Training Methods
 
-- **Copy opponent's good moves** - practice in training mode
+- **Copy opponent's good moves** - practice them in DUEL
 - **Play the opponent's deck** - understand their perspective
 - **Use decks you lose to** - learn their weaknesses firsthand
 
@@ -318,7 +318,7 @@ This is the goal. Every time you think "why did they do that?", you've found som
 ### Control Techniques
 
 - **Touch screen limitations** - you can't physically move multiple cards independently
-- **Link system** - use linking to move groups; essential for coordinated pushes
+- **Linking** - link cards to move groups (CONTROLS in SETTINGS sets how); essential for coordinated pushes
 - **Card angle changes** - difficult mid-movement; use cutscene pauses to reposition
 
 ### Bow Targeting
@@ -328,15 +328,15 @@ This is the goal. Every time you think "why did they do that?", you've found som
 - Small movements don't trigger Run Shot - useful for micro-adjustments
 - Slightly moving (card width ÷3) while firing still shoots at same timing
 
-### Duel Mechanics
+### Clash Mechanics
 
-Duels trigger frequently:
+Clashes trigger frequently:
 - Trigger when unit centers touch (not just overlap)
 - Timing bar moves at a reasonable pace
-- **Prepare for Duels** - high-POW or Valor trait units benefit greatly
-- **Consume Duels early** if your deck is Duel-weak
+- **Prepare for Clashes** - high-POW or Valor trait units benefit greatly
+- **Consume Clashes early** if your deck is Clash-weak
 
-### Lag in WiFi Matches
+### Lag in Wi-Fi Matches
 
 Two types of lag:
 1. **Processing lag** - screen updates slowly but predictably

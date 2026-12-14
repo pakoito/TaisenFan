@@ -1,10 +1,10 @@
 # DUEL Mode S Tier Deck Strategies
 
-This guide covers proven deck archetypes for achieving S-rank in DUEL mode, particularly on Extreme difficulty. These strategies were documented by the Japanese wiki community and exploit AI behavior patterns rather than trying to match the enemy's overwhelming stats.
+This guide covers proven deck archetypes for achieving an S Rank in DUEL mode, particularly on Hard difficulty. These strategies were documented by the Japanese wiki community and exploit AI behavior patterns rather than trying to match the enemy's overwhelming stats.
 
 For stage listings and general DUEL information, see the [DUEL Guide](/guides/duel).
 
-> **Terminology Note:** This guide uses descriptive English terms for readability. In the game's UI: cavalry = Horse, archers = Bow, spearmen = Spear, siege units = Ram. Stats are POW (attack), INT (intelligence), HP (health), MP (morale/skill meter), SPD (speed). Character Skills are called "Skills" and Sage special abilities are called "Abilities."
+> **Terminology Note:** This guide uses the game's English terms. Unit types: Horse, Spear, Bow, Sword and Ram. Stats: POW (attack), INT (intelligence), HP (health), MP (spent on Skills) and SPD (speed). A Lord's special move is a Skill; a Sage's is an Ability.
 
 ---
 
@@ -17,13 +17,13 @@ Understanding how the AI works is essential for exploiting it:
 - **CPU favors single-target Buffs** over Command skills
 - **CPU Rams just march forward** - easy to predict
 - **CPU positions are fixed** - learn where Ambushes hide
-- **CPU triggers Rally** when down to 1 unit and you have 2+ in their territory
+- **CPU triggers Rally** when down to 1 unit and you have 2+ in their half of the field
 
 ---
 
 ## Deck Building Principles
 
-1. **One deck cannot clear all Extreme stages** - accept this and build specialized decks
+1. **One deck cannot clear all Hard stages** - accept this and build specialized decks
 2. **Match affinities** for fast Ability gauge fill
 3. **Bring counters** to specific enemy threats (Deny for Inferno users, speed skills for paralysis)
 4. **Consider siege power** - you need to actually destroy the castle, not just kill units
@@ -34,7 +34,7 @@ Understanding how the AI works is essential for exploiting it:
 
 **Concept:** Protect R Da Qiao while she casts Grand Meteor. Minimize unit deaths while dealing massive castle damage.
 
-**Works best against:** Grand Princess+ (Extreme Stage 19)
+**Works best against:** Grand Princess (Hard Stage 18)
 
 **Core Cards:**
 - R Da Qiao (dancer with Grand Meteor ritual)
@@ -64,7 +64,7 @@ Understanding how the AI works is essential for exploiting it:
 
 **Concept:** Line up high-INT Ambush units to instantly kill low-INT enemies, then siege rush with C Chen Lan.
 
-**Works best against:** Tiger Fool Evil (Extreme Stage 18) - all low-INT brutes
+**Works best against:** Tiger-Demon (Hard Stage 19) - all low-INT brutes
 
 **Core Cards:**
 - 6× High-INT Ambush units (line up on one side)
@@ -88,7 +88,7 @@ Understanding how the AI works is essential for exploiting it:
 
 **Concept:** The AI prioritizes killing dancers above all else. Use Field Dance as bait while Spear Flash shreds anyone who approaches.
 
-**Works best against:** Grand General (Extreme Stage 8), Extreme Healing Maidens (Extreme Stage 13)
+**Works best against:** Grand General (Hard Stage 8), Heal Princess+ (Hard Stage 13)
 
 **Core Cards:**
 - C Lady Mi (Field Dance)
@@ -116,7 +116,7 @@ Understanding how the AI works is essential for exploiting it:
 
 **Concept:** Activate Spear Flash at battle start and steamroll with high-POW spears.
 
-**Works best against:** Wei Emperor (Extreme Stage 16), Shu Emperor (Extreme Stage 20)
+**Works best against:** Wei Emperor (Hard Stage 16), Shu Emperor (Hard Stage 20)
 
 **Core Cards:**
 - Multiple high-POW Spear units (all same affinity)
@@ -131,7 +131,7 @@ Understanding how the AI works is essential for exploiting it:
 4. Even the 18-cost Shu Emperor army melts to this
 5. Often achieves 40,000+ points due to speed and no losses
 
-**Note:** Struggles against "Famous Wu Generals" (Extreme Stage 15) due to multiple high-POW bows.
+**Note:** Struggles against "Wu Generals" (Hard Stage 14) due to multiple high-POW bows.
 
 ---
 
@@ -139,7 +139,7 @@ Understanding how the AI works is essential for exploiting it:
 
 **Concept:** Skip dangerous Ambush-heavy stages by using UC Huang Yueying's siege rush with Chain Device to ignore hidden enemies.
 
-**Works best against:** Sleeping Dragon and Phoenix (Extreme Stage 3), Sima Yi Couple (Extreme Stage 2)
+**Works best against:** Dragon-Phoenix (Hard Stage 2), Sima Yi Couple (Hard Stage 3)
 
 **Problem:** Stages like "Sleeping Dragon and Phoenix" have SR Zhuge Liang, R Pang Tong, R Xu Shu - three deadly Ambush units. Triggering them means death.
 
@@ -153,8 +153,8 @@ Understanding how the AI works is essential for exploiting it:
 **Sage:** Li Ru (Link Force - wider range than Iron Chain)
 
 **Strategy:**
-1. Never enter enemy territory with anyone except Huang Yueying
-2. Fight only visible enemies near your territory (kill or chase off)
+1. Never enter the enemy's half with anyone except Huang Yueying
+2. Fight only visible enemies near your own half (kill or chase off)
 3. At MP ~3.5, deploy Huang Yueying from castle toward far side
 4. At MP 4, use Yellow Accel (3× speed)
 5. As Huang Yueying passes center, activate Link Force on visible enemies
@@ -169,7 +169,7 @@ Understanding how the AI works is essential for exploiting it:
 
 **Concept:** Mi Heng's Deception reduces enemy INT by 7 inside its Formation zone. Combined with your Ambush units, enemies die instantly when they step on you.
 
-**Works best against:** Western Heroes (Extreme Stage 1), Jing Province Assault (Extreme Stage 4), Wu Emperor (Extreme Stage 6), Unrivaled (Extreme Stage 9), Four Fierce (Extreme Stage 12), Five Tiger Generals (Extreme Stage 14)
+**Works best against:** Western Heroes (Hard Stage 1), Jing Rush Army (Hard Stage 4), Wu Emperor (Hard Stage 7), Unrivaled Army (Hard Stage 9), 4 Fierce Lords (Hard Stage 12), Five Tigers (Hard Stage 15)
 
 **Core Cards:**
 - Multiple Earth affinity Ambush units
@@ -203,7 +203,7 @@ Understanding how the AI works is essential for exploiting it:
 
 **Concept:** When Opening Rush lacks firepower, add Rally Elite to push total team POW to 43.
 
-**Works best against:** Siege Camp (Extreme Stage 5), Nation-Toppling Maidens (Extreme Stage 10), Three Generations (Extreme Stage 11), Famous Wu Generals (Extreme Stage 15)
+**Works best against:** Siege Camp Army (Hard Stage 5), Sun Dynasty (Hard Stage 10), Ruinous Lady (Hard Stage 11), Wu Generals (Hard Stage 14)
 
 **Core Cards:**
 - UC Yan Yan or UC Guan Ping
@@ -230,7 +230,7 @@ Understanding how the AI works is essential for exploiting it:
 
 **Concept:** A simpler version of Elite Opening using the "36 Formula" - rush the enemy at battle start before they can react.
 
-**Works best against:** Most Normal and Hard stages, some Extreme stages with weaker compositions
+**Works best against:** Most Easy and Normal stages, some Hard stages with weaker compositions
 
 **Core Cards:**
 - High-POW units across all types
@@ -243,18 +243,18 @@ Understanding how the AI works is essential for exploiting it:
 3. Overwhelm the enemy before they can use their Skills
 4. Siege immediately after clearing resistance
 
-**Note:** Less reliable on Extreme than specialized strategies, but good for stages without deadly Ambush units or overwhelming cost advantage.
+**Note:** Less reliable on Hard than specialized strategies, but good for stages without deadly Ambush units or overwhelming cost advantage.
 
 ---
 
 ## Scoring Optimization
 
-When aiming for S-rank (30,000+ points):
+When aiming for an S Rank (30,000+ points):
 
 - **Minimize deaths** - losing units hurts your score badly
 - **Maximize enemy deaths** - but don't lose your own units doing it
 - **Speed matters for castle fall bonus** - but only if you're fast
-- **Manage Rally timing** - don't trigger it accidentally by having 2+ units in enemy territory when they're down to 1 unit
+- **Manage Rally timing** - don't trigger it accidentally by having 2+ units in the enemy's half when they're down to 1 unit
 
 ---
 

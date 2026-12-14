@@ -288,10 +288,10 @@ function TutorialsSection() {
 }
 
 /* ------------------------------------------------------------------------ */
-/* Training currency (food / 兵糧)                                          */
+/* EXP (兵糧), spent on Sage Training                                      */
 /* ------------------------------------------------------------------------ */
 
-function FoodSection() {
+function ExpSection() {
 	const {profile, mutate} = useSave();
 	const onChange = useCallback(
 		(e: React.ChangeEvent<HTMLInputElement>) => {
@@ -307,7 +307,7 @@ function FoodSection() {
 		<section className='gold-stroke flex flex-col gap-3 bg-surface-low p-4'>
 			<header>
 				<p className='font-medium font-serif text-gold text-sm uppercase tracking-wider'>
-					Food (兵糧)
+					EXP (兵糧)
 				</p>
 				<p className='text-text-faint text-xs'>{EXPLAINERS.food}</p>
 			</header>
@@ -335,7 +335,7 @@ export function Duel() {
 			<DifficultyUnlocks />
 			<PerStageSection />
 			<TutorialsSection />
-			<FoodSection />
+			<ExpSection />
 		</div>
 	);
 }

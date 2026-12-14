@@ -4,7 +4,7 @@ import {AccordionContent, AccordionTrigger} from '@/components/ui/accordion';
 import {Badge} from '@/components/ui/badge';
 import {useRom} from '@/contexts/useRom';
 import {cn} from '@/lib/utils';
-import type {LordCard} from '@/types/gamedata';
+import {type LordCard, traitLabel} from '@/types/gamedata';
 import {type FactionConfig, getFactionConfig} from '@/utils/faction';
 
 // ============================================================================
@@ -228,7 +228,7 @@ function TraitBadges({traits}: {traits: readonly string[]}) {
 					key={t}
 					variant='ghost'
 				>
-					{t}
+					{traitLabel(t)}
 				</Badge>
 			))}
 		</span>

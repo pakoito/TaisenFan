@@ -1,6 +1,7 @@
 /**
  * Copies guides/*.md from the monorepo root into src/content/guides/,
- * rewriting inter-guide links from `filename.md` to SPA route paths.
+ * rewriting inter-guide links from `filename.md` (or `filename.md#anchor`) to
+ * SPA route paths, keeping the anchor.
  *
  * In CI (standalone repo checkout) the monorepo guides/ folder won't exist.
  * In that case the script exits gracefully — the committed .md files in
@@ -28,18 +29,22 @@ const SLUG_MAP: Record<string, string> = {
 	'tactics-guide': 'tactics',
 };
 
-const LINK_PATTERN = /\[(?<text>[^\]]+)\]\((?<href>[^)]+\.md)\)/gu;
+const LINK_PATTERN =
+	/\[(?<text>[^\]]+)\]\((?<href>[^)#]+\.md)(?<hash>#[^)]*)?\)/gu;
 const MD_SUFFIX = /\.md$/u;
 
 function rewriteLinks(content: string): string {
-	return content.replace(LINK_PATTERN, (_match, text: string, href: string) => {
-		const basename = href.replace(MD_SUFFIX, '');
-		const slug = SLUG_MAP[basename];
-		if (slug) {
-			return `[${text}](/guides/${slug})`;
-		}
-		return _match;
-	});
+	return content.replace(
+		LINK_PATTERN,
+		(_match, text: string, href: string, hash: string | undefined) => {
+			const basename = href.replace(MD_SUFFIX, '');
+			const slug = SLUG_MAP[basename];
+			if (slug) {
+				return `[${text}](/guides/${slug}${hash ?? ''})`;
+			}
+			return _match;
+		},
+	);
 }
 
 // In CI the monorepo guides/ may not exist — skip gracefully

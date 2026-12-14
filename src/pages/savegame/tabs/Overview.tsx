@@ -18,7 +18,7 @@ const PRESET_BUTTONS: PresetButton[] = [
 	{
 		preset: 'fresh',
 		label: 'Vanilla',
-		hint: 'Reset to a brand-new save: nothing unlocked, food 100, no completion records.',
+		hint: 'Reset to a brand-new save: nothing unlocked, EXP 100, no completion records.',
 	},
 	{
 		preset: 'starter',
@@ -28,7 +28,7 @@ const PRESET_BUTTONS: PresetButton[] = [
 	{
 		preset: 'full',
 		label: 'Full',
-		hint: 'Maxed save: every duel S-ranked at 40k, every CONQUEST stage cleared once, every sage at level 20, all titles, all troop colours, full food, every flag on.',
+		hint: 'Maxed save: every DUEL stage cleared with an S Rank at 40k, every CONQUEST stage cleared once, every Sage at level 20, all titles, all Unit Colors, full EXP, every flag on.',
 	},
 ];
 
@@ -83,7 +83,7 @@ export function Overview() {
 			hint: 'CONQUEST chapters in the chapter list (Chapter 1 always is), separate from how often their stages were cleared. Edit on the CONQUEST tab.',
 		},
 		{
-			label: 'Food (兵糧)',
+			label: 'EXP (兵糧)',
 			value: String(profile.stats.food),
 			hint: EXPLAINERS.food,
 		},
@@ -93,7 +93,7 @@ export function Overview() {
 			hint: 'DUEL stages with the CLEARED flag set (Easy 20 + Normal 40 + Hard 20). Not inferred from best score, and separate from a tier being playable. Edit per stage on the DUEL tab.',
 		},
 		{
-			label: 'Troop colours',
+			label: 'Unit Colors',
 			value: `${countColorsUnlocked(profile)} / 9`,
 			hint: EXPLAINERS.troopColors,
 		},

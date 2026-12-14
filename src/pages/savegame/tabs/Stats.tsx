@@ -11,15 +11,15 @@ type MasteryKey = keyof SaveProfile['stats']['mastery'];
 const MASTERY_FIELDS: {key: MasteryKey; label: string; explainer: string}[] = [
 	{
 		key: 'cavalry',
-		label: 'Cavalry charge',
+		label: 'Horse',
 		explainer: EXPLAINERS.masteryCavalry,
 	},
-	{key: 'spear', label: 'Spear thrust', explainer: EXPLAINERS.masterySpear},
-	{key: 'bow', label: 'Bow run-shot', explainer: EXPLAINERS.masteryBow},
+	{key: 'spear', label: 'Spear', explainer: EXPLAINERS.masterySpear},
+	{key: 'bow', label: 'Bow', explainer: EXPLAINERS.masteryBow},
 	{key: 'defeat', label: 'Defeats', explainer: EXPLAINERS.masteryDefeat},
-	{key: 'siege', label: 'Siege damage', explainer: EXPLAINERS.masterySiege},
+	{key: 'siege', label: 'Siege', explainer: EXPLAINERS.masterySiege},
 	{key: 'defense', label: 'Defense', explainer: EXPLAINERS.masteryDefense},
-	{key: 'duel', label: 'Duel wins', explainer: EXPLAINERS.masteryDuel},
+	{key: 'duel', label: 'Clash', explainer: EXPLAINERS.masteryDuel},
 ];
 
 function NumberField({
@@ -127,18 +127,23 @@ const TROOP_COLOR_SWATCHES: {
 		key: 'purple',
 		label: 'Purple',
 		swatch: '#7d3c98',
-		how: 'DUEL Normal all-clear',
+		how: 'All of DUEL Normal cleared',
 	},
-	{key: 'black', label: 'Black', swatch: '#222222', how: '20 online wins'},
+	{key: 'black', label: 'Black', swatch: '#222222', how: '20 Matchmaking wins'},
 	{
 		key: 'yellow',
 		label: 'Yellow',
 		swatch: '#d4ac0d',
-		how: 'DUEL Easy all-clear',
+		how: 'All of DUEL Easy cleared',
 	},
-	{key: 'pink', label: 'Pink', swatch: '#e87ea1', how: '100 online wins'},
-	{key: 'cyan', label: 'Cyan', swatch: '#1ab6c8', how: 'DUEL Hard all-clear'},
-	{key: 'white', label: 'White', swatch: '#f2f2f2', how: '50 online wins'},
+	{key: 'pink', label: 'Pink', swatch: '#e87ea1', how: '100 Matchmaking wins'},
+	{
+		key: 'cyan',
+		label: 'Aqua',
+		swatch: '#1ab6c8',
+		how: 'All of DUEL Hard cleared',
+	},
+	{key: 'white', label: 'White', swatch: '#f2f2f2', how: '50 Matchmaking wins'},
 ];
 
 function TroopColorRow({
@@ -170,7 +175,7 @@ function TroopColorRow({
 				</span>
 			</span>
 			<Switch
-				aria-label={`${entry.label} troop colour`}
+				aria-label={`${entry.label} Unit Color`}
 				checked={profile.troopColors[entry.key]}
 				disabled={entry.base}
 				onCheckedChange={onChange}
@@ -181,7 +186,7 @@ function TroopColorRow({
 
 function TroopColorsSection() {
 	return (
-		<SectionShell hint={EXPLAINERS.troopColors} title='Troop colours (部隊色)'>
+		<SectionShell hint={EXPLAINERS.troopColors} title='Unit Colors (部隊色)'>
 			<div className='grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3'>
 				{TROOP_COLOR_SWATCHES.map(entry => (
 					<TroopColorRow entry={entry} key={entry.key} />
@@ -195,10 +200,10 @@ function WinLossSection() {
 	const {profile, mutate} = useSave();
 	if (!profile) return null;
 	return (
-		<SectionShell hint={EXPLAINERS.winsLosses} title='Win / loss records'>
+		<SectionShell hint={EXPLAINERS.winsLosses} title='Records'>
 			<div className='grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-3 lg:grid-cols-5'>
 				<NumberField
-					label='Offline wins'
+					label='Local wins'
 					max={65_535}
 					onChange={v => {
 						mutate(d => {
@@ -208,7 +213,7 @@ function WinLossSection() {
 					value={profile.stats.offline.wins}
 				/>
 				<NumberField
-					label='Offline losses'
+					label='Local losses'
 					max={65_535}
 					onChange={v => {
 						mutate(d => {
@@ -218,7 +223,7 @@ function WinLossSection() {
 					value={profile.stats.offline.losses}
 				/>
 				<NumberField
-					label='Offline draws'
+					label='Local draws'
 					max={65_535}
 					onChange={v => {
 						mutate(d => {
@@ -229,7 +234,7 @@ function WinLossSection() {
 				/>
 				<NumberField
 					explainer={EXPLAINERS.offlineRank}
-					label='Offline rank'
+					label='Merit'
 					max={99_999}
 					onChange={v => {
 						mutate(d => {
@@ -240,7 +245,7 @@ function WinLossSection() {
 				/>
 				<NumberField
 					explainer={EXPLAINERS.onlineRank}
-					label='Online rank'
+					label='Fame'
 					max={12_000}
 					onChange={v => {
 						mutate(d => {
@@ -286,7 +291,7 @@ function MasteryRow({field}: {field: (typeof MASTERY_FIELDS)[number]}) {
 
 function MasterySection() {
 	return (
-		<SectionShell hint='0-999 per skill.' title='Mastery skills'>
+		<SectionShell hint='0-999 per kind.' title='Mastery'>
 			<div className='grid grid-cols-1 gap-3 md:grid-cols-2'>
 				{MASTERY_FIELDS.map(field => (
 					<MasteryRow field={field} key={field.key} />

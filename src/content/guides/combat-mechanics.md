@@ -74,7 +74,7 @@ All units start battle with **100 HP** (displayed as a full HP bar). When HP rea
 - HP recovers while inside your castle
 - Maximum HP is normally 100
 - Some skills can temporarily raise HP above 100 (up to 200)
-- HP has **no effect** on damage dealt, damage received, skill effects, duel outcomes, or siege damage
+- HP has **no effect** on damage dealt, damage received, skill effects, Clash outcomes, or siege damage
 
 ---
 
@@ -371,9 +371,9 @@ Units with ANY active speed buff exit the castle in ~1.5C instead of the normal 
 
 ---
 
-## Damage Tactics
+## Damage Skills
 
-Damage tactics deal direct HP damage to enemies in range. They scale with the user's INT vs target's INT.
+Damage Skills deal direct HP damage to enemies in range. They scale with the user's INT vs target's INT.
 
 ### Base Formula
 
@@ -383,7 +383,7 @@ Damage = Base × (User INT ÷ Target INT) × Random(0.8~1.2)
 
 **Important:** If target INT is 0, damage calculates as if INT is 1 (no infinite damage).
 
-### Fire Tactics (Base: 50)
+### Fire Skills (Base: 50)
 
 Primarily Wu faction. Most variety of fire skills.
 
@@ -397,7 +397,7 @@ Primarily Wu faction. Most variety of fire skills.
 
 **Not in game:** Flame of Admonition, Final Inferno, Wu Flames (different), Timed Self-Destruct
 
-### Water Tactics (Base: 50)
+### Water Skills (Base: 50)
 
 Primarily Wei faction. All have fixed positioning (no aiming).
 
@@ -408,7 +408,7 @@ Primarily Wei faction. All have fixed positioning (no aiming).
 
 **Not in game:** Water Ploy, Outer Moat Flood, Great River Flood
 
-### Lightning Tactics (Base: 25/35)
+### Lightning Skills (Base: 25/35)
 
 Primarily Shu faction. Hits random targets in range.
 
@@ -416,7 +416,7 @@ Primarily Shu faction. Hits random targets in range.
 |-------|------|----|-------|------|-------|
 | Lightning | C Xiahou Yueji, R Xu Shu, C Lei Bo | 6 | 3 | 25 | Random targeting |
 | Judgment Bolt | DS Guan Yu | 8 | 4 | 25 | Self-centered AoE |
-| Guard Thunder | DS Ma Liang | 8 | 5 | 35 | Own territory only |
+| Guard Thunder | DS Ma Liang | 8 | 5 | 35 | Your own half only |
 
 **Lightning Formula:**
 ```
@@ -427,7 +427,7 @@ Lightning has tighter random variance (0.9~1.1) than fire/water (0.8~1.2).
 
 **Not in game:** Destruction Thunder, Small Lightning, 8 Trigrams Ultimate
 
-### Damage Tactic Comparison
+### Damage Skill Comparison
 
 | Type | Base | Random Range | Positioning |
 |------|------|--------------|-------------|
@@ -540,9 +540,9 @@ Debuff skills last longer against low-INT targets. The game uses four dependency
 
 ---
 
-## Duels
+## Clashes
 
-When two unit centers touch, a Duel may trigger. Duels are button-mashing minigames where both players compete for "Musou bars."
+When two unit centers touch, a Clash may trigger. Clashes are timing minigames where both players compete for "Musou bars."
 
 ### Musou Bar Distribution
 
@@ -571,7 +571,7 @@ Based on POW difference, each side receives a mix of:
 
 ### Valor Trait
 
-Lords with the **Valor** trait convert some of their standard bars into guaranteed Musou bars, improving duel odds beyond what the POW table shows.
+Lords with the **Valor** trait convert some of their standard bars into guaranteed Musou bars, improving Clash odds beyond what the POW table shows.
 
 ---
 

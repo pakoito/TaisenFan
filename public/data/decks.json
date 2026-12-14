@@ -375,7 +375,7 @@
         "skillName": "White Horse",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -390,7 +390,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Earth"
       }
@@ -418,8 +418,8 @@
     "totalInt": 12,
     "traitCounts": {
       "Charm": 1,
-      "Recruit": 1,
-      "Revival": 1
+      "Regen": 1,
+      "Undying": 1
     },
     "attributeCounts": {
       "Heaven": 1,
@@ -459,8 +459,8 @@
         "int": 6,
         "skillName": "Great Wheel",
         "traits": [
-          "Revival",
-          "Barricade"
+          "Undying",
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -502,8 +502,8 @@
     "totalPow": 14,
     "totalInt": 18,
     "traitCounts": {
-      "Revival": 1,
-      "Barricade": 1,
+      "Undying": 1,
+      "Fence": 1,
       "Ambush": 1
     },
     "attributeCounts": {
@@ -545,7 +545,7 @@
         "skillName": "Transform Art",
         "traits": [
           "Ambush",
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -560,7 +560,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -575,7 +575,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Earth"
       },
@@ -590,7 +590,7 @@
         "int": 1,
         "skillName": "Paralyze Arrow",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       }
@@ -601,7 +601,7 @@
     "totalInt": 12,
     "traitCounts": {
       "Ambush": 1,
-      "Revival": 4
+      "Undying": 4
     },
     "attributeCounts": {
       "Heaven": 3,
@@ -783,7 +783,7 @@
         "skillName": "Wei War Order",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -798,7 +798,7 @@
         "int": 6,
         "skillName": "Dispel Ploy",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Earth"
@@ -825,8 +825,8 @@
     "totalInt": 20,
     "traitCounts": {
       "Charm": 2,
-      "Recruit": 1,
-      "Barricade": 1,
+      "Regen": 1,
+      "Fence": 1,
       "Valor": 1
     },
     "attributeCounts": {
@@ -978,7 +978,7 @@
         "skillName": "Summon Support",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -1013,7 +1013,7 @@
     "totalInt": 23,
     "traitCounts": {
       "Valor": 1,
-      "Barricade": 1,
+      "Fence": 1,
       "Ambush": 1
     },
     "attributeCounts": {
@@ -1156,8 +1156,8 @@
         "int": 6,
         "skillName": "Great Wheel",
         "traits": [
-          "Revival",
-          "Barricade"
+          "Undying",
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -1198,8 +1198,8 @@
     "totalInt": 19,
     "traitCounts": {
       "Valor": 2,
-      "Revival": 1,
-      "Barricade": 1,
+      "Undying": 1,
+      "Fence": 1,
       "Ambush": 1
     },
     "attributeCounts": {
@@ -1240,7 +1240,7 @@
         "int": 7,
         "skillName": "Paralyze Arrow",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -1289,7 +1289,7 @@
     "totalPow": 25,
     "totalInt": 17,
     "traitCounts": {
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Earth": 2,
@@ -1329,7 +1329,7 @@
         "int": 4,
         "skillName": "Kamikaze",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -1372,7 +1372,7 @@
         "int": 7,
         "skillName": "Provoke",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -1395,7 +1395,7 @@
     "totalPow": 22,
     "totalInt": 31,
     "traitCounts": {
-      "Recruit": 2,
+      "Regen": 2,
       "Ambush": 1
     },
     "attributeCounts": {
@@ -1450,7 +1450,7 @@
         "int": 7,
         "skillName": "Speed Tactics",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -1465,7 +1465,7 @@
         "int": 6,
         "skillName": "Long Spear",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -1493,7 +1493,7 @@
         "int": 7,
         "skillName": "Wheel Tutor",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       }
@@ -1503,8 +1503,8 @@
     "totalPow": 21,
     "totalInt": 31,
     "traitCounts": {
-      "Recruit": 2,
-      "Barricade": 1
+      "Regen": 2,
+      "Fence": 1
     },
     "attributeCounts": {
       "Man": 3,
@@ -1544,7 +1544,7 @@
         "int": 7,
         "skillName": "Ruin Dance",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Man"
@@ -1573,7 +1573,7 @@
         "int": 3,
         "skillName": "Pure Evil",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -1588,7 +1588,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -1603,7 +1603,7 @@
         "int": 1,
         "skillName": "Paralyze Arrow",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       }
@@ -1613,9 +1613,9 @@
     "totalPow": 19,
     "totalInt": 15,
     "traitCounts": {
-      "Barricade": 2,
+      "Fence": 2,
       "Charm": 1,
-      "Revival": 2
+      "Undying": 2
     },
     "attributeCounts": {
       "Man": 2,
@@ -1673,7 +1673,7 @@
         "traits": [
           "Ambush",
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -1741,7 +1741,7 @@
     "traitCounts": {
       "Ambush": 3,
       "Charm": 2,
-      "Recruit": 1
+      "Regen": 1
     },
     "attributeCounts": {
       "Heaven": 4,
@@ -1811,7 +1811,7 @@
         "int": 8,
         "skillName": "Fury Payback",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Heaven"
@@ -1827,7 +1827,7 @@
         "int": 7,
         "skillName": "One Eye Roar",
         "traits": [
-          "Revival",
+          "Undying",
           "Valor"
         ],
         "attribute": "Earth"
@@ -1855,8 +1855,8 @@
     "traitCounts": {
       "Charm": 2,
       "Ambush": 2,
-      "Barricade": 1,
-      "Revival": 1,
+      "Fence": 1,
+      "Undying": 1,
       "Valor": 1
     },
     "attributeCounts": {
@@ -1897,7 +1897,7 @@
         "int": 4,
         "skillName": "Mass Assault",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -1913,7 +1913,7 @@
         "skillName": "White Horse",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -1941,7 +1941,7 @@
         "int": 1,
         "skillName": "Paralyze Arrow",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -1956,7 +1956,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -1971,7 +1971,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Earth"
       }
@@ -1981,9 +1981,9 @@
     "totalPow": 25,
     "totalInt": 13,
     "traitCounts": {
-      "Recruit": 2,
+      "Regen": 2,
       "Charm": 1,
-      "Revival": 3
+      "Undying": 3
     },
     "attributeCounts": {
       "Earth": 2,
@@ -2039,7 +2039,7 @@
         "int": 4,
         "skillName": "Han Pride",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -2082,7 +2082,7 @@
         "int": 8,
         "skillName": "Wu Flames",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       }
@@ -2093,7 +2093,7 @@
     "totalInt": 23,
     "traitCounts": {
       "Ambush": 1,
-      "Barricade": 2,
+      "Fence": 2,
       "Valor": 1
     },
     "attributeCounts": {
@@ -2180,7 +2180,7 @@
         "int": 8,
         "skillName": "Fury Payback",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Heaven"
@@ -2208,7 +2208,7 @@
     "traitCounts": {
       "Valor": 1,
       "Charm": 5,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Earth": 4,
@@ -2249,7 +2249,7 @@
         "skillName": "Peach Oath",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -2290,7 +2290,7 @@
     "totalInt": 13,
     "traitCounts": {
       "Charm": 1,
-      "Recruit": 1,
+      "Regen": 1,
       "Valor": 2
     },
     "attributeCounts": {
@@ -2331,7 +2331,7 @@
         "int": 8,
         "skillName": "Assassin Toxin",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -2376,7 +2376,7 @@
         "int": 3,
         "skillName": "Pure Evil",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       }
@@ -2386,7 +2386,7 @@
     "totalPow": 19,
     "totalInt": 18,
     "traitCounts": {
-      "Barricade": 2,
+      "Fence": 2,
       "Charm": 1,
       "Valor": 1
     },
@@ -2475,7 +2475,7 @@
         "int": 7,
         "skillName": "Young King Art",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Earth"
@@ -2488,7 +2488,7 @@
     "traitCounts": {
       "Valor": 1,
       "Charm": 4,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Man": 3,
@@ -2530,7 +2530,7 @@
         "traits": [
           "Ambush",
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -2585,7 +2585,7 @@
     "traitCounts": {
       "Ambush": 1,
       "Charm": 1,
-      "Recruit": 1,
+      "Regen": 1,
       "Valor": 2
     },
     "attributeCounts": {
@@ -2626,8 +2626,8 @@
         "int": 9,
         "skillName": "YT Rebellion",
         "traits": [
-          "Barricade",
-          "Recruit"
+          "Fence",
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -2655,7 +2655,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -2670,7 +2670,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Earth"
       }
@@ -2697,9 +2697,9 @@
     "totalPow": 22,
     "totalInt": 14,
     "traitCounts": {
-      "Barricade": 1,
-      "Recruit": 1,
-      "Revival": 2
+      "Fence": 1,
+      "Regen": 1,
+      "Undying": 2
     },
     "attributeCounts": {
       "Heaven": 2,
@@ -2766,7 +2766,7 @@
         "int": 5,
         "skillName": "Great Wheel",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -2806,7 +2806,7 @@
     "totalPow": 26,
     "totalInt": 18,
     "traitCounts": {
-      "Recruit": 1,
+      "Regen": 1,
       "Valor": 2
     },
     "attributeCounts": {
@@ -2878,7 +2878,7 @@
         "int": 8,
         "skillName": "Fury Payback",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Heaven"
@@ -2968,7 +2968,7 @@
     "traitCounts": {
       "Valor": 3,
       "Charm": 8,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Man": 4,
@@ -3052,7 +3052,7 @@
         "int": 8,
         "skillName": "Summon Charger",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -3077,7 +3077,7 @@
     "traitCounts": {
       "Valor": 1,
       "Ambush": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Earth": 5
@@ -3147,7 +3147,7 @@
         "skillName": "Zero Range",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -3162,7 +3162,7 @@
         "int": 7,
         "skillName": "Wheel Tutor",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -3204,7 +3204,7 @@
     "traitCounts": {
       "Charm": 1,
       "Valor": 3,
-      "Barricade": 2,
+      "Fence": 2,
       "Ambush": 1
     },
     "attributeCounts": {
@@ -3466,7 +3466,7 @@
         "int": 7,
         "skillName": "Provoke",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -3496,7 +3496,7 @@
         "int": 7,
         "skillName": "Wheel Tutor",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -3522,9 +3522,9 @@
     "totalInt": 26,
     "traitCounts": {
       "Valor": 2,
-      "Recruit": 1,
+      "Regen": 1,
       "Ambush": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Man": 4,
@@ -3564,7 +3564,7 @@
         "int": 9,
         "skillName": "Paralyze Order",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -3580,7 +3580,7 @@
         "skillName": "Summon Support",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -3610,7 +3610,7 @@
         "int": 2,
         "skillName": "Power Tactics",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       }
@@ -3620,7 +3620,7 @@
     "totalPow": 27,
     "totalInt": 24,
     "traitCounts": {
-      "Barricade": 3,
+      "Fence": 3,
       "Valor": 2
     },
     "attributeCounts": {
@@ -3706,7 +3706,7 @@
         "int": 4,
         "skillName": "Mass Assault",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -3734,7 +3734,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Earth"
       }
@@ -3746,8 +3746,8 @@
     "traitCounts": {
       "Ambush": 2,
       "Valor": 1,
-      "Recruit": 1,
-      "Revival": 1
+      "Regen": 1,
+      "Undying": 1
     },
     "attributeCounts": {
       "Heaven": 2,
@@ -3842,7 +3842,7 @@
         "int": 2,
         "skillName": "Power Tactics",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       }
@@ -3853,7 +3853,7 @@
     "totalInt": 19,
     "traitCounts": {
       "Valor": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Earth": 2,
@@ -3893,7 +3893,7 @@
         "int": 7,
         "skillName": "Provoke",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -3908,7 +3908,7 @@
         "int": 6,
         "skillName": "Long Spear",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -3924,7 +3924,7 @@
         "skillName": "Wild Shots",
         "traits": [
           "Valor",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -3939,8 +3939,8 @@
         "int": 8,
         "skillName": "Great Flood",
         "traits": [
-          "Barricade",
-          "Recruit"
+          "Fence",
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -3955,7 +3955,7 @@
         "int": 4,
         "skillName": "Kamikaze",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       }
@@ -3965,9 +3965,9 @@
     "totalPow": 30,
     "totalInt": 28,
     "traitCounts": {
-      "Recruit": 5,
+      "Regen": 5,
       "Valor": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Man": 2,
@@ -4022,7 +4022,7 @@
         "int": 8,
         "skillName": "Fury Payback",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Heaven"
@@ -4073,7 +4073,7 @@
     "totalInt": 24,
     "traitCounts": {
       "Charm": 2,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Earth": 2,
@@ -4113,7 +4113,7 @@
         "int": 7,
         "skillName": "One Eye Roar",
         "traits": [
-          "Revival",
+          "Undying",
           "Valor"
         ],
         "attribute": "Earth"
@@ -4130,7 +4130,7 @@
         "skillName": "Wild Shots",
         "traits": [
           "Valor",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -4168,9 +4168,9 @@
     "totalPow": 25,
     "totalInt": 26,
     "traitCounts": {
-      "Revival": 1,
+      "Undying": 1,
       "Valor": 3,
-      "Recruit": 1
+      "Regen": 1
     },
     "attributeCounts": {
       "Earth": 3,
@@ -4241,7 +4241,7 @@
         "int": 8,
         "skillName": "Wu Flames",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -4294,7 +4294,7 @@
     "traitCounts": {
       "Ambush": 2,
       "Charm": 2,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Man": 2,
@@ -4335,7 +4335,7 @@
         "int": 7,
         "skillName": "Ruin Counsel",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -4389,7 +4389,7 @@
     "totalPow": 29,
     "totalInt": 11,
     "traitCounts": {
-      "Barricade": 1,
+      "Fence": 1,
       "Valor": 2,
       "FlyingGeneral": 1
     },
@@ -4460,7 +4460,7 @@
         "skillName": "Transform Art",
         "traits": [
           "Ambush",
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -4488,7 +4488,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Earth"
       },
@@ -4503,7 +4503,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -4518,7 +4518,7 @@
         "int": 8,
         "skillName": "Assassin Toxin",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       }
@@ -4530,8 +4530,8 @@
     "traitCounts": {
       "Charm": 1,
       "Ambush": 1,
-      "Revival": 3,
-      "Barricade": 1
+      "Undying": 3,
+      "Fence": 1
     },
     "attributeCounts": {
       "Earth": 3,
@@ -4586,7 +4586,7 @@
         "skillName": "Zero Range",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -4631,8 +4631,8 @@
         "int": 6,
         "skillName": "Great Wheel",
         "traits": [
-          "Revival",
-          "Barricade"
+          "Undying",
+          "Fence"
         ],
         "attribute": "Heaven"
       }
@@ -4643,9 +4643,9 @@
     "totalInt": 24,
     "traitCounts": {
       "Valor": 2,
-      "Barricade": 2,
+      "Fence": 2,
       "Ambush": 1,
-      "Revival": 1
+      "Undying": 1
     },
     "attributeCounts": {
       "Heaven": 2,
@@ -4848,7 +4848,7 @@
         "int": 6,
         "skillName": "Far Bow",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       }
@@ -4861,7 +4861,7 @@
       "Valor": 1,
       "Charm": 2,
       "Ambush": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Man": 4
@@ -4900,7 +4900,7 @@
         "int": 6,
         "skillName": "Outnumber Dance",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Heaven"
@@ -4916,7 +4916,7 @@
         "int": 7,
         "skillName": "One Eye Roar",
         "traits": [
-          "Revival",
+          "Undying",
           "Valor"
         ],
         "attribute": "Earth"
@@ -4933,7 +4933,7 @@
         "skillName": "Flash Strength",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -4956,9 +4956,9 @@
     "totalPow": 26,
     "totalInt": 20,
     "traitCounts": {
-      "Barricade": 2,
+      "Fence": 2,
       "Charm": 1,
-      "Revival": 1,
+      "Undying": 1,
       "Valor": 2
     },
     "attributeCounts": {
@@ -5107,7 +5107,7 @@
         "skillName": "Aged Valor",
         "traits": [
           "Valor",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -5150,7 +5150,7 @@
         "int": 5,
         "skillName": "Great Wheel",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -5177,7 +5177,7 @@
     "totalInt": 26,
     "traitCounts": {
       "Valor": 3,
-      "Recruit": 2,
+      "Regen": 2,
       "Charm": 1
     },
     "attributeCounts": {
@@ -5247,7 +5247,7 @@
         "int": 7,
         "skillName": "Horse Unity",
         "traits": [
-          "Revival",
+          "Undying",
           "Valor",
           "Charm"
         ],
@@ -5264,8 +5264,8 @@
         "int": 6,
         "skillName": "Great Wheel",
         "traits": [
-          "Revival",
-          "Barricade"
+          "Undying",
+          "Fence"
         ],
         "attribute": "Heaven"
       }
@@ -5277,9 +5277,9 @@
     "traitCounts": {
       "Valor": 2,
       "FlyingGeneral": 1,
-      "Revival": 2,
+      "Undying": 2,
       "Charm": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Man": 2,
@@ -5350,7 +5350,7 @@
         "skillName": "Zero Range",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -5391,7 +5391,7 @@
       "Charm": 1,
       "Ambush": 1,
       "Valor": 2,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Heaven": 3,
@@ -5502,7 +5502,7 @@
         "int": 4,
         "skillName": "Kamikaze",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       }
@@ -5515,7 +5515,7 @@
       "Charm": 1,
       "Valor": 1,
       "Ambush": 1,
-      "Recruit": 1
+      "Regen": 1
     },
     "attributeCounts": {
       "Man": 2,
@@ -5617,7 +5617,7 @@
         "int": 7,
         "skillName": "Provoke",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       }
@@ -5630,7 +5630,7 @@
       "Ambush": 1,
       "Charm": 2,
       "Valor": 2,
-      "Recruit": 1
+      "Regen": 1
     },
     "attributeCounts": {
       "Man": 3,
@@ -5670,7 +5670,7 @@
         "int": 5,
         "skillName": "Meteor Ritual",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Man"
@@ -5686,7 +5686,7 @@
         "int": 4,
         "skillName": "Han Pride",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -5702,7 +5702,7 @@
         "skillName": "Summon Support",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -5717,7 +5717,7 @@
         "int": 7,
         "skillName": "Paralyze Arrow",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -5732,7 +5732,7 @@
         "int": 2,
         "skillName": "Power Tactics",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       }
@@ -5742,7 +5742,7 @@
     "totalPow": 27,
     "totalInt": 26,
     "traitCounts": {
-      "Barricade": 5,
+      "Fence": 5,
       "Charm": 1,
       "Valor": 1
     },
@@ -5818,7 +5818,7 @@
         "int": 7,
         "skillName": "Ruin Counsel",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -5833,7 +5833,7 @@
         "int": 3,
         "skillName": "Pure Evil",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -5848,7 +5848,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       }
@@ -5860,8 +5860,8 @@
     "traitCounts": {
       "Ambush": 1,
       "Valor": 1,
-      "Barricade": 2,
-      "Revival": 1
+      "Fence": 2,
+      "Undying": 1
     },
     "attributeCounts": {
       "Heaven": 4,
@@ -5904,7 +5904,7 @@
         "traits": [
           "Valor",
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -5950,7 +5950,7 @@
         "int": 6,
         "skillName": "Long Spear",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -5990,7 +5990,7 @@
     "traitCounts": {
       "Valor": 4,
       "Charm": 2,
-      "Recruit": 2
+      "Regen": 2
     },
     "attributeCounts": {
       "Heaven": 2,
@@ -6061,7 +6061,7 @@
         "skillName": "Aged Valor",
         "traits": [
           "Valor",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -6076,8 +6076,8 @@
         "int": 9,
         "skillName": "YT Rebellion",
         "traits": [
-          "Barricade",
-          "Recruit"
+          "Fence",
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -6093,7 +6093,7 @@
         "skillName": "Transform Art",
         "traits": [
           "Ambush",
-          "Revival"
+          "Undying"
         ],
         "attribute": "Heaven"
       },
@@ -6138,7 +6138,7 @@
         "int": 8,
         "skillName": "Rebuild Fence",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       }
@@ -6150,9 +6150,9 @@
     "traitCounts": {
       "Ambush": 4,
       "Valor": 2,
-      "Recruit": 2,
-      "Barricade": 2,
-      "Revival": 1
+      "Regen": 2,
+      "Fence": 2,
+      "Undying": 1
     },
     "attributeCounts": {
       "Heaven": 5,
@@ -6325,7 +6325,7 @@
         "int": 2,
         "skillName": "Tiger Strength",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -6341,7 +6341,7 @@
         "skillName": "Flash Strength",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -6407,9 +6407,9 @@
     "totalPow": 49,
     "totalInt": 10,
     "traitCounts": {
-      "Recruit": 1,
+      "Regen": 1,
       "Valor": 3,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Heaven": 1,
@@ -6547,7 +6547,7 @@
         "traits": [
           "Ambush",
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -6592,7 +6592,7 @@
         "int": 7,
         "skillName": "Provoke",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -6648,7 +6648,7 @@
     "traitCounts": {
       "Ambush": 4,
       "Charm": 2,
-      "Recruit": 2,
+      "Regen": 2,
       "Valor": 1
     },
     "attributeCounts": {
@@ -6766,7 +6766,7 @@
         "int": 4,
         "skillName": "Kamikaze",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -6794,7 +6794,7 @@
       "Ambush": 5,
       "Charm": 2,
       "Valor": 1,
-      "Recruit": 1
+      "Regen": 1
     },
     "attributeCounts": {
       "Heaven": 4,
@@ -6834,7 +6834,7 @@
         "int": 9,
         "skillName": "Paralyze Order",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -6905,7 +6905,7 @@
         "int": 7,
         "skillName": "Paralyze Arrow",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       }
@@ -6915,7 +6915,7 @@
     "totalPow": 37,
     "totalInt": 39,
     "traitCounts": {
-      "Barricade": 2,
+      "Fence": 2,
       "Valor": 1,
       "Ambush": 1
     },
@@ -6987,7 +6987,7 @@
         "int": 7,
         "skillName": "Ruin Counsel",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -7017,7 +7017,7 @@
         "int": 4,
         "skillName": "Mass Assault",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -7032,7 +7032,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Earth"
       }
@@ -7043,10 +7043,10 @@
     "totalInt": 24,
     "traitCounts": {
       "Valor": 2,
-      "Barricade": 1,
+      "Fence": 1,
       "Ambush": 1,
-      "Recruit": 1,
-      "Revival": 1
+      "Regen": 1,
+      "Undying": 1
     },
     "attributeCounts": {
       "Heaven": 2,
@@ -7104,7 +7104,7 @@
         "skillName": "Wei War Order",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -7132,7 +7132,7 @@
         "int": 4,
         "skillName": "Kamikaze",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -7162,7 +7162,7 @@
         "int": 6,
         "skillName": "Dispel Ploy",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Earth"
@@ -7188,9 +7188,9 @@
     "traitCounts": {
       "Ambush": 1,
       "Charm": 3,
-      "Recruit": 2,
+      "Regen": 2,
       "Valor": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Heaven": 3,
@@ -7230,7 +7230,7 @@
         "int": 7,
         "skillName": "Young King Art",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Earth"
@@ -7277,7 +7277,7 @@
         "int": 4,
         "skillName": "Han Pride",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -7302,7 +7302,7 @@
     "totalPow": 34,
     "totalInt": 31,
     "traitCounts": {
-      "Barricade": 2,
+      "Fence": 2,
       "Charm": 2,
       "Ambush": 1,
       "Valor": 2
@@ -7345,7 +7345,7 @@
         "int": 2,
         "skillName": "Mass Produce",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -7376,7 +7376,7 @@
         "skillName": "White Horse",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -7391,7 +7391,7 @@
         "int": 4,
         "skillName": "Mass Assault",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -7406,7 +7406,7 @@
         "int": 6,
         "skillName": "Self-Destruct",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -7455,7 +7455,7 @@
     "totalPow": 34,
     "totalInt": 37,
     "traitCounts": {
-      "Recruit": 4,
+      "Regen": 4,
       "Valor": 1,
       "Charm": 1
     },
@@ -7530,7 +7530,7 @@
         "int": 7,
         "skillName": "Ruin Counsel",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -7573,7 +7573,7 @@
       "Valor": 4,
       "FlyingGeneral": 1,
       "Charm": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Heaven": 3,
@@ -7645,7 +7645,7 @@
         "int": 7,
         "skillName": "Young King Art",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Earth"
@@ -7661,7 +7661,7 @@
         "int": 6,
         "skillName": "Far Bow",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -7689,7 +7689,7 @@
         "int": 2,
         "skillName": "Power Tactics",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       }
@@ -7701,7 +7701,7 @@
     "traitCounts": {
       "Charm": 3,
       "Valor": 1,
-      "Barricade": 3
+      "Fence": 3
     },
     "attributeCounts": {
       "Man": 4,
@@ -7802,7 +7802,7 @@
         "int": 8,
         "skillName": "Assassin Toxin",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Heaven"
       },
@@ -7818,7 +7818,7 @@
         "skillName": "White Horse",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -7833,7 +7833,7 @@
         "int": 1,
         "skillName": "Power Tactics",
         "traits": [
-          "Revival"
+          "Undying"
         ],
         "attribute": "Earth"
       }
@@ -7846,9 +7846,9 @@
       "Charm": 3,
       "Valor": 2,
       "Ambush": 1,
-      "Barricade": 1,
-      "Recruit": 1,
-      "Revival": 1
+      "Fence": 1,
+      "Regen": 1,
+      "Undying": 1
     },
     "attributeCounts": {
       "Man": 3,
@@ -7905,7 +7905,7 @@
         "int": 7,
         "skillName": "One Eye Roar",
         "traits": [
-          "Revival",
+          "Undying",
           "Valor"
         ],
         "attribute": "Earth"
@@ -7923,7 +7923,7 @@
         "traits": [
           "Valor",
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -7951,9 +7951,9 @@
     "traitCounts": {
       "Valor": 4,
       "FlyingGeneral": 1,
-      "Revival": 1,
+      "Undying": 1,
       "Charm": 2,
-      "Recruit": 1
+      "Regen": 1
     },
     "attributeCounts": {
       "Heaven": 2,
@@ -8040,7 +8040,7 @@
         "skillName": "Summon Support",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -8055,7 +8055,7 @@
         "int": 4,
         "skillName": "Han Pride",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -8082,7 +8082,7 @@
     "traitCounts": {
       "Charm": 1,
       "Valor": 4,
-      "Barricade": 2
+      "Fence": 2
     },
     "attributeCounts": {
       "Heaven": 2,
@@ -8151,7 +8151,7 @@
         "int": 4,
         "skillName": "Han Pride",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -8205,7 +8205,7 @@
     "totalInt": 27,
     "traitCounts": {
       "Valor": 3,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Earth": 3,
@@ -8260,7 +8260,7 @@
         "int": 7,
         "skillName": "Horse Unity",
         "traits": [
-          "Revival",
+          "Undying",
           "Valor",
           "Charm"
         ],
@@ -8308,7 +8308,7 @@
         "skillName": "Zero Range",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       }
@@ -8319,9 +8319,9 @@
     "totalInt": 24,
     "traitCounts": {
       "Valor": 5,
-      "Revival": 1,
+      "Undying": 1,
       "Charm": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Heaven": 2,
@@ -8362,7 +8362,7 @@
         "skillName": "Wei War Order",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -8393,7 +8393,7 @@
         "skillName": "Flash Strength",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -8422,7 +8422,7 @@
         "skillName": "Wild Shots",
         "traits": [
           "Valor",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -8478,9 +8478,9 @@
     "totalInt": 44,
     "traitCounts": {
       "Charm": 2,
-      "Recruit": 2,
+      "Regen": 2,
       "Valor": 2,
-      "Barricade": 1,
+      "Fence": 1,
       "Ambush": 3
     },
     "attributeCounts": {
@@ -8538,7 +8538,7 @@
         "skillName": "Peach Oath",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -8629,7 +8629,7 @@
         "int": 7,
         "skillName": "Ruin Dance",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Man"
@@ -8642,10 +8642,10 @@
     "traitCounts": {
       "Ambush": 1,
       "Charm": 7,
-      "Recruit": 1,
+      "Regen": 1,
       "Valor": 1,
       "FlyingGeneral": 1,
-      "Barricade": 1
+      "Fence": 1
     },
     "attributeCounts": {
       "Heaven": 4,
@@ -8701,7 +8701,7 @@
         "int": 7,
         "skillName": "Young King Art",
         "traits": [
-          "Barricade",
+          "Fence",
           "Charm"
         ],
         "attribute": "Earth"
@@ -8733,7 +8733,7 @@
         "int": 9,
         "skillName": "Paralyze Order",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -8748,7 +8748,7 @@
         "int": 4,
         "skillName": "Han Pride",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -8763,7 +8763,7 @@
         "int": 7,
         "skillName": "Paralyze Arrow",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -8778,7 +8778,7 @@
         "int": 6,
         "skillName": "Far Bow",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Man"
       },
@@ -8793,7 +8793,7 @@
         "int": 8,
         "skillName": "Rebuild Fence",
         "traits": [
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       }
@@ -8804,7 +8804,7 @@
     "totalInt": 56,
     "traitCounts": {
       "Charm": 3,
-      "Barricade": 6,
+      "Fence": 6,
       "Ambush": 1
     },
     "attributeCounts": {
@@ -8845,7 +8845,7 @@
         "int": 2,
         "skillName": "Tiger Strength",
         "traits": [
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -8861,7 +8861,7 @@
         "skillName": "Flash Strength",
         "traits": [
           "Valor",
-          "Barricade"
+          "Fence"
         ],
         "attribute": "Earth"
       },
@@ -8932,7 +8932,7 @@
         "skillName": "Wild Shots",
         "traits": [
           "Valor",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Earth"
       },
@@ -8957,9 +8957,9 @@
     "totalPow": 63,
     "totalInt": 15,
     "traitCounts": {
-      "Recruit": 2,
+      "Regen": 2,
       "Valor": 4,
-      "Barricade": 1,
+      "Fence": 1,
       "FlyingGeneral": 1
     },
     "attributeCounts": {
@@ -9002,7 +9002,7 @@
         "skillName": "Peach Oath",
         "traits": [
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -9019,7 +9019,7 @@
         "traits": [
           "Valor",
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -9064,7 +9064,7 @@
         "int": 7,
         "skillName": "Horse Unity",
         "traits": [
-          "Revival",
+          "Undying",
           "Valor",
           "Charm"
         ],
@@ -9082,7 +9082,7 @@
         "skillName": "Aged Valor",
         "traits": [
           "Valor",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Heaven"
       },
@@ -9099,7 +9099,7 @@
         "traits": [
           "Ambush",
           "Charm",
-          "Recruit"
+          "Regen"
         ],
         "attribute": "Man"
       },
@@ -9125,9 +9125,9 @@
     "totalInt": 52,
     "traitCounts": {
       "Charm": 4,
-      "Recruit": 4,
+      "Regen": 4,
       "Valor": 5,
-      "Revival": 1,
+      "Undying": 1,
       "Ambush": 2
     },
     "attributeCounts": {

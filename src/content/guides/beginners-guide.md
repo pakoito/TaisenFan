@@ -2,7 +2,7 @@
 
 Welcome to Sangokushi Taisen Ten, a real-time strategy card game set in the Three Kingdoms era of China. This guide covers everything you need to know to start playing: factions, unit types, core mechanics, and essential terminology.
 
-> **Terminology Note:** This guide uses TaisenFan's English translations. Japanese equivalents are listed in the glossary at the end.
+> **Terminology Note:** This guide uses the game's English terms. Japanese equivalents are listed in the glossary at the end.
 
 ---
 
@@ -19,7 +19,7 @@ Unlike traditional card games, you physically place cards on the DS touch screen
 - **Touch Controls:** Drag cards on the bottom screen to move units on the top screen
 - **Single Player Modes:** DUEL for training battles, CONQUEST for the campaign
 - **Card Collection:** Over 250 cards to collect through gameplay
-- **Wi-Fi Battles:** Online versus mode with ranking system
+- **Wi-Fi Battles:** ONLINE → WI-FI BATTLE, with Matchmaking and a Title that rises with Fame
 
 ### Basic Match Structure
 
@@ -180,7 +180,7 @@ MP is the resource you spend to use Skills. It builds automatically over time.
 Every Lord has exactly one Skill. To use it:
 
 1. Tap the Lord's card on the touch screen
-2. When ready, tap the red button in the bottom-right
+2. When ready, tap the red Skill button in the bottom-right
 3. The Skill activates immediately, consuming MP
 
 **Skill Types:**
@@ -190,7 +190,7 @@ Every Lord has exactly one Skill. To use it:
 | Command | Buffs multiple allies in range |
 | Buff | Enhances the user's stats |
 | Debuff | Weakens enemies |
-| Damage Tactic | Deals direct HP damage to enemies |
+| Damage Skill | Deals direct HP damage to enemies |
 | Dance | Immobilizes user but effect persists until death |
 | Focus | Hold to charge, cannot be Denied |
 | Summon | Creates ally units with set behavior |
@@ -199,7 +199,7 @@ Every Lord has exactly one Skill. To use it:
 **Skill Tips:**
 - You can chain Skills if you have enough MP
 - Some Skills can't be used consecutively due to their effects
-- Use the yellow button to lock Skills, preventing accidental activation
+- Use the yellow Skill Lock button to keep a Lord's Skill selected while you move other units
 
 ### Abilities
 
@@ -207,7 +207,7 @@ Your Sage's Ability can be used once per match. It's a powerful effect that can 
 
 **How to Use:**
 1. The Ability gauge at the bottom of the screen fills over time
-2. When ready, tap the blue button in the top-right
+2. When ready, tap the blue Ability button in the top-right
 3. Full gauge = maximum effect; partial gauge = weaker effect
 
 **Ability Types:**
@@ -234,12 +234,12 @@ Your Sage's Ability can be used once per match. It's a powerful effect that can 
 - All special abilities are disabled during melee
 - Siege progress stops during melee
 
-**Duel:**
+**Clash:**
 - Randomly triggers when unit centers touch
 - A rhythm-game style minigame decides the winner
 - Higher POW gives thicker bars (easier to hit)
 - Valor Trait guarantees some perfect hits
-- **DS Warning:** Losing a Duel kills your unit outright. Only Duel with POW advantage.
+- **DS Warning:** Losing a Clash kills your unit outright. Only Clash with a POW advantage.
 
 **Death and Revival:**
 - Units at 0 HP die and must revive
@@ -375,7 +375,7 @@ A balanced deck typically includes:
 | Siege | 攻城 | Attacking enemy castle |
 | dies | 撤退 | Unit defeated, needs revival |
 | Revive | 復活 | Returning from death |
-| Duel | 一騎打ち | One-on-one combat minigame |
+| Clash | 一騎討ち | One-on-one combat minigame |
 | Command | 号令 | Skill that buffs multiple allies |
 | Buff | 強化 | Temporary stat increase |
 | Debuff | 弱体化 | Temporary stat decrease |
@@ -387,7 +387,7 @@ A balanced deck typically includes:
 |---------|----------|--------|
 | Charm | 魅力 | +0.5 starting MP |
 | Undying | 復活 | Faster revival (27s instead of 35s) |
-| Valor | 勇猛 | Guaranteed perfect hits in Duel |
+| Valor | 勇猛 | Guaranteed perfect hits in a Clash |
 | Ambush | 伏兵 | Start hidden, deal INT-based damage on reveal |
 | Fence | 防柵 | Place a barrier that blocks movement |
 | Regen | 募兵 | Recover HP while stationary |
@@ -399,7 +399,7 @@ A balanced deck typically includes:
 | Swarm | ワラ | Many cheap units deck |
 | Opening | 開幕 | Early game / match start |
 | Cheese | 厨 | Overpowered strategy (derogatory) |
-| Damage Tactic | ダメ計 | Direct damage ability |
+| Damage Skill | ダメ計 | Direct damage Skill |
 | Wall | 壁 | Sacrificial unit to block for others |
 
 ---
@@ -451,9 +451,9 @@ Now that you understand the basics, follow this progression based on how you wan
 |-------|-------|-------------------|
 | 1. Basics | **You are here** | Fundamentals, terminology |
 | 2. Pick a Mode | [CONQUEST Guide](/guides/conquest) | CONQUEST story mode |
-| | [DUEL Guide](/guides/duel) | Training mode, unlock rewards |
+| | [DUEL Guide](/guides/duel) | DUEL mode, unlock rewards |
 | 3. Build Decks | [Deck Archetypes](/guides/deck-archetypes) | Meta decks by faction and strategy |
-| 4. Win Consistently | [Deck Strategies](/guides/deck-strategies) | S-rank tactics for DUEL mode |
+| 4. Win Consistently | [Deck Strategies](/guides/deck-strategies) | S Rank tactics for DUEL mode |
 | | [Tactics Guide](/guides/tactics) | Competitive thinking and match flow |
 | 5. Master the Math | [Combat Mechanics](/guides/combat) | Damage formulas, speed thresholds |
 
@@ -466,7 +466,7 @@ This is a lookup table, not a tutorial:
 ### Recommended First Steps
 
 1. **Complete all Tutorials** in DUEL mode first to earn 6 free DS-original cards
-2. **Play Normal difficulty DUEL stages** to practice controls and learn CPU patterns
+2. **Play Easy DUEL stages** to practice controls and learn CPU patterns
 3. **Start CONQUEST Chapter 1** once you're comfortable with touch controls
 4. **Return here** to reference terminology whenever you encounter unfamiliar terms
 

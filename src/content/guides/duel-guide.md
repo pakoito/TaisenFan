@@ -1,10 +1,10 @@
 # DUEL Guide
 
-Welcome to the DUEL mode (鍛錬ノ章), a training chapter where you battle predetermined CPU armies to hone your skills, earn rewards, and push for S-rank clears on increasingly brutal difficulties.
+Welcome to DUEL (鍛錬ノ章), the mode where you battle predetermined CPU armies to hone your skills, earn rewards, and push for S Rank clears on increasingly brutal difficulties.
 
-DUEL has no deck restrictions. You can bring whatever 8-cost deck you want to every stage. Battles are scored based on performance, and S-rank clears award special titles.
+DUEL has no deck restrictions. You can bring whatever 8-cost deck you want to every stage. Battles are scored based on performance (the Battle Rating), and an S Rank clear earns a Special Rank.
 
-> **Terminology Note:** This guide uses descriptive English terms for readability. In the game's UI: cavalry = Horse, archers = Bow, spearmen = Spear, siege units = Ram. Stats are POW (attack), INT (intelligence), HP (health), MP (morale/skill meter), SPD (speed). Character Skills are called "Skills" and Sage special abilities are called "Abilities."
+> **Terminology Note:** This guide uses the game's English terms. Unit types: Horse, Spear, Bow, Sword and Ram. Stats: POW (attack), INT (intelligence), HP (health), MP (spent on Skills) and SPD (speed). A Lord's special move is a Skill; a Sage's is an Ability.
 
 ---
 
@@ -15,37 +15,37 @@ DUEL has no deck restrictions. You can bring whatever 8-cost deck you want to ev
 | Achievement | Reward |
 |-------------|--------|
 | View all Tutorials | 6 DS-original cards from the previous game |
-| Complete Normal | EX Wang Yi, EX Xu Chu, EX Xu Huang, Yellow soldier color, Hard unlocks |
-| Complete Hard | DS Sima Yi, Purple soldier color, Extreme unlocks |
-| Complete Extreme | "Unrivaled" (天下無双) title, Light Blue soldier color |
-| All Mastery MASTER | "Grand Master" (総師範) title, DS Taishi Ci |
+| Clear all of Easy | EX Wang Yi, EX Xu Chu, EX Xu Huang, Yellow Unit Color, Normal unlocks |
+| Clear all of Normal | DS Sima Yi, Purple Unit Color, Hard unlocks |
+| Clear all of Hard | "Unrivaled" (天下無双) Special Rank, Aqua Unit Color |
+| All mastery maxed | "Grand Master" (総師範) Special Rank, DS Taishi Ci |
 
 ### Difficulty Progression
 
 | Difficulty | Japanese | Stages | Notes |
 |------------|----------|--------|-------|
-| Normal | 普 | 20 | Available from start |
-| Hard | 難 | 40 | Unlocks after Normal |
-| Extreme | 激 | 20 | Unlocks after Hard |
+| Easy | 普 | 20 | Available from start |
+| Normal | 難 | 40 | Unlocks after Easy |
+| Hard | 激 | 20 | Unlocks after Normal |
 
-The S-rank point threshold varies by difficulty. Normal and Hard are achievable with strong standard decks, but Extreme demands specific counter-strategies for each enemy army.
+The S Rank point threshold varies by difficulty. Easy and Normal are achievable with strong standard decks, but Hard demands specific counter-strategies for each enemy army.
 
 ---
 
 ## Mastery System
 
-Battle performance fills mastery gauges based on your actions. When a gauge reaches MASTER rank, you earn a permanent title:
+Battle performance fills mastery gauges based on your actions. When a kind is maxed, you earn a permanent Special Rank:
 
-| Mastery Type | Title (English) | Title (Japanese) |
+| Mastery Type | Special Rank (English) | Special Rank (Japanese) |
 |--------------|-----------------|------------------|
 | Horse | Charge King | 突撃王 |
 | Spear | Thrust King | 槍撃王 |
 | Bow | Run Shot King | 走射王 |
-| Defeat | Defeat King | 撃破王 |
+| Defeat | Kill King | 撃破王 |
 | Siege | Siege King | 攻城王 |
-| Defense | Guardian | 守護神 |
-| Duel | Brawl King | 喧嘩王 |
-| **All MASTER** | **Grand Master** | **総師範** |
+| Defense | Guard King | 守護神 |
+| Clash | Brawl King | 喧嘩王 |
+| **All maxed** | **Grand Master** | **総師範** |
 
 Achieving Grand Master also rewards **DS Taishi Ci (DS13)**, making it worth grinding out every mastery type.
 
@@ -59,15 +59,15 @@ Achieving Grand Master also rewards **DS Taishi Ci (DS13)**, making it worth gri
 | Defeat | Kill enemy units |
 | Siege | Deal castle damage |
 | Defense | Protect your castle |
-| Duel | Win duels (risky - only duel with POW advantage) |
+| Clash | Win Clashes (risky - only Clash with POW advantage) |
 
-Normal difficulty is fine for grinding. You don't need to S-rank for mastery progress.
+Easy is fine for grinding. You don't need an S Rank for mastery progress.
 
 ---
 
 ## Scoring System
 
-S-rank requires **30,000+ points** (threshold varies slightly by difficulty). Points come from:
+An S Rank requires **30,000+ points** (threshold varies slightly by difficulty). Points come from:
 
 1. **Castle HP Remaining** - How much of your own castle survives
 2. **Enemy Castle Damage** - How much you reduce their castle
@@ -75,15 +75,15 @@ S-rank requires **30,000+ points** (threshold varies slightly by difficulty). Po
 
 **Early castle fall bonus:** A quick victory gives significant bonus points, but only if you do it fast. Late castle falls add little.
 
-**Watch for Rally (再起興軍):** When the enemy is down to one unit and you have two or more units in their territory, they trigger Rally and their dead allies revive. Control your positioning to avoid wasting time.
+**Watch for Rally (再起興軍):** When the enemy is down to one unit and you have two or more units in their half of the field, they trigger Rally and their dead allies revive. Control your positioning to avoid wasting time.
 
 ---
 
-## Normal Difficulty (普)
+## Easy Difficulty (普)
 
-**Rewards:** EX Wang Yi, EX Xu Chu, EX Xu Huang, Yellow soldier color
+**Rewards:** EX Wang Yi, EX Xu Chu, EX Xu Huang, Yellow Unit Color
 
-All 20 stages. The difficulty is low. Experienced players can S-rank everything on their first try.
+All 20 stages. The difficulty is low. Experienced players can clear everything with an S Rank on their first try.
 
 If you're new, don't worry about losses. There's no penalty, and you learn more from losing than winning.
 
@@ -92,11 +92,11 @@ If you're new, don't worry about losses. There's no penalty, and you learn more 
 - Bring whatever deck you want. Even a basic "opening rush" deck clears most stages.
 - Use this difficulty to learn CPU behavior patterns and practice your timing.
 - If you lose to armies like Cao Hong or Lady Guo, think about what went wrong. Were your Horse units getting intercepted by Spears? Did you bring the wrong unit composition against all-Bow teams?
-- The Advisor provides hints after defeats. Use them.
+- After a loss, your Sage gives you tips for that fight (Sage Advice). Use them.
 
 ### Stage List
 
-| # | Army Name | Lords | S-Rank Title |
+| # | Army Name | Lords | Special Rank for an S Rank |
 |---|-----------|-------|--------------|
 | 1 | Horse Drill | Soldier (Bow) ×4 | Charger (突撃兵) |
 | 2 | Spear Drill | Soldier (Horse) ×4 | Thrust Soldier (槍撃兵) |
@@ -121,11 +121,11 @@ If you're new, don't worry about losses. There's no penalty, and you learn more 
 
 ---
 
-## Hard Difficulty (難)
+## Normal Difficulty (難)
 
-**Rewards:** DS Sima Yi, Purple soldier color
+**Rewards:** DS Sima Yi, Purple Unit Color
 
-All 40 stages. Difficulty spikes dramatically between early and late stages. The final stages like "Heroes and Daughters" and "Fierce Warriors Alliance" rival Extreme difficulty.
+All 40 stages. Difficulty spikes dramatically between early and late stages. The final stages like "Family Trouble" and "Fierce Lords" rival Hard difficulty.
 
 Enemy costs exceed 8, so you can't just brute-force with raw POW. You need to build decks tailored to each enemy composition.
 
@@ -134,11 +134,11 @@ Enemy costs exceed 8, so you can't just brute-force with raw POW. You need to bu
 - Early stages can be rushed with opening attack decks, but late stages require proper counter-decks.
 - Enemy compositions often mix unit types, so you can't rely on type advantage alone. Think about which skills to build your deck around.
 - Once you can build decks that counter specific compositions, the difficulty becomes manageable.
-- "Heroes and Daughters" and "Fierce Warriors Alliance" are nearly as hard as Extreme stages.
+- "Family Trouble" and "Fierce Lords" are nearly as hard as Hard stages.
 
 ### Stage List
 
-| # | Army Name | Lords | S-Rank Title |
+| # | Army Name | Lords | Special Rank for an S Rank |
 |---|-----------|-------|--------------|
 | 1 | Ji Ling Army | UC Ji Ling, UC Gongsun Zan, C Zhang Liang, C Ma Yuanyi, C Cheng Yuanzhi, C Pei Yuanshao | Three-Pointed Blade Hero (三尖刀の豪傑) |
 | 2 | Kan Ze Army | C Kan Ze, R Zhou Tai, C Chen Wu, C Ling Cao, C Yu Fan | Strategist |
@@ -149,7 +149,7 @@ Enemy costs exceed 8, so you can't just brute-force with raw POW. You need to bu
 | 7 | Zhuge Liang | SR Zhuge Liang, SR Wei Yan, SR Ma Chao, UC Yan Yan | Sleeping Dragon |
 | 8 | Yellow Turban | SR Zhang Jiao, C Zhang Liang, C Cheng Yuanzhi, C Pei Yuanshao, YT Rebel (Sword), YT Rebel (Spear) | Cult Leader (教祖) |
 | 9 | Yi Ji Army | C Yi Ji, C Wu Yi, R Wei Yan, UC Zhang Fei, UC Zhou Cang | Shu Diplomat (蜀の外交官) |
-| 10 | Brave Ladies | R Lu Lingqi, C Lady Guo, SR Wang Yi, UC Dong Bai, R Sun Ren, C Xiahou Yueji, SR Lady Wu, R Guan Yinping | Pride of Heroines (女傑の誇り) |
+| 10 | Fair Ladies | R Lu Lingqi, C Lady Guo, SR Wang Yi, UC Dong Bai, R Sun Ren, C Xiahou Yueji, SR Lady Wu, R Guan Yinping | Pride of Heroines (女傑の誇り) |
 | 11 | Gan Ning Army | SR Gan Ning, C Lu Fan, C Sun Huan, UC Lu Su, C Ling Cao | Famous Wu General |
 | 12 | Heal Princess | UC Lady Gan, UC Zhang Fei, R Huang Zhong, C Zhao Lei, R Pang Tong, UC Zhou Cang | Dancer |
 | 13 | 3 Brave Lords | UC Taishi Ci, UC Guan Yu, UC Xiahou Yuan | Hero (豪傑) |
@@ -183,13 +183,13 @@ Enemy costs exceed 8, so you can't just brute-force with raw POW. You need to bu
 
 ---
 
-## Extreme Difficulty (激)
+## Hard Difficulty (激)
 
-**Rewards:** "Unrivaled" (天下無双) title, Light Blue soldier color
+**Rewards:** "Unrivaled" (天下無双) Special Rank, Aqua Unit Color
 
 All 20 stages. Even experienced players will struggle to clear everything with one deck. You must tailor your deck to each stage.
 
-Enemy costs are absurd. "Tiger Fool Evil" has 16 total cost. "Shu Emperor" has 18. Even if you use a powerful Command skill, the enemy might still have higher total POW than your entire team.
+Enemy costs are absurd. "Tiger-Demon" has 16 total cost. "Shu Emperor" has 18. Even if you use a powerful Command skill, the enemy might still have higher total POW than your entire team.
 
 But don't despair. With the right deck, correct tactics, and proper unit control, you can score over 40,000 points even against the Shu Emperor. It's about exploiting AI patterns, not raw POW.
 
@@ -200,10 +200,10 @@ See the [Deck Strategies Guide](/guides/deck-strategies) for detailed builds and
 ### Stage 1: Western Heroes
 
 **Enemy Units:** SR Ma Chao, SR Lu Bu, R Zhang Liao, R Pang De  
-**Formation:** Front line, horizontal spread  
-**Title:** Western Champion
+**Setup:** Front line, horizontal spread  
+**Special Rank:** Western Champion
 
-**Strategy:** [Horse Fool Ambush](deck-strategies.md#strategy-6-horse-fool-ambush)
+**Strategy:** [Horse Fool Ambush](/guides/deck-strategies#strategy-6-horse-fool-ambush)
 
 SR Ma Chao and R Zhang Liao survive single Ambush hits due to their INT, so consider opening with Deception immediately. Include at least 1 cost of Earth affinity or the formation expires instantly.
 
@@ -211,41 +211,41 @@ With only 4 enemy units, you can run 2 Rams. After defeating enemies, push aggre
 
 ---
 
-### Stage 2: Sima Yi Couple
+### Stage 2: Dragon-Phoenix
+
+**Enemy Units:** SR Zhuge Liang, R Pang Tong, R Xu Shu, R Jiang Wei, R Ma Su, R Ma Chao, SR Wei Yan  
+**Setup:** Multiple deadly Ambush units (Zhuge Liang, Pang Tong, Xu Shu)  
+**Special Rank:** Supreme Wisdom
+
+**Strategy:** [Yellow Chain](/guides/deck-strategies#strategy-5-yellow-chain)
+
+Three high-INT Ambush units make direct engagement suicidal. Use Huang Yueying's siege rush to bypass them entirely. Never enter the enemy's half with anyone except Huang Yueying. Fight only visible enemies near your own half, then rush the castle with Yellow Accel and Iron Chain.
+
+---
+
+### Stage 3: Sima Yi Couple
 
 **Enemy Units:** SR Sima Yi, SR Zhang Chunhua, R Jia Xu (Wei), UC Yu Jin, R Zhang He, C Cao Hong, SR Deng Ai  
-**Formation:** R Zhang He and C Cao Hong visible; all others are Ambush  
-**Title:** Grand Strategist
+**Setup:** R Zhang He and C Cao Hong visible; all others are Ambush  
+**Special Rank:** Grand Strategist
 
-**Strategy:** [Opening Rush](deck-strategies.md#strategy-8-opening-rush) with Lei Bo
+**Strategy:** [Opening Rush](/guides/deck-strategies#strategy-8-opening-rush) with Lei Bo
 
 Approach from either side. Position Inferno so the edge touches the inner vertical line of the enemy tower. Priority target is Sima Yi - force him out of Ambush. Yu Jin's Ambush will hit you late, but by then the match is decided.
 
 During your advance, try to match Zhang Fei's Charge against Deng Ai's Charge for an ideal trade.
 
-**Alternative:** [Yellow Chain](deck-strategies.md#strategy-5-yellow-chain) - kill Cao Hong first to prevent flanking bow fire before using Chain.
-
----
-
-### Stage 3: Dragon-Phoenix
-
-**Enemy Units:** SR Zhuge Liang, R Pang Tong, R Xu Shu, R Jiang Wei, R Ma Su, R Ma Chao, SR Wei Yan  
-**Formation:** Multiple deadly Ambush units (Zhuge Liang, Pang Tong, Xu Shu)  
-**Title:** Supreme Wisdom
-
-**Strategy:** [Yellow Chain](deck-strategies.md#strategy-5-yellow-chain)
-
-Three high-INT Ambush units make direct engagement suicidal. Use Huang Yueying's siege rush to bypass them entirely. Never enter enemy territory with anyone except Huang Yueying. Fight only visible enemies near your territory, then rush the castle with Yellow Accel and Iron Chain.
+**Alternative:** [Yellow Chain](/guides/deck-strategies#strategy-5-yellow-chain) - kill Cao Hong first to prevent flanking bow fire before using Chain.
 
 ---
 
 ### Stage 4: Jing Rush Army
 
 **Enemy Units:** SR Lu Meng, SR Lu Xun, SR Gan Ning, C Pan Zhang, R Ding Feng  
-**Formation:** 2 fences on right side, 1 Ambush unit on left  
-**Title:** Grand Admiral
+**Setup:** 2 fences on right side, 1 Ambush unit on left  
+**Special Rank:** Grand Admiral
 
-**Strategy:** [Horse Fool Ambush](deck-strategies.md#strategy-6-horse-fool-ambush) (2 Rams recommended)
+**Strategy:** [Horse Fool Ambush](/guides/deck-strategies#strategy-6-horse-fool-ambush) (2 Rams recommended)
 
 Attack from the left side to avoid fences. Line up Ambush units from the left in front row, with 2 Rams in back left.
 
@@ -260,10 +260,10 @@ Even if Rally triggers early, you can force the win by spreading revealed Ambush
 ### Stage 5: Siege Camp Army
 
 **Enemy Units:** R Gao Shun, R Hua Xiong, UC Chen Gong, C Zhang Xiu, UC Ji Ling, C Pei Yuanshao  
-**Formation:** Fences on left side  
-**Title:** Siege Camp
+**Setup:** Fences on left side  
+**Special Rank:** Siege Camp
 
-**Strategy:** [Elite Opening](deck-strategies.md#strategy-7-elite-opening)
+**Strategy:** [Elite Opening](/guides/deck-strategies#strategy-7-elite-opening)
 
 **Sample Deck:** UC Guan Ping, R Zhang Fei, C Zhang Liang, C Chen Lan, UC Gan Ning (all Man affinity), Sage: SR Zhuge Liang
 
@@ -279,13 +279,31 @@ If Gao Shun breaks off to siege your castle mid-fight, it actually helps by prev
 
 ---
 
-### Stage 6: Wu Emperor
+### Stage 6: Cao Clan Army
+
+**Enemy Units:** SR Cao Cao, R Cao Pi, UC Cao Ren, C Cao Hong, C Cao Zhang, C Cao Zhi, C Cao Ang  
+**Setup:** 1 unit on each edge, 4 units in center + 1 Ambush in front of fences  
+**Special Rank:** Treacherous Hero
+
+**Strategy:** [Opening Rush](/guides/deck-strategies#strategy-8-opening-rush)
+
+Attack from the right side where Cao Ren is positioned. Position Inferno anywhere in center that doesn't block your advance.
+
+Open with Inferno, then land Charges sequentially. High chance of triggering a Clash - enemies on Hard hit hard, so don't miss your timing.
+
+Enemy Bow units retreat to castle when low HP. Let them escape to prevent Rally.
+
+**Alternative:** If Cao Cao's Ambush stays hidden, he won't attack much. Field Dance Long Spear also works - position the formation forward to prioritize killing Bow units first, since they'll accurately target Lady Mi.
+
+---
+
+### Stage 7: Wu Emperor
 
 **Enemy Units:** R Sun Quan, R Zhou Yu, UC Ling Tong, R Zhou Tai, SR Gan Ning  
-**Formation:** 4 units in front of castle gate, Ambush on right edge  
-**Title:** Wu Emperor
+**Setup:** 4 units in front of castle gate, Ambush on right edge  
+**Special Rank:** Wu Emperor
 
-**Strategy:** [Horse Fool Ambush](deck-strategies.md#strategy-6-horse-fool-ambush)
+**Strategy:** [Horse Fool Ambush](/guides/deck-strategies#strategy-6-horse-fool-ambush)
 
 Position Deception so the upper-right corner of the aura circle touches the right tower.
 
@@ -301,31 +319,13 @@ The left-most Ambush unit won't get triggered, but that's fine - it forces Zhou 
 
 ---
 
-### Stage 7: Cao Clan Army
-
-**Enemy Units:** SR Cao Cao, R Cao Pi, UC Cao Ren, C Cao Hong, C Cao Zhang, C Cao Zhi, C Cao Ang  
-**Formation:** 1 unit on each edge, 4 units in center + 1 Ambush in front of fences  
-**Title:** Treacherous Hero
-
-**Strategy:** [Opening Rush](deck-strategies.md#strategy-8-opening-rush)
-
-Attack from the right side where Cao Ren is positioned. Position Inferno anywhere in center that doesn't block your advance.
-
-Open with Inferno, then land Charges sequentially. High chance of triggering a duel - Extreme difficulty enemies hit hard, so don't miss your timing.
-
-Enemy Bow units retreat to castle when low HP. Let them escape to prevent Rally.
-
-**Alternative:** If Cao Cao's Ambush stays hidden, he won't attack much. Field Dance Long Spear also works - position the formation forward to prioritize killing Bow units first, since they'll accurately target Lady Mi.
-
----
-
 ### Stage 8: Grand General
 
 **Enemy Units:** UC Zhang Xun, R Zhang Liao, UC Gongsun Zan, C Ji Ling, UC Yuan Shu, C Chen Lan, UC Yang Hong, C Lei Bo  
-**Formation:** Rams on both edges, remaining units in center  
-**Title:** Grand General
+**Setup:** Rams on both edges, remaining units in center  
+**Special Rank:** Grand General
 
-**Strategy:** [Field Dance Long Spear](deck-strategies.md#strategy-3-field-dance-long-spear)
+**Strategy:** [Field Dance Long Spear](/guides/deck-strategies#strategy-3-field-dance-long-spear)
 
 The template deck works, but consider replacing one 2-cost unit with two 1-cost units since the enemy has many units.
 
@@ -338,10 +338,10 @@ After Field Dance activates, divide your spears into two roles: some stay statio
 ### Stage 9: Unrivaled Army
 
 **Enemy Units:** SR Lu Bu, R Lu Lingqi, UC Chen Gong, R Gao Shun, R Zhang Liao  
-**Formation:** All units at castle gate, fences on right side  
-**Title:** Incarnation of War
+**Setup:** All units at castle gate, fences on right side  
+**Special Rank:** Incarnation of War
 
-**Strategy:** [Horse Fool Ambush](deck-strategies.md#strategy-6-horse-fool-ambush) (1 Ram only, 5 Ambush units with ~2 cost of Charm + Earth affinity)
+**Strategy:** [Horse Fool Ambush](/guides/deck-strategies#strategy-6-horse-fool-ambush) (1 Ram only, 5 Ambush units with ~2 cost of Charm + Earth affinity)
 
 Position Deception slightly right of center. Surround Chen Lan with Ambush units in the back row.
 
@@ -351,17 +351,35 @@ After all enemies die to Ambush, return revealed units to your castle. Send Chen
 
 ---
 
-### Stage 10: Ruinous Lady
+### Stage 10: Sun Dynasty
+
+**Enemy Units:** SR Sun Jian, R Sun Ce, R Sun Quan, UC Cheng Pu, UC Huang Gai, UC Han Dang  
+**Setup:** 3 fences at castle gate, 5 units behind fences, 1 unit in front left  
+**Special Rank:** Divine Vision
+
+**Strategy:** [Elite Opening](/guides/deck-strategies#strategy-7-elite-opening)
+
+Many Bow units, so Yan Yan (1.5 cost) is recommended. Attack from the right where Sun Ce is.
+
+The fence layout means you must destroy at least 1 fence to get 3 units sieging simultaneously.
+
+Winning a Clash against Sun Ce makes this much easier. Wound Bow units and let them retreat to castle to prevent Rally.
+
+**Alternative:** Opening Long Spear also works. With fences present, position 2 units for edge sieges. Zhang Fei can use Provoke to pull defenders away from the siege.
+
+---
+
+### Stage 11: Ruinous Lady
 
 **Enemy Units:** SR Diao Chan, R Hua Xiong, R Lu Lingqi, R Jia Xu (Rogue), UC Li Ru, UC Gongsun Zan, C Pei Yuanshao  
-**Formation:** 3-2-1 formation from castle gate outward, Ambush in front center of fences  
-**Title:** Nation-Toppling Beauty
+**Setup:** 3-2-1 formation from castle gate outward, Ambush in front center of fences  
+**Special Rank:** Nation-Toppling Beauty
 
-**Strategy:** [Elite Opening](deck-strategies.md#strategy-7-elite-opening)
+**Strategy:** [Elite Opening](/guides/deck-strategies#strategy-7-elite-opening)
 
 Attack from the right. Activate Rally Elite just before contact.
 
-High chance Hua Xiong triggers a duel - winning it leaves only 5 POW enemies, making the rest easy.
+High chance Hua Xiong triggers a Clash - winning it leaves only 5 POW enemies, making the rest easy.
 
 Trigger the Ambush with Guan Ping.
 
@@ -369,31 +387,13 @@ Trigger the Ambush with Guan Ping.
 
 ---
 
-### Stage 11: Sun Wu 3 Gens
-
-**Enemy Units:** SR Sun Jian, R Sun Ce, R Sun Quan, UC Cheng Pu, UC Huang Gai, UC Han Dang  
-**Formation:** 3 fences at castle gate, 5 units behind fences, 1 unit in front left  
-**Title:** Divine Vision
-
-**Strategy:** [Elite Opening](deck-strategies.md#strategy-7-elite-opening)
-
-Many Bow units, so Yan Yan (1.5 cost) is recommended. Attack from the right where Sun Ce is.
-
-The fence layout means you must destroy at least 1 fence to get 3 units sieging simultaneously.
-
-Winning a duel against Sun Ce makes this much easier. Wound Bow units and let them retreat to castle to prevent Rally.
-
-**Alternative:** Opening Long Spear also works. With fences present, position 2 units for edge sieges. Zhang Fei can use Provoke to pull defenders away from the siege.
-
----
-
 ### Stage 12: 4 Fierce Lords
 
 **Enemy Units:** SR Lu Bu, R Xiahou Dun, SR Guan Yu, R Sun Ce  
-**Formation:** 3 units at castle gate, Lu Bu starts inside castle  
-**Title:** Fierce Warrior
+**Setup:** 3 units at castle gate, Lu Bu starts inside castle  
+**Special Rank:** Fierce Warrior
 
-**Strategy:** [Horse Fool Ambush](deck-strategies.md#strategy-6-horse-fool-ambush)
+**Strategy:** [Horse Fool Ambush](/guides/deck-strategies#strategy-6-horse-fool-ambush)
 
 **Complication:** Xiahou Dun has the Undying trait, making timing critical.
 
@@ -406,10 +406,10 @@ Carefully time your siege hits - if you mistime the second hit, Xiahou Dun reviv
 ### Stage 13: Heal Princess+
 
 **Enemy Units:** UC Lady Gan, R Zhang Fei, SR Ma Chao, R Xu Sheng, R Zhou Tai, UC Taishi Ci  
-**Formation:** Fences on upper left  
-**Title:** Healer
+**Setup:** Fences on upper left  
+**Special Rank:** Healer
 
-**Strategy:** [Field Dance Long Spear](deck-strategies.md#strategy-3-field-dance-long-spear)
+**Strategy:** [Field Dance Long Spear](/guides/deck-strategies#strategy-3-field-dance-long-spear)
 
 The opening is the hardest part. Position a fence unit (C Dong Xi) in front of your castle for protection.
 
@@ -417,17 +417,31 @@ The opening is the hardest part. Position a fence unit (C Dong Xi) in front of y
 
 After Spear Flash fills, activate and start Field Dance in the lower-right area.
 
-Taishi Ci and Xu Sheng stay in their territory and only use Paralyze Arrow (which won't reach) while Lady Gan is alive.
+Taishi Ci and Xu Sheng stay in their half and only use Paralyze Arrow (which won't reach) while Lady Gan is alive.
 
 ---
 
-### Stage 14: Five Tigers
+### Stage 14: Wu Generals
+
+**Enemy Units:** SR Lu Xun, R Taishi Ci, R Zhou Tai, SR Sun Ce, UC Ling Tong, UC Gan Ning  
+**Setup:** Fences in center, all 5 units around fences  
+**Special Rank:** Young Genius Strategist
+
+**Strategy:** [Elite Opening](/guides/deck-strategies#strategy-7-elite-opening)
+
+Attack from the left to avoid the tower. Position UC Gan Ning alone in front to draw enemy bow fire.
+
+Chase off flanking Bow units with Charges to prevent Rally.
+
+---
+
+### Stage 15: Five Tigers
 
 **Enemy Units:** SR Ma Chao, SR Zhao Yun, UC Guan Yu, R Zhang Fei, R Huang Zhong  
-**Formation:** Fences in center, all 5 units around fences  
-**Title:** Divine General
+**Setup:** Fences in center, all 5 units around fences  
+**Special Rank:** Divine General
 
-**Strategy:** [Horse Fool Ambush](deck-strategies.md#strategy-6-horse-fool-ambush) (2 Rams recommended)
+**Strategy:** [Horse Fool Ambush](/guides/deck-strategies#strategy-6-horse-fool-ambush) (2 Rams recommended)
 
 Fences force you to attack from the sides. With only 5 enemies, 2 Rams work well.
 
@@ -437,27 +451,13 @@ Defeating enemies is easy, but Rally is dangerous. Consider staggering Deception
 
 ---
 
-### Stage 15: Wu Generals
-
-**Enemy Units:** SR Lu Xun, R Taishi Ci, R Zhou Tai, SR Sun Ce, UC Ling Tong, UC Gan Ning  
-**Formation:** Fences in center, all 5 units around fences  
-**Title:** Young Genius Strategist
-
-**Strategy:** [Elite Opening](deck-strategies.md#strategy-7-elite-opening)
-
-Attack from the left to avoid the tower. Position UC Gan Ning alone in front to draw enemy bow fire.
-
-Chase off flanking Bow units with Charges to prevent Rally.
-
----
-
 ### Stage 16: Wei Emperor
 
 **Enemy Units:** R Cao Pi, R Yang Hu, R Dian Wei, R Pang De, R Xiahou Yuan, R Jia Xu (Wei), C Liu Ye, UC Cheng Yu  
-**Formation:** Fences in center, Ambush units on both sides and at castle gate  
-**Title:** Wei Emperor
+**Setup:** Fences in center, Ambush units on both sides and at castle gate  
+**Special Rank:** Wei Emperor
 
-**Strategy:** [Opening Long Spear](deck-strategies.md#strategy-4-opening-long-spear)
+**Strategy:** [Opening Long Spear](/guides/deck-strategies#strategy-4-opening-long-spear)
 
 Position formation forward to reach bow units. Place units in center with Chen Lan as decoy in back center. This positioning draws the side Ambush units toward the fence area.
 
@@ -470,8 +470,8 @@ Move spear units left for wall siege while avoiding the Ambush units gathering n
 ### Stage 17: Hero Couples
 
 **Enemy Units:** SR Cao Cao, R Liu Bei, SR Sun Jian, SR Lu Bu, UC Lady Bian, C Lady Mi, SR Lady Wu, UC Yan  
-**Formation:** Fences on right with Lady Bian and Yan behind, Cao Cao in front; rest on left  
-**Title:** Happy Marriage
+**Setup:** Fences on right with Lady Bian and Yan behind, Cao Cao in front; rest on left  
+**Special Rank:** Happy Marriage
 
 **Strategy:** Special - Use Enemy's Field Dance
 
@@ -489,17 +489,33 @@ With 4 Horse units, bring Spears to handle them. Keep your Thrust active at all 
 
 ---
 
-### Stage 18: Tiger-Demon
+### Stage 18: Grand Princess
+
+**Enemy Units:** R Da Qiao, R Sun Quan, R Zhou Yu, SR Lu Meng, R Zhou Tai, R Ding Feng, UC Cheng Pu, UC Zhang Zhao  
+**Setup:** Multiple units, R Zhou Yu is Ambush and advances after you dance  
+**Special Rank:** Guardian of Wu
+
+**Strategy:** [Grand Meteor](/guides/deck-strategies#strategy-1-grand-meteor)
+
+Standard Grand Meteor execution. The enemy's R Zhou Yu is Ambush and advances after you start dancing - you can trigger and kill him early without problems.
+
+If Wild Shots successfully wipes the field, sneak in a Horse wall hit for bonus damage.
+
+**Alternative:** Use Sage SR Zhou Yu with Inferno. This can eliminate all units except Zhou Tai and Zhang Zhao. Then defeat Zhou Tai when he approaches, and send a single unit to the castle gate for one hit to win.
+
+---
+
+### Stage 19: Tiger-Demon
 
 **Enemy Units:** R Xu Chu, R Dian Wei, SR Lu Bu, C Hu Cheer, C Zhang Liang, R Pang De, R Xiahou Yuan, C Cao Zhang  
-**Formation:** Lu Bu, Xiahou Yuan, Cao Zhang on left; Pang De, Hu Cheer, Zhang Liang on right; Dian Wei behind them; Xu Chu at castle gate  
-**Title:** Tiger Incarnation
+**Setup:** Lu Bu, Xiahou Yuan, Cao Zhang on left; Pang De, Hu Cheer, Zhang Liang on right; Dian Wei behind them; Xu Chu at castle gate  
+**Special Rank:** Tiger Incarnation
 
-**Strategy:** [Ambush Lance](deck-strategies.md#strategy-2-ambush-lance) with Reinforce or Link Force
+**Strategy:** [Ambush Lance](/guides/deck-strategies#strategy-2-ambush-lance) with Reinforce or Link Force
 
 **Sample Deck:** C Chen Lan, SR Zhang Chunhua, SR Deng Ai, R Jia Xu (Wei), UC Kuai Yue, C Lu Fan, C Zhang Xiu, Sage: Mi Heng (Reinforce)
 
-This is the hardest Extreme stage. The center damage terrain makes it even worse. Defeating enemies is easy - the challenge is scoring S-rank.
+This is the hardest stage of Hard. The center damage terrain makes it even worse. Defeating enemies is easy - the challenge is scoring an S Rank.
 
 **Enemy Movement:** Left group (Lu Bu, Xiahou Yuan, Cao Zhang) and right group (Pang De, Hu Cheer, Zhang Liang) advance first. Dian Wei and Xu Chu follow as rear guard.
 
@@ -525,29 +541,13 @@ Use Reinforce on critical units (Chen Lan, Deng Ai). Link Force is backup if the
 
 ---
 
-### Stage 19: Grand Princess+
-
-**Enemy Units:** R Da Qiao, R Sun Quan, R Zhou Yu, SR Lu Meng, R Zhou Tai, R Ding Feng, UC Cheng Pu, UC Zhang Zhao  
-**Formation:** Multiple units, R Zhou Yu is Ambush and advances after you dance  
-**Title:** Guardian of Wu
-
-**Strategy:** [Grand Meteor](deck-strategies.md#strategy-1-grand-meteor)
-
-Standard Grand Meteor execution. The enemy's R Zhou Yu is Ambush and advances after you start dancing - you can trigger and kill him early without problems.
-
-If Wild Shots successfully wipes the field, sneak in a Horse wall hit for bonus damage.
-
-**Alternative:** Use Sage SR Zhou Yu with Inferno. This can eliminate all units except Zhou Tai and Zhang Zhao. Then defeat Zhou Tai when he approaches, and send a single unit to the castle gate for one hit to win.
-
----
-
 ### Stage 20: Shu Emperor
 
 **Enemy Units:** R Liu Bei, SR Guan Yu, R Zhang Fei, SR Ma Chao, SR Zhao Yun, UC Huang Zhong, SR Zhuge Liang, R Xu Shu  
-**Formation:** 3+3 at castle gate, Ambush: Zhuge Liang in front, Xu Shu on left edge  
-**Title:** Shu Emperor
+**Setup:** 3+3 at castle gate, Ambush: Zhuge Liang in front, Xu Shu on left edge  
+**Special Rank:** Shu Emperor
 
-**Strategy:** [Opening Long Spear](deck-strategies.md#strategy-4-opening-long-spear)
+**Strategy:** [Opening Long Spear](/guides/deck-strategies#strategy-4-opening-long-spear)
 
 **Sample Deck:** R Hua Xiong, R Zhang Fei, UC Ling Tong, C Chen Lan, Sage: C Fa Zheng
 
@@ -569,7 +569,7 @@ Around Chen Lan's second siege attempt, SR Zhao Yun (Undying) emerges. Bait him 
 
 ## Additional References
 
-- [Deck Strategies Guide](/guides/deck-strategies) - Detailed deck builds for S-rank clears
+- [Deck Strategies Guide](/guides/deck-strategies) - Detailed deck builds for S Rank clears
 - [CONQUEST Guide](/guides/conquest) - Story mode walkthrough and event conditions
 - [CONQUEST Merchants](/guides/conquest-merchants) - Card acquisition by chapter
 

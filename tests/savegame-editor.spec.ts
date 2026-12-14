@@ -37,7 +37,7 @@ test('starter preset opens all chapters and difficulties', async ({page}) => {
 	await expect(page.getByText('Playable', {exact: true}).first()).toBeVisible();
 });
 
-test('Full preset maxes food and clears every DUEL stage at 40k', async ({
+test('Full preset maxes EXP and clears every DUEL stage at 40k', async ({
 	page,
 }) => {
 	// Exercises the REAL UI -> applyPresetReset('full') -> render path, not an
@@ -53,15 +53,14 @@ test('Full preset maxes food and clears every DUEL stage at 40k', async ({
 
 	const overview = page.getByRole('tabpanel', {name: 'Overview'});
 
-	// Food (兵糧): full preset caps it at 9999. Scope to the FOOD stat card
-	// (the div holding the "Food (兵糧)" label) so we match its value, not any
-	// other 9999 on the page. The label text is uppercased via CSS only, so
-	// textContent is the mixed-case source string.
-	const foodCard = overview
+	// EXP (兵糧): full preset caps it at 9999. Scope to the EXP stat card
+	// (the div holding the "EXP (兵糧)" label) so we match its value, not any
+	// other 9999 on the page.
+	const expCard = overview
 		.locator('div')
-		.filter({hasText: 'Food (兵糧)'})
+		.filter({hasText: 'EXP (兵糧)'})
 		.last();
-	await expect(foodCard).toContainText('9999');
+	await expect(expCard).toContainText('9999');
 
 	// Every DUEL stage cleared: Easy 20 + Normal 40 + Hard 20 = 80.
 	await expect(overview.getByText('80 / 80')).toBeVisible();

@@ -32,13 +32,13 @@ const FACTION_CFG: Record<string, FactionConfig> = {
 		kanji: '群',
 		cls: 'bg-gun text-white',
 		rowBg: 'bg-gun/8',
-		label: 'Other (群)',
+		label: 'Rogue (群)',
 	},
 	LE: {
 		kanji: 'LE',
 		cls: 'bg-gold-dark text-gold',
 		rowBg: 'bg-gold/5',
-		label: 'Legendary',
+		label: 'Legend',
 	},
 	DS: {
 		kanji: 'DS',

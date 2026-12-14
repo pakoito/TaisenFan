@@ -21,7 +21,7 @@ function EventGallerySection() {
 		<section className='gold-stroke flex items-center justify-between gap-3 bg-surface-low p-4 text-xs'>
 			<span className='flex flex-col'>
 				<span className='font-medium font-serif text-gold text-sm uppercase tracking-wider'>
-					Event gallery
+					Event Gallery
 				</span>
 				<span className='text-text-faint'>
 					{EXPLAINERS.campaignEventsUnlocked}
@@ -59,12 +59,12 @@ const CHAPTERS: {key: ChapterKey; title: string; subtitle: string}[] = [
 	{
 		key: 'chapter2',
 		title: 'Chapter 2',
-		subtitle: 'The Tyrant Demon King (第二章 暴虐の魔王)',
+		subtitle: 'The Tyrant Devil King (第二章 暴虐の魔王)',
 	},
 	{
 		key: 'chapter3',
 		title: 'Chapter 3',
-		subtitle: 'Rival Warlords (第三章 群雄割拠)',
+		subtitle: 'Warlord Era (第三章 群雄割拠)',
 	},
 	{
 		key: 'chapter4',

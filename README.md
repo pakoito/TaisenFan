@@ -16,10 +16,11 @@ Community site for Sangokushi Taisen Ten (三国志大戦DS): guides, game data,
 
 ## Features
 
-- **Game Data**: browsable Lord Cards (192), Sage Cards (20), Duel Decks (80)
+- **Home**: what's new in the patch, what's translated, and a before / after screenshot gallery (`src/content/screenshots.json` lists the pairs, `public/screenshots/<slug>-before.png` / `-after.png` hold them)
+- **Game Data**: browsable Lord Cards (192), Sage Cards (20), DUEL Decks (80)
 - **Guides**: 8 strategy guides rendered from markdown with inter-guide navigation
 - **Cartridge Loader**: load the original NDS cartridge in-browser to extract character portraits (Web Worker, IndexedDB cache) and download the English translation patch (BPS)
-- **Save Editor**: (coming soon) edit save files in-browser
+- **Save Editor**: make a fresh save or edit your own in-browser (unlocks, DUEL and CONQUEST records, cards, Sages, EXP)
 
 ## Getting Started
 
@@ -56,8 +57,10 @@ src/
 │   ├── LordTable.tsx       # Accordion-based lord card grid
 │   ├── LordRow.tsx         # Individual lord card row + expanded detail
 │   ├── MdxComponents.tsx   # MDX → Digital Scribe element mapping
-│   └── SageCard.tsx        # Sage card with collapsible lore
+│   ├── SageCard.tsx        # Sage card with collapsible lore and training lines
+│   └── ScreenshotGallery.tsx # Before / after pairs on the home page
 ├── content/guides/         # Synced .md files (compiled to React at build time)
+├── content/screenshots.json # The home page's screenshot pairs (read at build time)
 ├── contexts/
 │   ├── RomContext.tsx       # ROM state machine provider
 │   ├── rom-types.ts        # Types + context creation

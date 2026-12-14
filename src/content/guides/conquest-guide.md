@@ -1,10 +1,10 @@
 # CONQUEST Guide
 
-Welcome to the Strategy Chapter (戦略ノ章), the campaign mode of Sangokushi Taisen Ten. This guide will take you through all six chapters plus the Warring States mode, helping you overcome each challenge.
+Welcome to CONQUEST (戦略ノ章), the campaign mode of Sangokushi Taisen Ten. This guide will take you through all six chapters plus the Warring States mode, helping you overcome each challenge.
 
 Whether you're new to the Three Kingdoms or an experienced strategy gamer, this guide will help you understand the game's mechanics and overcome each challenge.
 
-> **Terminology Note:** This guide uses descriptive English terms for readability. In the game's UI: cavalry = Horse, archers = Bow, spearmen = Spear, siege units = Ram. Stats are POW (attack), INT (intelligence), HP (health), MP (morale/skill meter), SPD (speed). Character Skills are called "Skills" and Sage special abilities are called "Abilities."
+> **Terminology Note:** This guide uses the game's English terms. Unit types: Horse, Spear, Bow, Sword and Ram. Stats: POW (attack), INT (intelligence), HP (health), MP (spent on Skills) and SPD (speed). A Lord's special move is a Skill; a Sage's is an Ability.
 
 ---
 
@@ -20,7 +20,7 @@ A unit at half HP can take nearly the entire battle to naturally recover. Every 
 
 ### Castle Revival System
 
-When a unit dies, a revive timer counts down before it reappears at your castle. If a unit dies deep in enemy territory, the long trip back to the action means it's out of the fight for ages.
+When a unit dies, a revive timer counts down before it reappears at your castle. If a unit dies deep in the enemy's half, the long trip back to the action means it's out of the fight for ages.
 
 > **Tip:** Don't overextend. Dying far from home is a big punishment.
 
@@ -30,11 +30,11 @@ Rams (攻城兵) come back at 100% HP when they revive. This makes them incredib
 
 > **Tip:** Use Rams as your primary damage dealers. They're slow but steady and come back fresh every time.
 
-### Dueling Means Instant Death
+### Losing a Clash Means Instant Death
 
-Losing a duel kills your unit outright. The duel is a rhythm-game style minigame where higher POW gives you thicker timing bars.
+Losing a Clash kills your unit outright. The Clash is a rhythm-game style minigame where higher POW gives you thicker timing bars.
 
-> **Warning:** Only duel when you have a significant POW advantage. If you're not confident, avoid it.
+> **Warning:** Only Clash when you have a significant POW advantage. If you're not confident, avoid it.
 
 ### Touch Controls Limit Your Options
 
@@ -46,7 +46,7 @@ Managing multiple Horse units with the stylus is difficult. Even skilled players
 
 ## Unit Types and How to Use Them
 
-> **Note:** For detailed mechanics (Charge, Thrust, Counter, Run Shot), see the [Beginner's Guide](beginners-guide.md#unit-types). This section covers campaign-specific tips.
+> **Note:** For detailed mechanics (Charge, Thrust, Counter, Run Shot), see the [Beginner's Guide](/guides/beginners#unit-types). This section covers campaign-specific tips.
 
 ### Horse (騎兵)
 Must be moving to charge. Arrows cancel your charge if they hit you. Very difficult to control multiples.
@@ -103,12 +103,12 @@ Save your Sage Abilities for critical moments. Don't waste them on minor skirmis
 
 ## Understanding the Strategic Map
 
-### How Territory Capture Works
+### How Region Capture Works
 
-The campaign plays out on a strategic map of China. Each turn, you choose which territory to attack or defend, assign your units, and then battles play out in real-time.
+The campaign plays out on a strategic map of China. Each turn, you choose which region to attack or defend, assign your units, and then battles play out in real-time.
 
 Key points:
-- Capture all enemy territories (or meet specific objectives) to win
+- Capture all enemy regions (or meet the stage's goals) to win
 - Each victory grants card rewards
 - Your unit roster grows as you win battles
 
@@ -124,21 +124,21 @@ Key points:
 |-----------|---------------|-------|
 | Defense | 3 units, ~4.5-5.0 cost | Can hold against average attacks |
 | Attack | 4-5 units | Attacking with 2-3 often fails |
-| Full assault | 6+ units | For tough territories with bosses |
+| Full assault | 6+ units | For tough regions with bosses |
 
-> **Warning:** Never leave home undefended. This is the number one way people lose campaigns. Always leave at least your minimum defensive force at your home base.
+> **Warning:** Never leave your HQ undefended. This is the number one way people lose campaigns. Always leave at least your minimum defensive force at your HQ.
 
 ### When to Attack
 
-After successfully defending, enemies have an attack cooldown. They can't immediately threaten your home again. Use this window to counterattack aggressively.
+After successfully defending, enemies have an attack cooldown. They can't immediately threaten your HQ again. Use this window to counterattack aggressively.
 
 The rhythm is: Defend, then counter, then defend, then counter.
 
-### Territory Capture Order
+### Region Capture Order
 
-**DO:** Capture weak or neutral territories first. This builds your unit roster from card rewards. A stronger army makes the harder territories easier.
+**DO:** Capture weak or neutral regions first. This builds your unit roster from card rewards. A stronger army makes the harder regions easier.
 
-**DON'T:** Attack strong enemy territories early. Always check enemy composition before committing. Look for Ambush count, Horse count, and boss units.
+**DON'T:** Attack strong enemy regions early. Always check enemy composition before committing. Look for Ambush count, Horse count, and boss units.
 
 ---
 
@@ -293,7 +293,7 @@ A bit harder than Stage I, but still manageable. Enemies start using basic skill
 | **Time Limit** | 24 months |
 | **Objective** | Capture Pingyuan |
 
-This is your first real challenge. Pingyuan is on the opposite side of the map from Chengdu, and your home base connects to four different territories, making defense tricky.
+This is your first real challenge. Pingyuan is on the opposite side of the map from Chengdu, and your HQ connects to four different regions, making defense tricky.
 
 **Strategy:**
 - Don't rush. You have 24 months, so take your time.
@@ -327,7 +327,7 @@ You start allied with the Coalition, Shu, and Wu.
 
 **Strategy:**
 - Lu Bu with his Unrivaled skill is scary. If you can't beat him, take the long way around Luoyang.
-- Prepare for the alliance break - fortify your home base before December
+- Prepare for the alliance break - fortify your HQ before December
 - The core of this stage is learning to handle ambushes. Low-intelligence units take more ambush damage.
 
 **Events:**
@@ -381,7 +381,7 @@ Unlike Stages I and II, you have no allies here. Everyone is your enemy.
 
 **Strategy:**
 - The shortest path goes through Luoyang (Cao Cao) and requires fighting Lu Bu. Avoid if you can't handle them.
-- Alternative: Go through Jiangxia, capture southwestern territories, and approach Changan from Hanzhong
+- Alternative: Go through Jiangxia, capture southwestern regions, and approach Changan from Hanzhong
 - Watch out for Cao Cao attacking from Chaisang and Lu Bu from Xiangyang
 - Xiahou Dun's "One Eye Roar" is dangerous - don't cluster
 
@@ -405,10 +405,10 @@ Unlike Stages I and II, you have no allies here. Everyone is your enemy.
 | **Cost Limit** | 10 |
 | **Starting Gold** | 1200 |
 | **Time Limit** | 15 months |
-| **Objective** | Control 6 territories |
+| **Objective** | Control 6 regions |
 | **Reward Card** | Kuai Yue (蒯越) - 1 cost Bow, 2/7, Weaken Ploy (has Ambush) |
 
-You only need to control 6 territories total, including your home base. So you're really only capturing 5.
+You only need to control 6 regions total, including your HQ. So you're really only capturing 5.
 
 **Events:**
 | Event | Condition | Reward |
@@ -430,7 +430,7 @@ You only need to control 6 territories total, including your home base. So you'r
 | **Cost Limit** | 10 |
 | **Starting Gold** | 1200 |
 | **Time Limit** | 15 months |
-| **Objective** | Control 6 territories |
+| **Objective** | Control 6 regions |
 | **Reward Card** | Gongsun Zan (公孫瓚) - 1 cost Horse, 3/5, Mass Assault |
 
 **Strategy:**
@@ -458,7 +458,7 @@ You only need to control 6 territories total, including your home base. So you'r
 | **Cost Limit** | 8 |
 | **Starting Gold** | 800 |
 | **Time Limit** | 24 months |
-| **Objective** | Unify China (13 territories) |
+| **Objective** | Unify China (13 regions) |
 
 Starting from the northeast corner with 24 months is actually pretty manageable. The position lets you expand in a controlled manner.
 
@@ -486,10 +486,10 @@ Starting from the northeast corner with 24 months is actually pretty manageable.
 | **Objective** | Defeat Lu Bu |
 | **Reward Card** | Zhang Fei (張飛) - 2.5 cost Horse, 9/4, Changban Roar |
 
-The objective is to "defeat" Lu Bu, not just capture his territory. You need to eliminate his escape routes and then beat him.
+The objective is to "defeat" Lu Bu, not just capture his regions. You need to eliminate his escape routes and then beat him.
 
 **Key Information:**
-- Lu Bu immediately starts conquering neighboring territories
+- Lu Bu immediately starts conquering neighboring regions
 - He'll keep running away if he has somewhere to retreat
 - Watch out for Chen Gong's "Ruin Counsel" - it damages your Castle but gives +10 POW
 
@@ -502,7 +502,7 @@ The objective is to "defeat" Lu Bu, not just capture his territory. You need to 
 | Event | Condition | Reward |
 |-------|-----------|--------|
 | Opening | Start with SR Cao Cao | 300 |
-| Valor and Wisdom | Jul 194 - Apr 195, attack Lu Bu's territory with SR Cao Cao | 500 |
+| Valor and Wisdom | Jul 194 - Apr 195, attack a region of Lu Bu's with SR Cao Cao | 500 |
 | Desperate Defense | Defend against SR Lu Bu using R Xun Yu by Apr 195 | 500 |
 | Blind Xiahou | Win a battle using R Xiahou Dun | 1000 |
 
@@ -605,7 +605,7 @@ The Wei army around Pengcheng is terrifying. Don't rush them.
 The objective is to defeat Cao Cao personally, not eliminate all Wei forces. Trap him and finish him.
 
 **Strategy:**
-- You only need to capture 4-5 territories to corner Cao Cao
+- You only need to capture 4-5 regions to corner Cao Cao
 - If his main army attacks you, win by destroying their castle to send his generals scattering
 - Huang Zhong and Taishi Ci's skills are excellent for this
 
@@ -627,15 +627,15 @@ The objective is to defeat Cao Cao personally, not eliminate all Wei forces. Tra
 | **Cost Limit** | 10 |
 | **Starting Gold** | 1200 |
 | **Time Limit** | 20 months |
-| **Objective** | Unify China (24 territories) |
+| **Objective** | Unify China (24 regions) |
 
-**This is arguably the hardest stage in the entire game.** Wei's total cost reaches 14. The Wu army is stacked with elite generals. You have 20 months to take 24 territories.
+**This is arguably the hardest stage in the entire game.** Wei's total cost reaches 14. The Wu army is stacked with elite generals. You have 20 months to take 24 regions.
 
 **Strategy:**
-- Start by conquering the Rogue territories to build strength
+- Start by conquering the Rogue regions to build strength
 - Divide the land into three before taking on the major powers
 - Isolate Pengcheng using the same Chaisang bait tactic
-- Bring a deck designed for overpowered enemies - consider the "Wild Battle Long Spear" composition from DUEL mode
+- Bring a deck designed for overpowered enemies - consider the "Field Dance Long Spear" composition from DUEL mode
 - Gao Shun is incredible here - his "Siege Camp" counter is perfect for defense
 
 > **Note:** This stage has unique Soldier sprites in Jianning - they're 3/6 Spear units with Ambush. Don't underestimate them.
@@ -655,10 +655,10 @@ The objective is to defeat Cao Cao personally, not eliminate all Wei forces. Tra
 | **Cost Limit** | 12 |
 | **Starting Gold** | 1200 |
 | **Time Limit** | 12 months |
-| **Objective** | Control 8 territories |
+| **Objective** | Control 8 regions |
 | **Reward Card** | Huang Yueying (黄月英) - 1.5 cost |
 
-The turn limit is tight. Don't fight Wei or Wu directly - expand into Rogue territory.
+The turn limit is tight. Don't fight Wei or Wu directly - expand into Rogue regions.
 
 **Critical Warning:** Your alliance with Wu breaks in April 211. Lu Meng's "Paralyze Order" with cost 11 is a nightmare.
 
@@ -672,7 +672,7 @@ The turn limit is tight. Don't fight Wei or Wu directly - expand into Rogue terr
 1. Turn 1: Buy 1000g unit, attack Changsha with 3 units, leave Liu Bei + R Xu Sheng in Jiangxia
 2. Turn 2: Split forces to take Lingling and Wuling
 3. Turn 3: Push to Chengdu with main force
-4. Turn 4: Take Jianning and Hanzhong with split groups, finally take Jiangling for 8 territories
+4. Turn 4: Take Jianning and Hanzhong with split groups, finally take Jiangling for 8 regions
 
 **Events:**
 | Event | Condition | Reward |
@@ -724,10 +724,10 @@ Starting from the remote northwest with only 8 cost seems bad, but the position 
 | **Time Limit** | 20 months |
 | **Objective** | Unify China |
 
-Xiapi connects to three territories and you have 20 months. Essentially the same conditions as Ma Chao after his 5-turn wait.
+Xiapi connects to three regions and you have 20 months. Essentially the same conditions as Ma Chao after his 5-turn wait.
 
 **Strategy:**
-- Northeastern territories are weakest - start there
+- Northeastern regions are weakest - start there
 - Build strength before engaging Cao Cao's main force
 - Final battles will be against 14-cost armies - prepare accordingly
 - Merchants have multiple SR cards including SR Sima Yi, SR Lu Xun, SR Lu Meng
@@ -740,24 +740,24 @@ Xiapi connects to three territories and you have 20 months. Essentially the same
 
 **Reward Card:** Guan Yu (関羽) - 3 cost Spear, 10/10, Judgment Bolt
 
-This is the ultimate test. Everything is randomized: your starting deck, home base, surrounding enemies, merchant stock, and edicts.
+This is the ultimate test. Everything is randomized: your starting deck, HQ, surrounding enemies, merchant stock, and edicts.
 
 | Detail | Info |
 |---|---|
 | **Start Date** | January 200 |
 | **Time Limit** | 24 months |
-| **Objective** | Unify China (24 territories) |
+| **Objective** | Unify China (24 regions) |
 
 ### Keys to Victory
 
 **Restart for good conditions.** Your starting position and deck vary wildly:
-- Best positions: Liaodong, Guiji, Lingling, Jianning, Xiping (only 1 adjacent territory)
+- Best positions: Liaodong, Guiji, Lingling, Jianning, Xiping (only 1 adjacent region)
 - Starting cost ranges from 6 to 14 - lower is harder but scores better
-- Acceptable: 1-2 adjacent territories and at least one useful character
+- Acceptable: 1-2 adjacent regions and at least one useful character
 
 **Edicts:** Starting turn 2, you'll receive edicts. Completing them gives gold, virtue, and cards. Worth doing, but don't sacrifice your defense.
 
-**Pacing:** 24 territories in 24 turns means 1 per turn average. Since you can attack multiple territories per turn, you actually have breathing room. Don't panic.
+**Pacing:** 24 regions in 24 turns means 1 per turn average. Since you can attack multiple regions per turn, you actually have breathing room. Don't panic.
 
 ### Scoring
 
@@ -798,7 +798,7 @@ This is the ultimate test. Everything is randomized: your starting deck, home ba
 
 ### Anti-Overpowered Army Deck
 
-Based on the "Wild Battle Long Spear" (野戦長槍) composition:
+Based on the "Field Dance Long Spear" (野戦長槍) composition:
 
 - R Jiang Wei
 - UC Ling Tong  
@@ -814,7 +814,7 @@ This deck uses Lady Mi as bait while long spear formations devastate approaching
 Based on successful clears:
 
 - **Sun Ce** - Main attacker
-- **Ram** - Territory capture
+- **Ram** - Region capture
 - **Recovery Unit** - Sustain
 - **Spear** - Defense/anti-Horse
 - **Low-cost support** - Flex
@@ -835,9 +835,9 @@ Based on successful clears:
 
 5. **Mixing 3+ factions** - Severely weakens Sage Abilities. Stick to 1-2.
 
-6. **Leaving home undefended** - The number one way to lose. Always keep defenders at your base.
+6. **Leaving your HQ undefended** - The number one way to lose. Always keep defenders at your HQ.
 
-7. **Bad duel decisions** - Losing means instant death. Only duel with clear advantage.
+7. **Bad Clash decisions** - Losing means instant death. Only Clash with a clear advantage.
 
 8. **Wasting Sage Abilities** - Save them for critical moments like boss fights or last-stand defense.
 
@@ -879,7 +879,7 @@ Scoring 5,000+ points unlocks the exclusive DS card for each stage.
 | Ch 1 (Stages I-II) | ★☆☆☆☆ | Tutorial |
 | Ch 1 (Stage III) | ★★★★☆ | First challenge |
 | Ch 2 | ★★-★★★★ | Lu Bu appears |
-| Ch 3 | ★★-★★★★ | Territory management |
+| Ch 3 | ★★-★★★★ | Region management |
 | Ch 4 | ★★★☆☆ | Lu Bu focus |
 | Ch 5 | ★★★★-★★★★★ | Major difficulty spike |
 | Ch 6 | ★★★★-★★★★★ | Tight time limits |

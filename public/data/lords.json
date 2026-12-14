@@ -56,7 +56,7 @@
     "int": 8,
     "unitType": "Bow",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Heaven",
@@ -236,7 +236,7 @@
     "unitType": "Bow",
     "traits": [
       "Valor",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -308,7 +308,7 @@
     "int": 7,
     "unitType": "Horse",
     "traits": [
-      "Revival",
+      "Undying",
       "Valor"
     ],
     "attribute": "Earth",
@@ -418,7 +418,7 @@
     "int": 2,
     "unitType": "Bow",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -595,8 +595,8 @@
     "int": 8,
     "unitType": "Bow",
     "traits": [
-      "Barricade",
-      "Recruit"
+      "Fence",
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -700,7 +700,7 @@
     "int": 6,
     "unitType": "Horse",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Heaven",
@@ -737,7 +737,7 @@
     "int": 4,
     "unitType": "Bow",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -843,7 +843,7 @@
     "int": 6,
     "unitType": "Bow",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Earth",
@@ -952,7 +952,7 @@
     "unitType": "Bow",
     "traits": [
       "Charm",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -1134,7 +1134,7 @@
     "unitType": "Spear",
     "traits": [
       "Valor",
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Earth",
     "skill": {
@@ -1452,8 +1452,8 @@
     "int": 6,
     "unitType": "Spear",
     "traits": [
-      "Revival",
-      "Barricade"
+      "Undying",
+      "Fence"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -1527,7 +1527,7 @@
     "traits": [
       "Valor",
       "Charm",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -1672,7 +1672,7 @@
     "int": 6,
     "unitType": "Spear",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Man",
     "skill": {
@@ -1778,7 +1778,7 @@
     "int": 5,
     "unitType": "Spear",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -1814,7 +1814,7 @@
     "int": 7,
     "unitType": "Spear",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Man",
     "skill": {
@@ -1957,7 +1957,7 @@
     "unitType": "Bow",
     "traits": [
       "Valor",
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Man",
     "skill": {
@@ -1994,7 +1994,7 @@
     "unitType": "Horse",
     "traits": [
       "Valor",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -2068,7 +2068,7 @@
     "traits": [
       "Ambush",
       "Charm",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Man",
     "skill": {
@@ -2177,7 +2177,7 @@
     "int": 7,
     "unitType": "Horse",
     "traits": [
-      "Revival",
+      "Undying",
       "Valor",
       "Charm"
     ],
@@ -2215,7 +2215,7 @@
     "int": 7,
     "unitType": "Horse",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -2357,7 +2357,7 @@
     "int": 7,
     "unitType": "Spear",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -2716,9 +2716,9 @@
     "int": 7,
     "unitType": "Spear",
     "traits": [
-      "Revival",
+      "Undying",
       "Charm",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Man",
     "skill": {
@@ -2755,7 +2755,7 @@
     "unitType": "Spear",
     "traits": [
       "Charm",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -2895,7 +2895,7 @@
     "int": 2,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Earth",
     "skill": {
@@ -3001,7 +3001,7 @@
     "int": 8,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Earth",
     "skill": {
@@ -3107,7 +3107,7 @@
     "int": 4,
     "unitType": "Spear",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Earth",
     "skill": {
@@ -3248,7 +3248,7 @@
     "int": 5,
     "unitType": "Sword",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Man",
@@ -3319,7 +3319,7 @@
     "int": 8,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Man",
     "skill": {
@@ -3356,7 +3356,7 @@
     "unitType": "Bow",
     "traits": [
       "Valor",
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Earth",
     "skill": {
@@ -3496,7 +3496,7 @@
     "int": 7,
     "unitType": "Bow",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Earth",
@@ -3787,7 +3787,7 @@
     "int": 8,
     "unitType": "Spear",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Earth",
     "skill": {
@@ -3859,7 +3859,7 @@
     "int": 6,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Man",
     "skill": {
@@ -3895,7 +3895,7 @@
     "int": 7,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Earth",
     "skill": {
@@ -3931,7 +3931,7 @@
     "int": 5,
     "unitType": "Spear",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Man",
     "skill": {
@@ -4177,7 +4177,7 @@
     "int": 9,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Man",
     "skill": {
@@ -4213,7 +4213,7 @@
     "int": 8,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Earth",
     "skill": {
@@ -4285,7 +4285,7 @@
     "int": 6,
     "unitType": "Ram",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -4393,7 +4393,7 @@
     "int": 4,
     "unitType": "Horse",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -4429,7 +4429,7 @@
     "int": 7,
     "unitType": "Bow",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Man",
@@ -4503,7 +4503,7 @@
     "unitType": "Horse",
     "traits": [
       "Charm",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -4574,7 +4574,7 @@
     "unitType": "Sword",
     "traits": [
       "Ambush",
-      "Revival"
+      "Undying"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -4646,8 +4646,8 @@
     "int": 9,
     "unitType": "Horse",
     "traits": [
-      "Barricade",
-      "Recruit"
+      "Fence",
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -4683,7 +4683,7 @@
     "int": 2,
     "unitType": "Horse",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -4895,7 +4895,7 @@
     "int": 7,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -4965,7 +4965,7 @@
     "int": 1,
     "unitType": "Spear",
     "traits": [
-      "Revival"
+      "Undying"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -5074,7 +5074,7 @@
     "int": 1,
     "unitType": "Horse",
     "traits": [
-      "Revival"
+      "Undying"
     ],
     "attribute": "Earth",
     "skill": {
@@ -5110,7 +5110,7 @@
     "int": 1,
     "unitType": "Bow",
     "traits": [
-      "Revival"
+      "Undying"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -5214,7 +5214,7 @@
     "int": 3,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Man",
     "skill": {
@@ -5250,7 +5250,7 @@
     "int": 8,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -5467,7 +5467,7 @@
     "unitType": "Bow",
     "traits": [
       "Valor",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -5503,7 +5503,7 @@
     "int": 7,
     "unitType": "Horse",
     "traits": [
-      "Revival",
+      "Undying",
       "Valor"
     ],
     "attribute": "Earth",
@@ -5540,7 +5540,7 @@
     "int": 2,
     "unitType": "Bow",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -5610,8 +5610,8 @@
     "int": 8,
     "unitType": "Bow",
     "traits": [
-      "Barricade",
-      "Recruit"
+      "Fence",
+      "Regen"
     ],
     "attribute": "Earth",
     "skill": {
@@ -5822,7 +5822,7 @@
     "int": 6,
     "unitType": "Spear",
     "traits": [
-      "Revival"
+      "Undying"
     ],
     "attribute": "Man",
     "skill": {
@@ -5892,7 +5892,7 @@
     "int": 7,
     "unitType": "Bow",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Earth",
@@ -5929,7 +5929,7 @@
     "int": 1,
     "unitType": "Spear",
     "traits": [
-      "Revival",
+      "Undying",
       "Valor"
     ],
     "attribute": "Earth",
@@ -5966,7 +5966,7 @@
     "int": 5,
     "unitType": "Horse",
     "traits": [
-      "Revival"
+      "Undying"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -6111,7 +6111,7 @@
     "unitType": "Bow",
     "traits": [
       "Ambush",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -6147,7 +6147,7 @@
     "int": 8,
     "unitType": "Ram",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Heaven",
@@ -6364,7 +6364,7 @@
     "int": 8,
     "unitType": "Horse",
     "traits": [
-      "Barricade",
+      "Fence",
       "Charm"
     ],
     "attribute": "Earth",
@@ -6475,7 +6475,7 @@
     "unitType": "Spear",
     "traits": [
       "Valor",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Man",
     "skill": {
@@ -6511,7 +6511,7 @@
     "int": 7,
     "unitType": "Spear",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Heaven",
     "skill": {
@@ -6547,7 +6547,7 @@
     "int": 6,
     "unitType": "Bow",
     "traits": [
-      "Barricade"
+      "Fence"
     ],
     "attribute": "Man",
     "skill": {
@@ -6653,7 +6653,7 @@
     "int": 5,
     "unitType": "Bow",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Man",
     "skill": {
@@ -6795,7 +6795,7 @@
     "int": 8,
     "unitType": "Bow",
     "traits": [
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Man",
     "skill": {
@@ -6833,7 +6833,7 @@
     "traits": [
       "Valor",
       "Charm",
-      "Recruit"
+      "Regen"
     ],
     "attribute": "Man",
     "skill": {

@@ -222,6 +222,12 @@
 			}
 		},
 		{
+			"includes": ["src/content/screenshots.json"],
+			"formatter": {
+				"enabled": false
+			}
+		},
+		{
 			"includes": ["public/**"],
 			"formatter": {
 				"enabled": false

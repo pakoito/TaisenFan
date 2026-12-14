@@ -65,10 +65,11 @@ export type PlayerStats = {
 	offlineRank: number; // 0x0C u32 — offline 熟練度 XP (drives 級/品 ladder)
 	onlineRank: number; // 0x10 u32 — online rank XP (max 12000, drives Wi-Fi title)
 	/**
-	 * 0x14 u32 — 兵糧 training currency, +100/drill. Earned per drill and spent
-	 * in DUEL → Strategy Counter. Starts at 100. The on-screen 総兵糧 may be a
-	 * cumulative/derived total, distinct from this stored balance. (The
-	 * xp-tracking counter at 0x18 is NOT food.)
+	 * 0x14 u32 — 兵糧, which the game calls EXP: spent on Sage Training, earned
+	 * after each battle (+100 per drill) and by clearing CONQUEST stages.
+	 * Starts at 100. The on-screen 総兵糧 may be a cumulative/derived total,
+	 * distinct from this stored balance. (The xp-tracking counter at 0x18 is
+	 * NOT this field.)
 	 */
 	food: number;
 	/**

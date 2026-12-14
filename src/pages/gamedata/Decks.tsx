@@ -47,7 +47,7 @@ export function Decks() {
 
 	return (
 		<>
-			<PageHead title='Duel Decks' />
+			<PageHead title='DUEL Decks' />
 
 			<div className='mb-5 flex flex-wrap gap-4 bg-surface-high p-4'>
 				<SearchFilter

@@ -1,10 +1,10 @@
 # Deck Archetypes
 
-> **Terminology Note:** This guide uses TaisenFan's English translations. Key terms: POW (combat power), INT (intelligence), MP (resource for Skills), HP (unit health), Skill (special abilities), Sage (non-combat advisor cards), Command (team buff Skills), Trait (passive abilities like Ambush, Valor, Charm).
+> **Terminology Note:** This guide uses the game's English terms. Key terms: POW (combat power), INT (intelligence), MP (resource for Skills), HP (unit health), Skill (special abilities), Sage (non-combat advisor cards), Command (team buff Skills), Trait (passive abilities like Ambush, Valor, Charm).
 
 ## Overview
 
-This guide covers the standard deck archetypes for general play, WiFi matches, and VS mode. These are the "meta" deck types that form the backbone of competitive play.
+This guide covers the standard deck archetypes for general play: Wi-Fi battles and wireless battles. These are the "meta" deck types that form the backbone of competitive play.
 
 For DUEL mode-specific strategies against CPU opponents, see [Deck Strategies](/guides/deck-strategies). For CONQUEST progression, see [CONQUEST Guide](/guides/conquest).
 
@@ -118,7 +118,7 @@ Rogue represents the independent warlords, bandits, and heroes who didn't align 
 - Debuffs include Death Ploy and Block Retreat.
 - Unique Skills like Assassin Toxin blend damage and debuff.
 
-**Affinity Types:** Rogue has all three affinities (Heaven, Earth, Man) because its Sages don't share a unified attribute pattern.
+**Affinity Types:** Rogue has all three affinities (Heaven, Earth, Man) because its Sages don't share a unified affinity pattern.
 
 **Build Warning:** Rogue has only one 2-Cost Lord, and he's not particularly strong. Decks built purely from Rogue tend to have awkward Cost distributions.
 
@@ -269,7 +269,7 @@ Build an all-Horse deck. Activate Speed Order and use Chain Charges to rapidly e
 **Strengths:**
 - Overwhelming mobility
 - Chain Charges devastate isolated units
-- Zhang Liao's Valor helps in duels
+- Zhang Liao's Valor helps in Clashes
 
 **Weaknesses:**
 - Spear-heavy decks are a nightmare
@@ -294,7 +294,7 @@ SR Guan Yu's Command grants POW+3 plus HP recovery that exceeds maximum. The rec
 | SR Guan Yu | 3 | Horse | Heaven | Charm/Valor/Regen | 10/7 | Loyal Order |
 
 **Core Strategy:**
-Guan Yu's massive stats let him dominate without Skills. Use Loyal Order to push into enemy territory with overheal, then maintain pressure with Regen while waiting for the next Skill. The HP recovery lets you either lead aggressively or recover after taking damage.
+Guan Yu's massive stats let him dominate without Skills. Use Loyal Order to push into the enemy's half with overheal, then maintain pressure with Regen while waiting for the next Skill. The HP recovery lets you either lead aggressively or recover after taking damage.
 
 **Sample Deck:**
 | Card | Cost | Type | Affinity | Traits | POW/INT | Skill |
@@ -853,7 +853,7 @@ High-cost elite units with fewer cards but higher individual POW.
 Typically 3/2.5/1.5/1 or 2.5/2.5/2/1 for maximum POW per card.
 
 **Core Strategy:**
-Each card is a powerhouse. Lose fewer duels, maintain field presence, overwhelm with raw stats. Sage abilities matter more with fewer targets.
+Each card is a powerhouse. Lose fewer Clashes, maintain field presence, overwhelm with raw stats. Sage abilities matter more with fewer targets.
 
 **Sample (Speed Focus):**
 | Card | Cost | Type | Affinity | Traits | POW/INT | Skill |
@@ -1016,6 +1016,6 @@ R Lady Zou's Bitter Dance has unique effects.
 ## Additional References
 
 - [DUEL Guide](/guides/duel) - Stage listings and difficulty
-- [Deck Strategies](/guides/deck-strategies) - DUEL-specific S-rank tactics
+- [Deck Strategies](/guides/deck-strategies) - DUEL-specific S Rank tactics
 - [CONQUEST Guide](/guides/conquest) - Story mode progression
 - [Beginners Guide](/guides/beginners) - Basic mechanics

@@ -24,14 +24,19 @@ export type UnitType = (typeof UNIT_TYPES)[number];
 
 export const TRAITS = [
 	'Ambush',
-	'Revival',
+	'Undying',
 	'Valor',
-	'Barricade',
+	'Fence',
 	'Charm',
-	'Recruit',
+	'Regen',
 	'FlyingGeneral',
 ] as const;
 export type Trait = (typeof TRAITS)[number];
+
+/** How a trait reads on the page: the game's names, and Lu Bu's own trait in two words. */
+export function traitLabel(trait: string): string {
+	return trait === 'FlyingGeneral' ? 'Flying General' : trait;
+}
 
 export const ATTRIBUTES = ['Heaven', 'Earth', 'Man'] as const;
 export type Attribute = (typeof ATTRIBUTES)[number];

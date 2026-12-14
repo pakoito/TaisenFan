@@ -1,5 +1,16 @@
 import {Link} from 'react-router';
 import {PageHead} from '@/components/PageHead';
+import {ScreenshotGallery} from '@/components/ScreenshotGallery';
+import {SCREENSHOTS} from '@/lib/screenshots';
+
+/** This version: the lettering drawn into the game's pictures. */
+const WHATS_NEW: readonly string[] = [
+	"The lettering in the game's pictures is English now, drawn in pixel fonts made for this patch: menus, screen titles and 35 round buttons.",
+	'Battles: the board, the line-up before a fight, the placement prompts and the labels of the live battle.',
+	'Results and mastery: KILLS, EXP and the score page, the MASTERY screen and all 56 proficiency titles.',
+	'The Card Gallery and Deck Building: headers, tabs, sort labels, the Heaven, Earth and Man icons, and all 212 card names of the gallery.',
+	"DUEL's drill list with its EASY, NORMAL and HARD medallions, the sage's training panel, and the CONQUEST map's gold, regions, goals and faction labels.",
+];
 
 export function Home() {
 	return (
@@ -19,7 +30,8 @@ export function Home() {
 				<p className='mx-auto max-w-lg text-text-faint leading-relaxed'>
 					A fan translation patch for the Nintendo DS real-time strategy card
 					game set in the Three Kingdoms era of China. Menus, cards, skills,
-					cutscenes, and guides, all in English.
+					cutscenes, and now the lettering on the game's screens, all in
+					English.
 				</p>
 			</section>
 
@@ -40,20 +52,75 @@ export function Home() {
 				</div>
 			</section>
 
+			{/* What's New — this version */}
+			<section className='mx-auto mb-20 max-w-3xl'>
+				<InscriptionHeader>What's New</InscriptionHeader>
+				<div className='chronicle-scroll mt-8 bg-surface-low p-6'>
+					<p className='mb-4 font-serif text-gold-dim'>
+						The picture update: the words drawn into the game's pictures, which
+						text patches cannot reach, now read in English.
+					</p>
+					<ul className='flex flex-col gap-3 text-sm text-text-muted leading-relaxed'>
+						{WHATS_NEW.map(item => (
+							<li className='flex gap-3' key={item}>
+								<span aria-hidden='true' className='text-cinnabar-light'>
+									◆
+								</span>
+								<span>{item}</span>
+							</li>
+						))}
+					</ul>
+					<p className='mt-4 text-text-dim text-xs'>
+						Still in Japanese: the rank plates, the town and chapter plates of
+						the CONQUEST map, and a few screens we have not reached yet.
+					</p>
+				</div>
+			</section>
+
+			{/* Screenshots — before / after */}
+			{SCREENSHOTS.length > 0 ? (
+				<section className='mx-auto mb-20 max-w-6xl'>
+					<InscriptionHeader>Screenshots</InscriptionHeader>
+					<p className='mx-auto mt-6 mb-10 max-w-lg text-center text-sm text-text-faint'>
+						Tap a screenshot, or press Before, to see the same screens before
+						this update.
+					</p>
+					<ScreenshotGallery shots={SCREENSHOTS} />
+				</section>
+			) : null}
+
 			{/* What's Translated */}
 			<section className='mx-auto mb-20 max-w-3xl'>
 				<InscriptionHeader>What's Translated</InscriptionHeader>
-				<div className='mt-8 grid grid-cols-2 gap-6 md:grid-cols-4'>
-					<StatBlock label='Card Data' value='192 Lords' />
+				<h3 className='mt-8 text-center font-sans text-text-dim text-xs uppercase tracking-wider'>
+					Text
+				</h3>
+				<div className='mt-4 grid grid-cols-2 gap-6 md:grid-cols-4'>
+					<StatBlock label='Lord Cards' value='192 Lords' />
 					<StatBlock label='Sage Cards' value='20 Sages' />
-					<StatBlock label='Scripts' value='200+ Scenes' />
-					<StatBlock label='UI Strings' value='Menus & HUD' />
+					<StatBlock label='Cutscenes & Tutorials' value='200 Scripts' />
+					<StatBlock label='Menu Text' value='460 Strings' />
 				</div>
 				<div className='mt-6 grid grid-cols-2 gap-6 md:grid-cols-4'>
 					<StatBlock label='Skill Descriptions' value='All 192' />
-					<StatBlock label='Campaign' value='6 Chapters' />
-					<StatBlock label='Duel Mode' value='80 CPU Decks' />
-					<StatBlock label='Tutorials' value='All Modes' />
+					<StatBlock label='CONQUEST' value='6 Chapters' />
+					<StatBlock label='DUEL' value='80 CPU Decks' />
+					<StatBlock label='Glossary' value='92 Topics' />
+				</div>
+				<h3 className='mt-10 text-center font-sans text-text-dim text-xs uppercase tracking-wider'>
+					Pictures
+				</h3>
+				<div className='mt-4 grid grid-cols-2 gap-6 md:grid-cols-4'>
+					<StatBlock label='Menus & Titles' value='23 Rows · 31 Titles' />
+					<StatBlock label='Round Buttons' value='35 Buttons' />
+					<StatBlock label='Battle Screens' value='Board & Line-up' />
+					<StatBlock label='Results & Mastery' value='56 Titles' />
+				</div>
+				<div className='mt-6 grid grid-cols-2 gap-6 md:grid-cols-4'>
+					<StatBlock label='Card Gallery' value='212 Card Names' />
+					<StatBlock label='Name & Skill Plates' value='1,416 Plates' />
+					<StatBlock label='DUEL Drill List' value='Easy · Normal · Hard' />
+					<StatBlock label='CONQUEST Map' value='Gold · Regions · Goals' />
 				</div>
 			</section>
 
@@ -67,13 +134,13 @@ export function Home() {
 						to='/gamedata/lords'
 					/>
 					<DataLink
-						description='20 advisors with tactics and formation abilities.'
+						description='20 Sages with Tactics and Formation Abilities.'
 						title='Sage Cards'
 						to='/gamedata/sages'
 					/>
 					<DataLink
 						description='80 CPU decks across Easy, Normal, and Hard.'
-						title='Duel Decks'
+						title='DUEL Decks'
 						to='/gamedata/decks'
 					/>
 				</div>
@@ -127,9 +194,9 @@ export function Home() {
 						castle.
 					</p>
 					<p className='mb-4'>
-						The game features a 6-chapter campaign, 80 duel stages across 3
-						difficulties, 192 lord cards across 4 factions (Wei, Shu, Wu, and
-						Other), 20 sage advisors, and deep deck-building mechanics with an
+						The game features a 6-chapter campaign, 80 DUEL stages across 3
+						difficulties, 192 Lord Cards across 4 factions (Wei, Shu, Wu, and
+						Rogue), 20 Sage Cards, and deep deck-building mechanics with an
 						8-cost system.
 					</p>
 					<p>

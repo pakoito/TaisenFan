@@ -5,7 +5,11 @@ import {
 	CollapsibleTrigger,
 } from '@/components/ui/collapsible';
 import {useRom} from '@/contexts/useRom';
-import type {SageAbility, SageCard as SageCardType} from '@/types/gamedata';
+import type {
+	SageAbility,
+	SageCard as SageCardType,
+	SageDialogue,
+} from '@/types/gamedata';
 import {factionBorder, factionHeaderBg} from '@/utils/faction';
 import {RangeImage} from './RangeImage';
 import {RarityBadge} from './RarityBadge';
@@ -78,6 +82,7 @@ export function SageCard({sage}: Props) {
 						<p className='text-sm text-text-muted'>
 							&ldquo;{sage.battleCry}&rdquo;
 						</p>
+						<TrainingLines dialogue={sage.dialogue} />
 					</CollapsibleContent>
 				</Collapsible>
 
@@ -127,6 +132,36 @@ function AbilityBlock({
 			<p className='whitespace-pre-line text-sm text-text-muted'>
 				{ability.description}
 			</p>
+		</div>
+	);
+}
+
+/** What the sage says on picking each command of the training panel, by the game's names for them. */
+const TRAINING_LINES: readonly {key: keyof SageDialogue; label: string}[] = [
+	{key: 'training', label: 'Field Training'},
+	{key: 'tokkun', label: 'Special Training'},
+	{key: 'mockBattle', label: 'Spar'},
+	{key: 'hunting', label: 'Hunt'},
+];
+
+function TrainingLines({dialogue}: {dialogue: SageDialogue}) {
+	return (
+		<div className='mt-4'>
+			<div className='mb-2 font-medium font-sans text-text-dim text-xs uppercase tracking-wider'>
+				Sage Training
+			</div>
+			<dl className='flex flex-col gap-1.5 text-sm'>
+				{TRAINING_LINES.map(line => (
+					<div className='flex gap-3' key={line.key}>
+						<dt className='w-28 shrink-0 pt-0.5 font-sans text-text-faint text-xs uppercase tracking-wider'>
+							{line.label}
+						</dt>
+						<dd className='whitespace-pre-line text-text-muted'>
+							&ldquo;{dialogue[line.key]}&rdquo;
+						</dd>
+					</div>
+				))}
+			</dl>
 		</div>
 	);
 }
