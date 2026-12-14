@@ -22,32 +22,32 @@
     {
         "slug": "drill-list",
         "title": "DUELS list",
-        "caption": "Choosing a stage in DUELS. The DIFFICULTY frame, the Easy, Normal and Hard medallions and the ENEMY LORDS label are now in English."
+        "caption": "Choosing a stage in DUELS. The DIFFICULTY frame, the Easy, Normal and Hard medallions and the ENEMY LORDS label are now in English, and the enemy lords' cards show their names in place of initials."
     },
     {
         "slug": "sage-training",
         "title": "Sage training",
-        "caption": "Your sage trains before a battle in DUELS. The gauge labels, the training buttons and the EXP counter are now in English."
+        "caption": "Your sage trains before a battle in DUELS. The gauge labels, the training buttons and the EXP counter are now in English, and the sage's name plate is redrawn in the patch's own lettering."
     },
     {
         "slug": "battle-lineup",
         "title": "Battle line-up",
-        "caption": "The line-up before a battle. WIN, LOSS, WIN RATE and RECORD are now in English."
+        "caption": "The line-up before a battle. WIN, LOSS, WIN RATE and RECORD are now in English, and the cards show the lords' names in place of initials."
     },
     {
         "slug": "choose-ability",
         "title": "Choosing an ability",
-        "caption": "Before the battle you choose your sage's ability. The prompt, the TACTICS and FORM tabs, ENEMY LORDS and the board's CASTLE and GATE are now in English."
+        "caption": "Before the battle you choose your sage's ability. The prompt, the TACTICS and FORM tabs, ENEMY LORDS and the board's CASTLE and GATE are now in English, and the cards show names in place of initials."
     },
     {
         "slug": "place-sage",
         "title": "Placing your sage",
-        "caption": "The battle board. ENEMY SIDE, YOUR SIDE, GATE, CASTLE and the placement prompt are now in English."
+        "caption": "The battle board. ENEMY SIDE, YOUR SIDE, GATE, CASTLE and the placement prompt are now in English, and your lords and sage are listed by name in place of initials."
     },
     {
         "slug": "live-battle",
         "title": "Live battle",
-        "caption": "In battle. The board now reads ENEMY SIDE, YOUR SIDE and GATE, the cards show P and I, and the coin by the gauge shows an icon in place of a kanji."
+        "caption": "In battle. The board now reads ENEMY SIDE, YOUR SIDE and GATE, the cards show P and I, the coin by the gauge shows an icon in place of a kanji, and the units and your lords are named in place of initials."
     },
     {
         "slug": "results-rating",
@@ -82,17 +82,17 @@
     {
         "slug": "deck-picker",
         "title": "Deck picker",
-        "caption": "Choosing a deck. SELECT A DECK, the FACTION BONUS! banner and the EDIT, RENAME, SAGE, COLORS and DELETE buttons are now in English."
+        "caption": "Choosing a deck. SELECT A DECK, the FACTION BONUS! banner and the EDIT, RENAME, SAGE, COLORS and DELETE buttons are now in English, and the deck's lords are named in full."
     },
     {
         "slug": "sage-select",
         "title": "Sage select",
-        "caption": "Choosing your deck's sage. The faction tabs, CLEAR and the FACTION BONUS! banner are now in English, and the abilities' coins show icons."
+        "caption": "Choosing your deck's sage. The faction tabs, CLEAR and the FACTION BONUS! banner are now in English, the abilities' coins show icons, and the sages' names are redrawn in the patch's own lettering."
     },
     {
         "slug": "card-build",
         "title": "Deck building",
-        "caption": "Building a deck. The column headings, COST, the FACTION BONUS! banner, the SORT column and the cards' marks and badges are now in English."
+        "caption": "Building a deck. The column headings, COST, the FACTION BONUS! banner, the SORT column and the cards' marks and badges are now in English, and the card names are redrawn in the patch's own lettering."
     },
     {
         "slug": "card-gallery",
@@ -122,11 +122,11 @@
     {
         "slug": "conquest-region",
         "title": "CONQUEST: region panel",
-        "caption": "A region's panel on the CONQUEST map. COST and INCOME are now in English."
+        "caption": "A region's panel on the CONQUEST map. COST and INCOME are now in English, and the lord's card shows his name in place of initials."
     },
     {
         "slug": "conquest-lineup",
         "title": "CONQUEST: line-up",
-        "caption": "Sending lords into battle on the CONQUEST map. The VS seal, COST and MP GAUGE are now in English."
+        "caption": "Sending lords into battle on the CONQUEST map. The VS seal, COST and MP GAUGE are now in English, and the cards on both sides show names in place of initials."
     }
 ]
