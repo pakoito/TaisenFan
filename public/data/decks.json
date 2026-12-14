@@ -1409,7 +1409,7 @@
     "deckNo": 18,
     "deckIndex": 16,
     "name": "Ma Liang Army",
-    "description": "Ma Liang's 'Line Revival' revives one\nfallen Unit where it died. A Unit that\nfell in the enemy's half revives in its\nown half instead.",
+    "description": "Ma Liang's 'Line Revival' revives one\nfallen Unit where it died. A Unit that\nfell on the enemy's side revives on its\nown side instead.",
     "totalCost": 7,
     "stage": 3,
     "mapType": 2,

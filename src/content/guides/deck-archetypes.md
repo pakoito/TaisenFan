@@ -294,7 +294,7 @@ SR Guan Yu's Command grants POW+3 plus HP recovery that exceeds maximum. The rec
 | SR Guan Yu | 3 | Horse | Heaven | Charm/Valor/Regen | 10/7 | Loyal Order |
 
 **Core Strategy:**
-Guan Yu's massive stats let him dominate without Skills. Use Loyal Order to push into the enemy's half with overheal, then maintain pressure with Regen while waiting for the next Skill. The HP recovery lets you either lead aggressively or recover after taking damage.
+Guan Yu's massive stats let him dominate without Skills. Use Loyal Order to push into the enemy's side with overheal, then maintain pressure with Regen while waiting for the next Skill. The HP recovery lets you either lead aggressively or recover after taking damage.
 
 **Sample Deck:**
 | Card | Cost | Type | Affinity | Traits | POW/INT | Skill |

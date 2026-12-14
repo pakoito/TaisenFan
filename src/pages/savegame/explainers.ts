@@ -31,11 +31,11 @@ export const EXPLAINERS = {
 	chapterAlwaysListed:
 		'Chapter 1 and the prologue are always in the CONQUEST chapter list.',
 	chapterStage3:
-		'Offers stage III in the chapter’s stage list (profile 0x456). The game opens it once stages I and II have both been cleared.',
+		'Offers Part 3 in the chapter’s list of Parts (profile 0x456). The game opens it once Parts 1 and 2 have both been cleared.',
 	scenarioClears:
-		'Times cleared (クリア回数), shown in the stage list. Kept in the campaign save block.',
+		'Times cleared (クリア回数), shown in the list of Parts. Kept in the campaign save block.',
 	scenarioBest:
-		'Best score (最高得点), shown in the stage list. 5000 until beaten. Kept in the campaign save block.',
+		'Best score (最高得点), shown in the list of Parts. 5000 until beaten. Kept in the campaign save block.',
 	warringStates:
 		'The last entry of the CONQUEST chapter list (profile 0x455 bit 5). The game lists it after a clear in Chapter 6.',
 
@@ -65,7 +65,7 @@ export const EXPLAINERS = {
 	masterySpear:
 		'Spear mastery (0-999): raised by foes your Spears Thrust down.',
 	masteryBow: 'Bow mastery (0-999): raised by foes your Bows shoot down.',
-	masteryDefeat: 'Defeats mastery (0-999): raised by the Battle Rating’s rank.',
+	masteryDefeat: 'Kills mastery (0-999): raised by the Battle Rating’s rank.',
 	masterySiege: 'Siege mastery (0-999): raised by the Battle Rating’s rank.',
 	masteryDefense:
 		'Defense mastery (0-999): raised by the Battle Rating’s rank.',

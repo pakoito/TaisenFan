@@ -416,7 +416,7 @@ Primarily Shu faction. Hits random targets in range.
 |-------|------|----|-------|------|-------|
 | Lightning | C Xiahou Yueji, R Xu Shu, C Lei Bo | 6 | 3 | 25 | Random targeting |
 | Judgment Bolt | DS Guan Yu | 8 | 4 | 25 | Self-centered AoE |
-| Guard Thunder | DS Ma Liang | 8 | 5 | 35 | Your own half only |
+| Guard Thunder | DS Ma Liang | 8 | 5 | 35 | Your own side only |
 
 **Lightning Formula:**
 ```

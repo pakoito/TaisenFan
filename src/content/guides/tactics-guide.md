@@ -95,7 +95,7 @@ Every non-Horse deck needs at least one Spear. Without Spears, enemy Horse will 
 
 **High-POW Spear**
 - Combat anchor - apply pressure while allies support
-- Lead the advance into the enemy's half
+- Lead the advance into the enemy's side
 - Siege threat that demands response
 
 **Low-POW Spear**

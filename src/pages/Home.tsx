@@ -7,7 +7,7 @@ import {SCREENSHOTS} from '@/lib/screenshots';
 const WHATS_NEW: readonly string[] = [
 	"The lettering in the game's pictures is English now, drawn in pixel fonts made for this patch: menus, screen titles and 35 round buttons.",
 	'Battles: the board, the line-up before a fight, the placement prompts and the labels of the live battle.',
-	'Results and mastery: KILLS, EXP and the score page, the MASTERY screen and all 56 proficiency titles.',
+	'Results and mastery: KILLS, EXP and the score page, the MASTERY screen and all 56 mastery titles.',
 	'The Card Gallery and Deck Building: headers, tabs, sort labels, the Heaven, Earth and Man icons, and all 212 card names of the gallery.',
 	"DUEL's drill list with its EASY, NORMAL and HARD medallions, the sage's training panel, and the CONQUEST map's gold, regions, goals and faction labels.",
 ];

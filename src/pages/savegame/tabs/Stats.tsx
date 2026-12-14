@@ -16,7 +16,7 @@ const MASTERY_FIELDS: {key: MasteryKey; label: string; explainer: string}[] = [
 	},
 	{key: 'spear', label: 'Spear', explainer: EXPLAINERS.masterySpear},
 	{key: 'bow', label: 'Bow', explainer: EXPLAINERS.masteryBow},
-	{key: 'defeat', label: 'Defeats', explainer: EXPLAINERS.masteryDefeat},
+	{key: 'defeat', label: 'Kills', explainer: EXPLAINERS.masteryDefeat},
 	{key: 'siege', label: 'Siege', explainer: EXPLAINERS.masterySiege},
 	{key: 'defense', label: 'Defense', explainer: EXPLAINERS.masteryDefense},
 	{key: 'duel', label: 'Clash', explainer: EXPLAINERS.masteryDuel},

@@ -83,7 +83,7 @@ const CHAPTERS: {key: ChapterKey; title: string; subtitle: string}[] = [
 	},
 ];
 
-const STAGE_LABELS = ['Stage I', 'Stage II', 'Stage III'] as const;
+const STAGE_LABELS = ['Part 1', 'Part 2', 'Part 3'] as const;
 
 /** The record of `entry`'s stage `stage` inside a draft profile. */
 function recordOf(
@@ -225,10 +225,10 @@ function ChapterRow({chapter}: {chapter: (typeof CHAPTERS)[number]}) {
 						title={EXPLAINERS.chapterStage3}
 					>
 						<span className='font-sans text-[10px] text-text-faint uppercase tracking-wider'>
-							Stage III offered
+							Part 3 offered
 						</span>
 						<Switch
-							aria-label={`${chapter.title} stage III offered`}
+							aria-label={`${chapter.title} Part 3 offered`}
 							checked={state.stage3}
 							disabled={!state.listed}
 							onCheckedChange={checked => {
@@ -299,9 +299,9 @@ export function Campaign() {
 			<section className='border-border-dim border-l-2 bg-surface-low/40 p-3 text-text-faint text-xs'>
 				The CONQUEST (戦略ノ章) chapter list always has the prologue (序章) and
 				Chapter 1. Each later chapter, then Warring States, is{' '}
-				<span className='text-text-muted'>LISTED</span> once a stage of the one
-				before it is cleared. A chapter offers stages I and II;{' '}
-				<span className='text-text-muted'>STAGE III</span> appears once both are
+				<span className='text-text-muted'>LISTED</span> once a Part of the one
+				before it is cleared. A chapter offers Parts 1 and 2;{' '}
+				<span className='text-text-muted'>PART 3</span> appears once both are
 				cleared. Clear counts and best scores are kept in the campaign save
 				block and survive starting a new campaign. A campaign in progress is
 				kept as it is.

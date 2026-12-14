@@ -23,7 +23,7 @@ const PRESET_BUTTONS: PresetButton[] = [
 	{
 		preset: 'starter',
 		label: 'Starter',
-		hint: 'Every DUEL difficulty, CONQUEST chapter and stage III, Lord, and Sage unlocked; no completion or outcomes recorded.',
+		hint: 'Every DUEL difficulty, CONQUEST chapter and Part 3, Lord, and Sage unlocked; no completion or outcomes recorded.',
 	},
 	{
 		preset: 'full',

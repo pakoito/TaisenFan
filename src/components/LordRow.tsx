@@ -182,7 +182,8 @@ function SkillDetail({lord}: {lord: LordCard}) {
 				</div>
 			</div>
 			<div className='mb-2 font-sans text-text-dim text-xs uppercase tracking-wider'>
-				{lord.skill.range.replaceAll('_', ' ')} · {lord.skill.duration}
+				{lord.skill.range.replaceAll('_', ' ')} · Duration:{' '}
+				{lord.skill.duration}
 			</div>
 			<p className='whitespace-pre-line text-sm text-text-muted leading-relaxed'>
 				{lord.skill.description}

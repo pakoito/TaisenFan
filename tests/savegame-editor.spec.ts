@@ -110,12 +110,12 @@ test('CONQUEST tab lists chapters as a prefix and edits clear counts', async ({
 		conquest.getByRole('switch', {name: 'Chapter 3 listed'}),
 	).toBeChecked();
 	await expect(
-		conquest.getByRole('spinbutton', {name: 'Chapter 4 Stage I clears'}),
+		conquest.getByRole('spinbutton', {name: 'Chapter 4 Part 1 clears'}),
 	).toBeDisabled();
 
 	// Clear counts are keep-part records.
 	const clears = conquest.getByRole('spinbutton', {
-		name: 'Chapter 1 Stage II clears',
+		name: 'Chapter 1 Part 2 clears',
 	});
 	await clears.fill('3');
 	await expect(clears).toHaveValue('3');

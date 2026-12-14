@@ -17,7 +17,7 @@ Understanding how the AI works is essential for exploiting it:
 - **CPU favors single-target Buffs** over Command skills
 - **CPU Rams just march forward** - easy to predict
 - **CPU positions are fixed** - learn where Ambushes hide
-- **CPU triggers Rally** when down to 1 unit and you have 2+ in their half of the field
+- **CPU triggers Rally** when down to 1 unit and you have 2+ on their side of the field
 
 ---
 
@@ -153,8 +153,8 @@ Understanding how the AI works is essential for exploiting it:
 **Sage:** Li Ru (Link Force - wider range than Iron Chain)
 
 **Strategy:**
-1. Never enter the enemy's half with anyone except Huang Yueying
-2. Fight only visible enemies near your own half (kill or chase off)
+1. Never enter the enemy's side with anyone except Huang Yueying
+2. Fight only visible enemies near your own side (kill or chase off)
 3. At MP ~3.5, deploy Huang Yueying from castle toward far side
 4. At MP 4, use Yellow Accel (3× speed)
 5. As Huang Yueying passes center, activate Link Force on visible enemies
@@ -254,7 +254,7 @@ When aiming for an S Rank (30,000+ points):
 - **Minimize deaths** - losing units hurts your score badly
 - **Maximize enemy deaths** - but don't lose your own units doing it
 - **Speed matters for castle fall bonus** - but only if you're fast
-- **Manage Rally timing** - don't trigger it accidentally by having 2+ units in the enemy's half when they're down to 1 unit
+- **Manage Rally timing** - don't trigger it accidentally by having 2+ units on the enemy's side when they're down to 1 unit
 
 ---
 

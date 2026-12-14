@@ -20,7 +20,7 @@ A unit at half HP can take nearly the entire battle to naturally recover. Every 
 
 ### Castle Revival System
 
-When a unit dies, a revive timer counts down before it reappears at your castle. If a unit dies deep in the enemy's half, the long trip back to the action means it's out of the fight for ages.
+When a unit dies, a revive timer counts down before it reappears at your castle. If a unit dies deep in the enemy's side, the long trip back to the action means it's out of the fight for ages.
 
 > **Tip:** Don't overextend. Dying far from home is a big punishment.
 
@@ -224,7 +224,7 @@ Understanding how the AI works helps you exploit it:
 
 **Historical Context:** The Yellow Turban Rebellion of 184 AD marked the beginning of the end for the Han Dynasty. Religious leader Zhang Jiao led peasant uprisings across China.
 
-### Stage I - Cao Cao's Campaign
+### Part 1 - Cao Cao's Campaign
 
 | Detail | Info |
 |---|---|
@@ -255,7 +255,7 @@ This is your tutorial. The difficulty is low, and you won't get stuck here.
 
 > **Note:** You can't collect all events in one playthrough due to cost limits. Split them across multiple runs.
 
-### Stage II - Liu Bei's Campaign
+### Part 2 - Liu Bei's Campaign
 
 | Detail | Info |
 |---|---|
@@ -267,7 +267,7 @@ This is your tutorial. The difficulty is low, and you won't get stuck here.
 | **Objective** | Eliminate the Yellow Turbans |
 | **Reward Card** | Cao Zhang (曹彰) - 2 cost Spear, 7/5, Charge Tactics |
 
-A bit harder than Stage I, but still manageable. Enemies start using basic skills. You'll encounter your first ambush units (伏兵) - hidden enemies that appear when you step on them.
+A bit harder than Part 1, but still manageable. Enemies start using basic skills. You'll encounter your first ambush units (伏兵) - hidden enemies that appear when you step on them.
 
 **Strategy:**
 - Send expendable units first to trigger ambushes
@@ -282,7 +282,7 @@ A bit harder than Stage I, but still manageable. Enemies start using basic skill
 | Liu Bei's Will | Fight Zhang Jiao with R Liu Bei | 500 |
 | Jian Yong and Liu Bei | Battle in 184 using Jian Yong and R Liu Bei | 500 |
 
-### Stage III - Hero's Campaign
+### Part 3 - Hero's Campaign
 
 | Detail | Info |
 |---|---|
@@ -299,7 +299,7 @@ This is your first real challenge. Pingyuan is on the opposite side of the map f
 - Don't rush. You have 24 months, so take your time.
 - Buy units from merchants to build strength before pushing
 - The 1000-gold units are often better than 2000-gold ones here
-- SR Zuo Ci can be bought for 500 gold in this stage if you're patient
+- SR Zuo Ci can be bought for 500 gold in this Part if you're patient
 
 ---
 
@@ -307,7 +307,7 @@ This is your first real challenge. Pingyuan is on the opposite side of the map f
 
 **Historical Context:** After the Yellow Turban Rebellion, warlord Dong Zhuo seized control of the Han court. A coalition of lords formed to oppose his tyranny.
 
-### Stage I - Cao Cao vs Dong Zhuo
+### Part 1 - Cao Cao vs Dong Zhuo
 
 | Detail | Info |
 |---|---|
@@ -328,7 +328,7 @@ You start allied with the Coalition, Shu, and Wu.
 **Strategy:**
 - Lu Bu with his Unrivaled skill is scary. If you can't beat him, take the long way around Luoyang.
 - Prepare for the alliance break - fortify your HQ before December
-- The core of this stage is learning to handle ambushes. Low-intelligence units take more ambush damage.
+- The core of this Part is learning to handle ambushes. Low-intelligence units take more ambush damage.
 
 **Events:**
 | Event | Condition | Reward |
@@ -339,7 +339,7 @@ You start allied with the Coalition, Shu, and Wu.
 | Cao Family Power | Dec 189 - Jun 190, defend with SR Cao Cao and Cao Hong | 500 |
 | Tiger Strength | Win a battle using SR Cao Cao and R Xu Chu before Dec 190 | 500 |
 
-### Stage II - Sun Jian vs Dong Zhuo
+### Part 2 - Sun Jian vs Dong Zhuo
 
 | Detail | Info |
 |---|---|
@@ -351,7 +351,7 @@ You start allied with the Coalition, Shu, and Wu.
 | **Objective** | Capture Changan |
 | **Reward Card** | Ma Liang (馬良) - 1 cost Spear, 2/7, Guard Thunder |
 
-This stage has lots of Wu SR and R cards available from merchants. A great opportunity to build your collection.
+This Part has lots of Wu SR and R cards available from merchants. A great opportunity to build your collection.
 
 **Suggested Route:** Changsha → Lingling → Jiangxia/Wuling → Jiangling → Xiangyang → Hanzhong or Luoyang → Changan
 
@@ -366,7 +366,7 @@ This stage has lots of Wu SR and R cards available from merchants. A great oppor
 
 > **Note:** For "Zu Mao's Struggle," you need a time-out victory, not a castle victory. If you win by destroying Hua Xiong's castle, he retreats and the event doesn't trigger.
 
-### Stage III - Hero's Campaign
+### Part 3 - Hero's Campaign
 
 | Detail | Info |
 |---|---|
@@ -377,7 +377,7 @@ This stage has lots of Wu SR and R cards available from merchants. A great oppor
 | **Time Limit** | 18 months |
 | **Objective** | Capture Changan |
 
-Unlike Stages I and II, you have no allies here. Everyone is your enemy.
+Unlike Parts 1 and 2, you have no allies here. Everyone is your enemy.
 
 **Strategy:**
 - The shortest path goes through Luoyang (Cao Cao) and requires fighting Lu Bu. Avoid if you can't handle them.
@@ -396,7 +396,7 @@ Unlike Stages I and II, you have no allies here. Everyone is your enemy.
 
 **Historical Context:** Following Dong Zhuo's death, China fractured among competing warlords. This chapter covers the era when no single power dominated.
 
-### Stage I - Sun Ce's Campaign
+### Part 1 - Sun Ce's Campaign
 
 | Detail | Info |
 |---|---|
@@ -421,7 +421,7 @@ You only need to control 6 regions total, including your HQ. So you're really on
 
 > **Warning:** For the "Deadly Sorcerer" event, Yu Ji appears late in the chapter (4-5 months left) in Guiji. If you've already captured that city, he won't spawn. Don't take Guiji until you're ready for this event.
 
-### Stage II - Liu Bei's Campaign
+### Part 2 - Liu Bei's Campaign
 
 | Detail | Info |
 |---|---|
@@ -449,7 +449,7 @@ You only need to control 6 regions total, including your HQ. So you're really on
 
 > **Warning:** For the Ji Ling and Yuan Shu events, they can be wiped out by other factions before you reach them. Plan your route to get there first.
 
-### Stage III - Hero's Campaign
+### Part 3 - Hero's Campaign
 
 | Detail | Info |
 |---|---|
@@ -474,7 +474,7 @@ Starting from the northeast corner with 24 months is actually pretty manageable.
 
 **Historical Context:** Lu Bu, the mightiest warrior of the age, carved out his own territory. This chapter focuses on either defeating him or playing as him.
 
-### Stage I - Cao Cao vs Lu Bu
+### Part 1 - Cao Cao vs Lu Bu
 
 | Detail | Info |
 |---|---|
@@ -506,7 +506,7 @@ The objective is to "defeat" Lu Bu, not just capture his regions. You need to el
 | Desperate Defense | Defend against SR Lu Bu using R Xun Yu by Apr 195 | 500 |
 | Blind Xiahou | Win a battle using R Xiahou Dun | 1000 |
 
-### Stage II - Lu Bu's Campaign
+### Part 2 - Lu Bu's Campaign
 
 | Detail | Info |
 |---|---|
@@ -534,7 +534,7 @@ Playing as Lu Bu is actually fun, but the 8-cost limit is tight when you need hi
 | Unrivaled Army | Battle using SR Lu Bu, R Gao Shun, and R Zhang Liao | 500 |
 | Flying General's Daughter | Place SR Lu Bu and R Lu Ji in same city | 500 |
 
-### Stage III - Hero's Campaign
+### Part 3 - Hero's Campaign
 
 | Detail | Info |
 |---|---|
@@ -549,7 +549,7 @@ Playing as Lu Bu is actually fun, but the 8-cost limit is tight when you need hi
 - Capture Lingling, then split your force
 - Take Jiangxia and leave defenders there
 - Push through Wuling toward Guandu without worrying about your flank
-- This is actually easier than Stage II despite appearing later
+- This is actually easier than Part 2 despite appearing later
 
 ---
 
@@ -559,7 +559,7 @@ Playing as Lu Bu is actually fun, but the 8-cost limit is tight when you need hi
 
 **This is where difficulty spikes hard.** Wei's forces are powerful, battles take 20-30+ minutes, and HP management becomes absolutely critical.
 
-### Stage I - Liu Bei's Campaign
+### Part 1 - Liu Bei's Campaign
 
 | Detail | Info |
 |---|---|
@@ -591,7 +591,7 @@ The Wei army around Pengcheng is terrifying. Don't rush them.
 
 > **Warning:** For "Xu Shu's Loyalty," Xu Shu appears in February 208 wherever Cao Cao is. Don't defeat Cao Cao before then!
 
-### Stage II - Wu Kingdom Campaign
+### Part 2 - Wu Kingdom Campaign
 
 | Detail | Info |
 |---|---|
@@ -618,7 +618,7 @@ The objective is to defeat Cao Cao personally, not eliminate all Wei forces. Tra
 | General's Determination | Jan 207, place Zhou Yu and Cheng Pu in same city | 500 |
 | Bitter Allies | Win a battle using Gan Ning and Ling Tong | 500 |
 
-### Stage III - Hero's Campaign
+### Part 3 - Hero's Campaign
 
 | Detail | Info |
 |---|---|
@@ -629,7 +629,7 @@ The objective is to defeat Cao Cao personally, not eliminate all Wei forces. Tra
 | **Time Limit** | 20 months |
 | **Objective** | Unify China (24 regions) |
 
-**This is arguably the hardest stage in the entire game.** Wei's total cost reaches 14. The Wu army is stacked with elite generals. You have 20 months to take 24 regions.
+**This is arguably the hardest Part in the entire game.** Wei's total cost reaches 14. The Wu army is stacked with elite generals. You have 20 months to take 24 regions.
 
 **Strategy:**
 - Start by conquering the Rogue regions to build strength
@@ -638,7 +638,7 @@ The objective is to defeat Cao Cao personally, not eliminate all Wei forces. Tra
 - Bring a deck designed for overpowered enemies - consider the "Field Dance Long Spear" composition from DUEL mode
 - Gao Shun is incredible here - his "Siege Camp" counter is perfect for defense
 
-> **Note:** This stage has unique Soldier sprites in Jianning - they're 3/6 Spear units with Ambush. Don't underestimate them.
+> **Note:** This Part has unique Soldier sprites in Jianning - they're 3/6 Spear units with Ambush. Don't underestimate them.
 
 ---
 
@@ -646,7 +646,7 @@ The objective is to defeat Cao Cao personally, not eliminate all Wei forces. Tra
 
 **Historical Context:** By 211 AD, the three kingdoms had solidified. Wei controlled the north, Wu held the southeast, and Shu expanded into the southwest.
 
-### Stage I - Liu Bei's Campaign
+### Part 1 - Liu Bei's Campaign
 
 | Detail | Info |
 |---|---|
@@ -684,7 +684,7 @@ The turn limit is tight. Don't fight Wei or Wu directly - expand into Rogue regi
 | Zhang Fei vs Yan Yan | Fight UC Yan Yan using UC Zhang Fei | 500 |
 | Jian Yong's Words | Defeat Liu Zhang's city with Jian Yong | 1000 |
 
-### Stage II - Ma Chao's Campaign
+### Part 2 - Ma Chao's Campaign
 
 | Detail | Info |
 |---|---|
@@ -713,7 +713,7 @@ Starting from the remote northwest with only 8 cost seems bad, but the position 
 | Tiger and Lion | Fight Xu Chu using R Ma Chao | 500 |
 | Heroine's Justice | Fight Wang Yi using R Ma Chao | 500 |
 
-### Stage III - Hero's Campaign
+### Part 3 - Hero's Campaign
 
 | Detail | Info |
 |---|---|
@@ -876,8 +876,8 @@ Scoring 5,000+ points unlocks the exclusive DS card for each stage.
 
 | Chapter | Difficulty | Notes |
 |---------|------------|-------|
-| Ch 1 (Stages I-II) | ★☆☆☆☆ | Tutorial |
-| Ch 1 (Stage III) | ★★★★☆ | First challenge |
+| Ch 1 (Parts 1-2) | ★☆☆☆☆ | Tutorial |
+| Ch 1 (Part 3) | ★★★★☆ | First challenge |
 | Ch 2 | ★★-★★★★ | Lu Bu appears |
 | Ch 3 | ★★-★★★★ | Region management |
 | Ch 4 | ★★★☆☆ | Lu Bu focus |

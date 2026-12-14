@@ -137,7 +137,7 @@
       "morale": 3,
       "description": "Briefly raises the POW of allies in range. Horse Units among them also gain SPD.",
       "shortDescription": "Briefly raises ally POW\nHorse Units also gain SPD",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_1004.KPC",
@@ -317,7 +317,7 @@
       "morale": 4,
       "description": "Briefly stops enemies in range from moving. This Unit's POW also rises: the more enemies in range, the bigger the increase. Once its POW has risen past a certain amount, its SPD rises too.",
       "shortDescription": "Halts enemies and raises POW\nA big enough boost raises SPD too",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_1009.KPC",
@@ -354,7 +354,7 @@
       "morale": 3,
       "description": "Removes the effects of enemy Skills from enemy Units in range.",
       "shortDescription": "Clears Skill effects from enemies",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_1010.KPC",
@@ -426,7 +426,7 @@
       "morale": 3,
       "description": "Greatly raises this Unit's POW.",
       "shortDescription": "Greatly raises POW",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_1012.KPC",
@@ -462,7 +462,7 @@
       "morale": 5,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Raises the SPD of all allies except this Unit.",
       "shortDescription": "[Dance] Raises ally SPD",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_board"
     },
     "bustupKey": "kpcbustup:BU_1013.KPC",
@@ -567,7 +567,7 @@
       "morale": 4,
       "description": "[Deny] (Usable only when an enemy within range uses a Skill. A Deny can't be Denied.) Cancels the enemy's Skill. If that Skill deals damage, its effect is reflected back.",
       "shortDescription": "Cancels the Skill and reflects damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "beam_medium"
     },
     "bustupKey": "kpcbustup:BU_1016.KPC",
@@ -604,7 +604,7 @@
       "morale": 7,
       "description": "Deals water damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals water damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "row"
     },
     "bustupKey": "kpcbustup:BU_1017.KPC",
@@ -638,7 +638,7 @@
       "morale": 7,
       "description": "Deals water damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals water damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "row"
     },
     "bustupKey": "kpcbustup:BU_1018.KPC",
@@ -709,7 +709,7 @@
       "morale": 5,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Raises allies' POW. The more the enemy Units on the field outnumber your Units still standing, the bigger the increase.",
       "shortDescription": "[Dance] The more you are outnumbered,\nthe more ally POW rises",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_board"
     },
     "bustupKey": "kpcbustup:BU_1020.KPC",
@@ -815,7 +815,7 @@
       "morale": 3,
       "description": "Greatly raises this Unit's POW for a short time.",
       "shortDescription": "Greatly raises POW for a short time",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_1023.KPC",
@@ -852,7 +852,7 @@
       "morale": 3,
       "description": "Removes the effects of enemy Skills from enemy Units in range.",
       "shortDescription": "Clears Skill effects from enemies",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_1024.KPC",
@@ -960,7 +960,7 @@
       "morale": 6,
       "description": "Raises the POW of Wei allies in range for a long time.",
       "shortDescription": "Raises Wei ally POW for a long time",
-      "duration": "Instant",
+      "duration": "Long, scales with INT",
       "range": "large_rectangle_self"
     },
     "bustupKey": "kpcbustup:BU_1027.KPC",
@@ -996,7 +996,7 @@
       "morale": 3,
       "description": "Raises this Unit's POW for a long time.",
       "shortDescription": "Raises POW for a long time",
-      "duration": "Instant",
+      "duration": "Long, scales with INT",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_1028.KPC",
@@ -1142,7 +1142,7 @@
       "morale": 3,
       "description": "Greatly raises this Unit's POW for a short time.",
       "shortDescription": "Greatly raises POW for a short time",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_1032.KPC",
@@ -1214,7 +1214,7 @@
       "morale": 4,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Allies' Siege Gauges fill faster, but their Siege power drops.",
       "shortDescription": "[Dance] Ally Siege Gauges fill faster\nbut their Siege power drops",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_board"
     },
     "bustupKey": "kpcbustup:BU_1034.KPC",
@@ -1320,7 +1320,7 @@
       "morale": 3,
       "description": "Briefly raises the POW of allies in range.",
       "shortDescription": "Briefly raises ally POW",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_1037.KPC",
@@ -1354,7 +1354,7 @@
       "morale": 3,
       "description": "[Deny] (Usable only when an enemy within range uses a Skill. A Deny can't be Denied.) Cancels the enemy's Skill. If that Skill deals damage, its effect is reflected back.",
       "shortDescription": "Cancels the Skill and reflects damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_1038.KPC",
@@ -1390,7 +1390,7 @@
       "morale": 2,
       "description": "[Deny] (Usable only when an enemy within range uses a Skill. A Deny can't be Denied.) Cancels the enemy's Skill.",
       "shortDescription": "Cancels the enemy Skill",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_1039.KPC",
@@ -1424,7 +1424,7 @@
       "morale": 3,
       "description": "Restores the HP of the ally with the highest POW in range.",
       "shortDescription": "Restores the strongest ally's HP",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_5001.KPC",
@@ -1497,7 +1497,7 @@
       "morale": 6,
       "description": "Drops 3 lightning bolts in range, each dealing lightning damage to one of the enemies there. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Strikes enemies with 3 lightning bolts",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_5003.KPC",
@@ -1644,7 +1644,7 @@
       "morale": 7,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) All allies except this Unit keep recovering HP.",
       "shortDescription": "[Dance] Allies keep recovering HP",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_board"
     },
     "bustupKey": "kpcbustup:BU_5007.KPC",
@@ -1892,7 +1892,7 @@
       "morale": 3,
       "description": "Restores the HP of the ally with the highest POW in range.",
       "shortDescription": "Restores the strongest ally's HP",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_5014.KPC",
@@ -2112,7 +2112,7 @@
       "morale": 6,
       "description": "Drops 3 lightning bolts in range, each dealing lightning damage to one of the enemies there. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Strikes enemies with 3 lightning bolts",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_5020.KPC",
@@ -2542,9 +2542,9 @@
     "skill": {
       "name": "Line Revival",
       "morale": 4,
-      "description": "Revives one of your dead Units, chosen at random if two or more are dead. It reappears where it died, but a Unit that died in the enemy's half reappears in your own half.",
+      "description": "Revives one of your dead Units, chosen at random if two or more are dead. It reappears where it died, but a Unit that died on the enemy's side reappears on your own side.",
       "shortDescription": "Revives 1 Unit where it fell",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "circle_behind"
     },
     "bustupKey": "kpcbustup:BU_5032.KPC",
@@ -2580,7 +2580,7 @@
       "morale": 4,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Whenever a Unit dies, on either side, its own side's Castle takes damage.",
       "shortDescription": "[Dance] Every Unit that dies, on\neither side, damages its own Castle",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_castles"
     },
     "bustupKey": "kpcbustup:BU_5033.KPC",
@@ -3009,7 +3009,7 @@
       "morale": 5,
       "description": "[Focus] (Takes effect a set time after the Skill button is pressed. Can't be Denied.) Deals fire damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "[Focus] Deals fire damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "beam_medium"
     },
     "bustupKey": "kpcbustup:BU_3005.KPC",
@@ -3043,7 +3043,7 @@
       "morale": 5,
       "description": "Deals damage to the enemy Castle. Usable only while this Unit's Siege Gauge is showing. This Unit dies on activation.",
       "shortDescription": "Damages the enemy Castle\nThis Unit then dies",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "enemy_castle"
     },
     "bustupKey": "kpcbustup:BU_3006.KPC",
@@ -3079,7 +3079,7 @@
       "morale": 4,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Your MP fills faster.",
       "shortDescription": "[Dance] Your MP fills faster",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_board"
     },
     "bustupKey": "kpcbustup:BU_3007.KPC",
@@ -3152,7 +3152,7 @@
       "morale": 7,
       "description": "Deals fire damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals fire damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "beam_medium"
     },
     "bustupKey": "kpcbustup:BU_3009.KPC",
@@ -3186,7 +3186,7 @@
       "morale": 7,
       "description": "Deals fire damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals fire damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "beam_medium"
     },
     "bustupKey": "kpcbustup:BU_3010.KPC",
@@ -3220,7 +3220,7 @@
       "morale": 4,
       "description": "[Focus] (Takes effect a set time after the Skill button is pressed. Can't be Denied.) Restores the HP of allies in range.",
       "shortDescription": "[Focus] Restores ally HP",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_3011.KPC",
@@ -3257,7 +3257,7 @@
       "morale": 5,
       "description": "[Focus] (Takes effect a set time after the Skill button is pressed. Can't be Denied.) Deals damage to the enemy Castle.",
       "shortDescription": "[Focus] Damages the enemy Castle",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "enemy_castle"
     },
     "bustupKey": "kpcbustup:BU_3012.KPC",
@@ -3327,7 +3327,7 @@
       "morale": 3,
       "description": "Instantly returns allies in range to your Castle.",
       "shortDescription": "Allies instantly return to Castle",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_3014.KPC",
@@ -3364,7 +3364,7 @@
       "morale": 4,
       "description": "[Summon] (Summons allied Units that follow a set pattern. Only one kind of Summon Skill can be active at a time.) Summons 2 Support soldiers.",
       "shortDescription": "Summons 2 Support soldiers",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "square_near"
     },
     "bustupKey": "kpcbustup:BU_3015.KPC",
@@ -3398,7 +3398,7 @@
       "morale": 3,
       "description": "[Summon] (Summons allied Units that follow a set pattern. Only one kind of Summon Skill can be active at a time.) Summons a Decoy.",
       "shortDescription": "Summons a Decoy",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "square_near"
     },
     "bustupKey": "kpcbustup:BU_3016.KPC",
@@ -3432,7 +3432,7 @@
       "morale": 7,
       "description": "Deals fire damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals fire damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "beam_medium"
     },
     "bustupKey": "kpcbustup:BU_3017.KPC",
@@ -3651,7 +3651,7 @@
       "morale": 7,
       "description": "[Focus] (Takes effect a set time after the Skill button is pressed. Can't be Denied.) Deals damage to the enemy Castle.",
       "shortDescription": "[Focus] Damages the enemy Castle",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "enemy_castle"
     },
     "bustupKey": "kpcbustup:BU_3023.KPC",
@@ -3687,7 +3687,7 @@
       "morale": 4,
       "description": "[Summon] (Summons allied Units that follow a set pattern. Only one kind of Summon Skill can be active at a time.) Summons a Support soldier.",
       "shortDescription": "Summons a Support soldier",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "square_near"
     },
     "bustupKey": "kpcbustup:BU_3024.KPC",
@@ -3759,7 +3759,7 @@
       "morale": 3,
       "description": "Removes the effects of enemy Skills from allies in range.",
       "shortDescription": "Clears enemy Skill effects from allies",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_3026.KPC",
@@ -3795,7 +3795,7 @@
       "morale": 3,
       "description": "Rebuilds one of your broken fences.",
       "shortDescription": "Rebuilds 1 fence",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "circle_behind"
     },
     "bustupKey": "kpcbustup:BU_3027.KPC",
@@ -4221,7 +4221,7 @@
       "morale": 4,
       "description": "[Summon] (Summons allied Units that follow a set pattern. Only one kind of Summon Skill can be active at a time.) Summons a Charger.",
       "shortDescription": "Summons a Charger",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "square_near"
     },
     "bustupKey": "kpcbustup:BU_3039.KPC",
@@ -4257,7 +4257,7 @@
       "morale": 7,
       "description": "Deals water damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals water damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "row"
     },
     "bustupKey": "kpcbustup:BU_7001.KPC",
@@ -4293,7 +4293,7 @@
       "morale": 3,
       "description": "Deals fire damage to enemies in range. The damage depends on this Unit's INT against the target's. This Unit dies afterwards.",
       "shortDescription": "Deals fire damage\nThis Unit then dies",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_7002.KPC",
@@ -4438,7 +4438,7 @@
       "morale": 4,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Keeps damaging both your Castle and the enemy Castle.",
       "shortDescription": "[Dance] Keeps damaging both Castles",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_castles"
     },
     "bustupKey": "kpcbustup:BU_7006.KPC",
@@ -4582,7 +4582,7 @@
       "morale": 3,
       "description": "This Unit's POW becomes equal to that of the enemy Lord with the highest POW, including any increases from Skills and other effects.",
       "shortDescription": "POW matches the strongest enemy Lord",
-      "duration": "Instant",
+      "duration": "Long, scales with INT",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_7010.KPC",
@@ -4618,7 +4618,7 @@
       "morale": 6,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Each time an ally dies, your allies' POW rises for a set time.",
       "shortDescription": "[Dance] Each time an ally dies,\nally POW rises for a while",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_board"
     },
     "bustupKey": "kpcbustup:BU_7011.KPC",
@@ -4763,7 +4763,7 @@
       "morale": 7,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Keeps damaging the enemy Castle.",
       "shortDescription": "[Dance] Keeps damaging the enemy Castle",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_enemy_castle"
     },
     "bustupKey": "kpcbustup:BU_7015.KPC",
@@ -4833,7 +4833,7 @@
       "morale": 3,
       "description": "Restores this Unit's HP.",
       "shortDescription": "Restores HP",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_7017.KPC",
@@ -4867,7 +4867,7 @@
       "morale": 4,
       "description": "Revives one of your dead Rogue Units, chosen at random if two or more are dead. It reappears inside your Castle.",
       "shortDescription": "Revives 1 Rogue Unit",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "circle_behind"
     },
     "bustupKey": "kpcbustup:BU_7018.KPC",
@@ -5186,7 +5186,7 @@
       "morale": 6,
       "description": "Drops 3 lightning bolts in range, each dealing lightning damage to one of the enemies there. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Strikes enemies with 3 lightning bolts",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_7027.KPC",
@@ -5404,7 +5404,7 @@
       "morale": 3,
       "description": "Briefly raises the POW of allies in range. Horse Units among them also gain SPD.",
       "shortDescription": "Briefly raises ally POW\nHorse Units also gain SPD",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_9005.KPC",
@@ -5512,7 +5512,7 @@
       "morale": 4,
       "description": "Briefly stops enemies in range from moving. This Unit's POW also rises: the more enemies in range, the bigger the increase. Once its POW has risen past a certain amount, its SPD rises too.",
       "shortDescription": "Halts enemies and raises POW\nA big enough boost raises SPD too",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_9002.KPC",
@@ -5548,7 +5548,7 @@
       "morale": 3,
       "description": "Greatly raises this Unit's POW.",
       "shortDescription": "Greatly raises POW",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_9009.KPC",
@@ -5582,7 +5582,7 @@
       "morale": 4,
       "description": "[Deny] (Usable only when an enemy within range uses a Skill. A Deny can't be Denied.) Cancels the enemy's Skill. If that Skill deals damage, its effect is reflected back.",
       "shortDescription": "Cancels the Skill and reflects damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "beam_medium"
     },
     "bustupKey": "kpcbustup:BU_9004.KPC",
@@ -5619,7 +5619,7 @@
       "morale": 7,
       "description": "Deals water damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals water damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "row"
     },
     "bustupKey": "kpcbustup:BU_9011.KPC",
@@ -5864,7 +5864,7 @@
       "morale": 3,
       "description": "Raises this Unit's POW for a long time.",
       "shortDescription": "Raises POW for a long time",
-      "duration": "Instant",
+      "duration": "Long, scales with INT",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_B008.KPC",
@@ -5901,7 +5901,7 @@
       "morale": 7,
       "description": "Deals water damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals water damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "row"
     },
     "bustupKey": "kpcbustup:BU_B013.KPC",
@@ -5938,7 +5938,7 @@
       "morale": 3,
       "description": "Greatly raises this Unit's POW.",
       "shortDescription": "Greatly raises POW",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "self"
     },
     "bustupKey": "kpcbustup:BU_B014.KPC",
@@ -6082,7 +6082,7 @@
       "morale": 8,
       "description": "Drops 4 lightning bolts in range, each dealing lightning damage to one of the enemies there. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Strikes enemies with 4 lightning bolts",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_B018.KPC",
@@ -6156,7 +6156,7 @@
       "morale": 5,
       "description": "Restores the HP of allies in range, even beyond the maximum.",
       "shortDescription": "Restores ally HP beyond the maximum",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_B020.KPC",
@@ -6228,7 +6228,7 @@
       "morale": 3,
       "description": "Removes the effects of enemy Skills from enemy Units in range.",
       "shortDescription": "Clears Skill effects from enemies",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_B022.KPC",
@@ -6300,7 +6300,7 @@
       "morale": 3,
       "description": "Removes the effects of enemy Skills from allies in range.",
       "shortDescription": "Clears enemy Skill effects from allies",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_B024.KPC",
@@ -6373,7 +6373,7 @@
       "morale": 5,
       "description": "Restores the HP of Wei allies in range.",
       "shortDescription": "Restores Wei ally HP",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_B011.KPC",
@@ -6483,7 +6483,7 @@
       "morale": 4,
       "description": "Briefly stops enemies in range from moving. This Unit's POW also rises: the more enemies in range, the bigger the increase. Once its POW has risen past a certain amount, its SPD rises too.",
       "shortDescription": "Halts enemies and raises POW\nA big enough boost raises SPD too",
-      "duration": "Brief",
+      "duration": "Short, scales with INT",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_B028.KPC",
@@ -6519,7 +6519,7 @@
       "morale": 8,
       "description": "Drops 5 lightning bolts in range, each dealing lightning damage to one of the enemies there. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Strikes enemies with 5 lightning bolts",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "ally_board"
     },
     "bustupKey": "kpcbustup:BU_B029.KPC",
@@ -6555,7 +6555,7 @@
       "morale": 7,
       "description": "Deals fire damage to enemies in range. The damage depends on this Unit's INT against the target's.",
       "shortDescription": "Deals fire damage",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "beam_medium"
     },
     "bustupKey": "kpcbustup:BU_B030.KPC",
@@ -6589,7 +6589,7 @@
       "morale": 4,
       "description": "[Dance] (Once used, this Unit can't move, but the effect lasts until it dies.) Your MP fills faster.",
       "shortDescription": "[Dance] Your MP fills faster",
-      "duration": "Until defeated",
+      "duration": "Until the Unit dies",
       "range": "dance_board"
     },
     "bustupKey": "kpcbustup:BU_B001.KPC",
@@ -6625,7 +6625,7 @@
       "morale": 5,
       "description": "Restores the HP of allies in range, even beyond the maximum.",
       "shortDescription": "Restores ally HP beyond the maximum",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "medium_circle_ahead"
     },
     "bustupKey": "kpcbustup:BU_B002.KPC",
@@ -6733,7 +6733,7 @@
       "morale": 2,
       "description": "[Deny] (Usable only when an enemy within range uses a Skill. A Deny can't be Denied.) Cancels the enemy's Skill.",
       "shortDescription": "Cancels the enemy Skill",
-      "duration": "Scales with INT",
+      "duration": "Instant",
       "range": "aura_small"
     },
     "bustupKey": "kpcbustup:BU_B003.KPC",

@@ -1,6 +1,6 @@
 # CONQUEST Merchant Reference
 
-Each chapter has merchants selling Lords at three price tiers. This is a complete listing of available Lords by chapter and stage.
+Each chapter has merchants selling Lords at three price tiers. This is a complete listing of available Lords by chapter and Part.
 
 > **Terminology Note:** Card rarities: C (Common), UC (Uncommon), R (Rare), SR (Super Rare), EX (Extra). Factions: Wei (魏), Wu (呉), Shu (蜀), Rogue (群). See [Beginner's Guide](/guides/beginners) for full terminology.
 
@@ -10,7 +10,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 
 ## Chapter 1: Yellow Turban Rebellion (黄巾の乱)
 
-### Stage I - Cao Cao
+### Part 1 - Cao Cao
 
 **500 Gold:**
 - Wei (魏): UC Yu Jin, UC Yue Jin, C Niu Jin, UC Cao Ren, UC Cheng Yu, UC Lady Bian, C Li Dian
@@ -30,7 +30,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu, UC Zhang Fei
 - Rogue (群): —
 
-### Stage II - Liu Bei
+### Part 2 - Liu Bei
 
 **500 Gold:**
 - Wei (魏): UC Yue Jin, UC Cao Ren
@@ -50,7 +50,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu, UC Huang Zhong, UC Zhang Fei, R Liu Bei
 - Rogue (群): —
 
-### Stage III
+### Part 3
 
 **500 Gold:**
 - Wei (魏): UC Yue Jin, UC Xun You, UC Cheng Yu, UC Lady Bian, C Man Chong, C Li Dian
@@ -74,7 +74,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 
 ## Chapter 2: The Tyrant Devil King (暴虐の魔王)
 
-### Stage I - Cao Cao
+### Part 1 - Cao Cao
 
 **500 Gold:**
 - Wei (魏): SR Lady Zhen, R Xun Yu, R Guo Jia, C Lady Guo, C Cao Hong, UC Cao Ren, C Cao Ang, UC Cheng Yu, UC Lady Bian, C Li Dian, UC Yue Jin
@@ -94,7 +94,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Zhang Fei
 - Rogue (群): —
 
-### Stage II - Sun Jian
+### Part 2 - Sun Jian
 
 **500 Gold:**
 - Wei (魏): UC Yue Jin, UC Cheng Yu, C Man Chong, C Li Dian, UC Yu Jin
@@ -114,7 +114,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu, UC Huang Zhong
 - Rogue (群): —
 
-### Stage III
+### Part 3
 
 **500 Gold:**
 - Wei (魏): R Guo Jia, C Lady Guo, UC Yue Jin, UC Xun You, UC Cheng Yu, UC Lady Bian, C Man Chong
@@ -138,7 +138,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 
 ## Chapter 3: Warlord Era (群雄割拠)
 
-### Stage I - Sun Ce
+### Part 1 - Sun Ce
 
 **500 Gold:**
 - Wei (魏): UC Cheng Yu, UC Yue Jin, UC Xun You, C Man Chong, C Li Dian
@@ -158,7 +158,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu
 - Rogue (群): —
 
-### Stage II - Liu Bei
+### Part 2 - Liu Bei
 
 **500 Gold:**
 - Wei (魏): UC Yu Jin, C Lady Guo, C Man Chong, R Xun Yu, C Li Dian
@@ -178,7 +178,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu
 - Rogue (群): SR Lu Bu
 
-### Stage III
+### Part 3
 
 **500 Gold:**
 - Wei (魏): UC Yu Jin, R Jia Xu, R Guo Jia, C Lady Guo, UC Yue Jin, UC Lady Bian
@@ -202,7 +202,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 
 ## Chapter 4: The Strongest Warrior (最強の武)
 
-### Stage I - Cao Cao
+### Part 1 - Cao Cao
 
 **500 Gold:**
 - Wei (魏): UC Yu Jin, R Guo Jia, C Lady Guo, UC Yue Jin, UC Cai Wenji, R Xun Yu, C Cao Hong, UC Cheng Yu, R Yang Hu, C Li Dian, C Liu Ye
@@ -222,7 +222,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu, UC Zhang Fei
 - Rogue (群): —
 
-### Stage II - Lu Bu
+### Part 2 - Lu Bu
 
 **500 Gold:**
 - Wei (魏): UC Yue Jin, C Niu Jin, C Cai Mao, C Li Dian
@@ -239,7 +239,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu, UC Huang Zhong, UC Zhang Fei
 - Rogue (群): R Gao Shun, R Zhang Liao, SR Lu Bu
 
-### Stage III
+### Part 3
 
 **500 Gold:**
 - Wei (魏): SR Wang Yi, C Lady Guo, UC Yue Jin, C Cai Mao, UC Xun You, C Man Chong, C Liu Ye
@@ -263,7 +263,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 
 ## Chapter 5: Battle of Red Cliffs (赤壁の戦い)
 
-### Stage I - Liu Bei
+### Part 1 - Liu Bei
 
 **500 Gold:**
 - Wei (魏): —
@@ -283,7 +283,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): SR Guan Yu, R Liu Bei, UC Huang Zhong
 - Rogue (群): —
 
-### Stage II - Wu
+### Part 2 - Wu
 
 **500 Gold:**
 - Wei (魏): C Cai Mao, C Liu Ye
@@ -303,7 +303,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu, UC Zhang Fei
 - Rogue (群): —
 
-### Stage III
+### Part 3
 
 **500 Gold:**
 - Wei (魏): R Yang Hu, C Lady Guo, C Niu Jin, UC Cai Wenji, C Cao Zhang, UC Cheng Yu, UC Lady Bian, UC Yue Jin, C Li Dian
@@ -327,7 +327,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 
 ## Chapter 6: Three Kingdoms (天下三分)
 
-### Stage I - Liu Bei
+### Part 1 - Liu Bei
 
 **500 Gold:**
 - Wei (魏): UC Yue Jin, C Niu Jin, UC Cai Wenji, UC Xun You, C Cao Hong, UC Cheng Yu, R Yang Hu
@@ -347,7 +347,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): R Liu Bei, UC Guan Yu
 - Rogue (群): —
 
-### Stage II - Ma Chao
+### Part 2 - Ma Chao
 
 **500 Gold:**
 - Wei (魏): UC Yue Jin
@@ -367,7 +367,7 @@ Each chapter has merchants selling Lords at three price tiers. This is a complet
 - Shu (蜀): UC Guan Yu, UC Zhang Fei, UC Huang Zhong
 - Rogue (群): R Hua Xiong
 
-### Stage III
+### Part 3
 
 **500 Gold:**
 - Wei (魏): R Yang Hu, UC Yu Jin, UC Yue Jin, C Lady Guo, C Niu Jin, C Man Chong, C Li Dian, C Liu Ye

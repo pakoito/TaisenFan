@@ -41,12 +41,13 @@ export function traitLabel(trait: string): string {
 export const ATTRIBUTES = ['Heaven', 'Earth', 'Man'] as const;
 export type Attribute = (typeof ATTRIBUTES)[number];
 
+/** A Lord Skill's duration, in the order of the game's TrickTime 0 to 4 (一瞬, 知力時間, 知力短時間, 知力長時間, 撤退するまで). */
 export const EFFECT_DURATIONS = [
 	'Instant',
-	'Brief',
 	'Scales with INT',
-	'Until defeated',
-	'While active',
+	'Short, scales with INT',
+	'Long, scales with INT',
+	'Until the Unit dies',
 ] as const;
 export type EffectDuration = (typeof EFFECT_DURATIONS)[number];
 

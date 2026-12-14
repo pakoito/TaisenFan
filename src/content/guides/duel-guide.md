@@ -41,7 +41,7 @@ Battle performance fills mastery gauges based on your actions. When a kind is ma
 | Horse | Charge King | 突撃王 |
 | Spear | Thrust King | 槍撃王 |
 | Bow | Run Shot King | 走射王 |
-| Defeat | Kill King | 撃破王 |
+| Kills | Kill King | 撃破王 |
 | Siege | Siege King | 攻城王 |
 | Defense | Guard King | 守護神 |
 | Clash | Brawl King | 喧嘩王 |
@@ -56,7 +56,7 @@ Achieving Grand Master also rewards **DS Taishi Ci (DS13)**, making it worth gri
 | Horse | Use Horse units, land Charges |
 | Spear | Use Spear units, land Thrusts |
 | Bow | Use Bow units, land shots while moving |
-| Defeat | Kill enemy units |
+| Kills | Kill enemy units |
 | Siege | Deal castle damage |
 | Defense | Protect your castle |
 | Clash | Win Clashes (risky - only Clash with POW advantage) |
@@ -75,7 +75,7 @@ An S Rank requires **30,000+ points** (threshold varies slightly by difficulty).
 
 **Early castle fall bonus:** A quick victory gives significant bonus points, but only if you do it fast. Late castle falls add little.
 
-**Watch for Rally (再起興軍):** When the enemy is down to one unit and you have two or more units in their half of the field, they trigger Rally and their dead allies revive. Control your positioning to avoid wasting time.
+**Watch for Rally (再起興軍):** When the enemy is down to one unit and you have two or more units on their side of the field, they trigger Rally and their dead allies revive. Control your positioning to avoid wasting time.
 
 ---
 
@@ -219,7 +219,7 @@ With only 4 enemy units, you can run 2 Rams. After defeating enemies, push aggre
 
 **Strategy:** [Yellow Chain](/guides/deck-strategies#strategy-5-yellow-chain)
 
-Three high-INT Ambush units make direct engagement suicidal. Use Huang Yueying's siege rush to bypass them entirely. Never enter the enemy's half with anyone except Huang Yueying. Fight only visible enemies near your own half, then rush the castle with Yellow Accel and Iron Chain.
+Three high-INT Ambush units make direct engagement suicidal. Use Huang Yueying's siege rush to bypass them entirely. Never enter the enemy's side with anyone except Huang Yueying. Fight only visible enemies near your own side, then rush the castle with Yellow Accel and Iron Chain.
 
 ---
 
@@ -417,7 +417,7 @@ The opening is the hardest part. Position a fence unit (C Dong Xi) in front of y
 
 After Spear Flash fills, activate and start Field Dance in the lower-right area.
 
-Taishi Ci and Xu Sheng stay in their half and only use Paralyze Arrow (which won't reach) while Lady Gan is alive.
+Taishi Ci and Xu Sheng stay on their side and only use Paralyze Arrow (which won't reach) while Lady Gan is alive.
 
 ---
 
