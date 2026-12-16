@@ -52,8 +52,10 @@ const ABC12 = new TextEncoder().encode('ABCABCABCABC');
 const LZ10_ABC12 = [0x10, 0x0c, 0x00, 0x00, 0x10, 0x41, 0x42, 0x43, 0x60, 0x02];
 const LZ11_ABC12 = [0x11, 0x0c, 0x00, 0x00, 0x10, 0x41, 0x42, 0x43, 0x80, 0x02];
 // "ABCABC" as LZ10 (a 3-byte copy) under an LZ11 header byte, padded to 8
-// like the shipped files: the shape of SENRYAKUMODE JID_TOB.YCE. Read as
-// LZ11, the copy token becomes a 3-byte one reaching 0x201 bytes back.
+// like the shipped files. Read as LZ11, the copy token becomes a 3-byte one
+// reaching 0x201 bytes back. No shipped file is like this; SENRYAKUMODE
+// JID_TOB.YCE looked so only through a key that dropped the first word's
+// carry.
 const LZ11_HEADER_OVER_LZ10 = [
 	0x11, 0x06, 0x00, 0x00, 0x10, 0x41, 0x42, 0x43, 0x00, 0x02, 0, 0, 0, 0, 0, 0,
 ];
@@ -165,7 +167,7 @@ describe('unpackNfp decodes by the det bits', () => {
 			{name: 'D_PLAIN.BIN', size: 5, stored: pad8([1, 2, 3, 4, 5])},
 			{
 				lz: true,
-				name: 'JID_TOB.YCE',
+				name: 'E_OTHER.BIN',
 				obf: true,
 				size: 6,
 				stored: LZ11_HEADER_OVER_LZ10,
@@ -190,14 +192,78 @@ describe('unpackNfp decodes by the det bits', () => {
 		expect(byName.get('D_PLAIN.BIN')).toEqual(new Uint8Array([1, 2, 3, 4, 5]));
 	});
 
-	it('decodes an LZ11 header over an LZ10 stream (JID_TOB.YCE) as LZ10', () => {
-		expect(byName.get('JID_TOB.YCE')).toEqual(
+	it('decodes a stream that fails under its header byte as the other type', () => {
+		expect(byName.get('E_OTHER.BIN')).toEqual(
 			new TextEncoder().encode('ABCABC'),
 		);
 	});
 });
 
+const TWO_32 = 2n ** 32n;
+const TWO_64 = 2n ** 64n;
+
+/**
+ * The ROM's key stream as a plain 64-bit model (0x02015ef8, 0x02015f38): the
+ * bytes XORed into `n` zero bytes. For every word the state seed1:seed0
+ * becomes state * 0x5D588B65_6C078965 + 0x269EC3 and the word takes the new
+ * state's high half, little-endian.
+ */
+function modelKeyStream(n: number, seed0: number, seed1: number): Uint8Array {
+	const out = new Uint8Array(n);
+	let state = BigInt(seed1) * TWO_32 + BigInt(seed0);
+	for (let i = 0; i < n; i += 4) {
+		state = (state * 0x5d_58_8b_65_6c_07_89_65n + 0x26_9e_c3n) % TWO_64;
+		const key = Number(state / TWO_32);
+		for (let j = 0; j < 4 && i + j < n; j += 1) {
+			out[i + j] = Math.floor(key / 256 ** j) % 256;
+		}
+	}
+	return out;
+}
+
+/** Whether the first step of the key stream carries out of the low half. */
+function firstStepCarries(seed0: number): boolean {
+	const low = Number((BigInt(seed0) * 0x6c_07_89_65n) % TWO_32);
+	return low + 0x26_9e_c3 >= 2 ** 32;
+}
+
 describe('deobfuscate', () => {
+	// Seeds whose first step carries (the case the ROM's adc at 0x02015f84
+	// decides), then others.
+	const carrying: number[] = [];
+	for (let s0 = 1; carrying.length < 4; s0 += 7919) {
+		if (firstStepCarries(s0)) carrying.push(s0);
+	}
+	const seeds: [number, number][] = [
+		...carrying.map((s0): [number, number] => [s0, 0]),
+		[0x12_34_56_78, 0],
+		[0xff_ff_ff_ff, 0],
+		[0, 0],
+		[carrying[0] ?? 0, 0x9a_bc_de_f0],
+		[0xde_ad_be_ef, 0x01_23_45_67],
+	];
+	const lengths = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 4099];
+
+	it("is the ROM key stream, the first word's carry included", () => {
+		expect(carrying).toHaveLength(4);
+		for (const [s0, s1] of seeds) {
+			for (const n of lengths) {
+				expect(deobfuscate(new Uint8Array(n), s0, s1)).toEqual(
+					modelKeyStream(n, s0, s1),
+				);
+			}
+		}
+	});
+
+	it('undoes itself', () => {
+		const data = new Uint8Array(37).map((_, i) => (i * 13 + 5) % 256);
+		for (const [s0, s1] of seeds) {
+			const once = deobfuscate(data, s0, s1);
+			expect(once).not.toEqual(data);
+			expect(deobfuscate(once, s0, s1)).toEqual(data);
+		}
+	});
+
 	it('returns a Uint8Array of the same length', () => {
 		const data = new Uint8Array(32).fill(0x42);
 		const result = deobfuscate(data, 0x12_34, 0x56_78);

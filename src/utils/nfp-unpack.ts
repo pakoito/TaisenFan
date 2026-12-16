@@ -30,32 +30,52 @@ function copySlice(src: Uint8Array, start: number, end: number): Uint8Array {
 }
 
 // ============================================================================
-// 32-bit math helpers (BigInt for correctness on large multiplies)
-// ============================================================================
-
-const M32 = 0xff_ff_ff_ffn;
-
-function mul32(a: number, b: number): number {
-	return Number((BigInt(a >>> 0) * BigInt(b >>> 0)) & M32);
-}
-
-function add32(a: number, b: number): number {
-	return Number((BigInt(a >>> 0) + BigInt(b >>> 0)) & M32);
-}
-
-function hasCarry(a: number, b: number): boolean {
-	return BigInt(a >>> 0) + BigInt(b >>> 0) > M32;
-}
-
-function mul64(a: number, b: number): {high: number; low: number} {
-	const r = BigInt(a >>> 0) * BigInt(b >>> 0);
-	return {high: Number((r >> 32n) & M32), low: Number(r & M32)};
-}
-
-// ============================================================================
 // XOR deobfuscation
 // ============================================================================
 
+// The key stream's multiplier 0x5D588B65_6C078965 and addend 0x269EC3, in
+// 16-bit limbs, low limb first.
+const M0 = 0x89_65;
+const M1 = 0x6c_07;
+const M2 = 0x8b_65;
+const M3 = 0x5d_58;
+const A0 = 0x9e_c3;
+const A1 = 0x00_26;
+const LIMB = 0x1_00_00;
+
+/** The key stream's 64-bit state in four 16-bit limbs, low limb first. */
+type KeyState = {s0: number; s1: number; s2: number; s3: number};
+
+/**
+ * One step of the key stream: the state becomes state * 0x5D588B65_6C078965
+ * + 0x269EC3, and the new state's high half is the key.
+ */
+function nextKey(state: KeyState): number {
+	const {s0, s1, s2, s3} = state;
+	const t0 = s0 * M0 + A0;
+	const t1 = s0 * M1 + s1 * M0 + A1 + Math.floor(t0 / LIMB);
+	const t2 = s0 * M2 + s1 * M1 + s2 * M0 + Math.floor(t1 / LIMB);
+	const t3 = s0 * M3 + s1 * M2 + s2 * M1 + s3 * M0 + Math.floor(t2 / LIMB);
+	state.s0 = t0 % LIMB;
+	state.s1 = t1 % LIMB;
+	state.s2 = t2 % LIMB;
+	state.s3 = t3 % LIMB;
+	return ((state.s3 << 16) | state.s2) >>> 0;
+}
+
+/**
+ * XOR `data` with the archive key stream, as the ROM does it (0x02015f38,
+ * for a read from offset 0). Returns a new array; the same call undoes it.
+ *
+ * The state is seed1:seed0 (64 bits). For every word, the first one
+ * included, the state becomes state * 0x5D588B65_6C078965 + 0x269EC3
+ * (umull / mla / adds / adc), and the word is XORed with the new state's
+ * high half, so the carry out of the low half's addition (adc, 0x02015f84
+ * for the first word, 0x02015ff4 for the others) is part of every word's
+ * key. A last 1 to 3 bytes take the low bytes of the next key. The state is
+ * kept in four 16-bit limbs (`KeyState`) so that every product fits a double
+ * exactly.
+ */
 export function deobfuscate(
 	data: Uint8Array,
 	seed0: number,
@@ -67,65 +87,23 @@ export function deobfuscate(
 		result.byteOffset,
 		result.byteLength,
 	);
-	const seeds = new Uint32Array(9);
-	seeds[0] = seed0 >>> 0;
-	seeds[1] = seed1 >>> 0;
-	seeds[2] = seed0 >>> 0;
-	seeds[3] = seed1 >>> 0;
-	seeds[4] = 0x6c_07_89_65;
-	seeds[5] = 0x5d_58_8b_65;
-	seeds[6] = 0x00_26_9e_c3;
-	seeds[7] = 0;
-	seeds[8] = 4;
+	const state: KeyState = {
+		s0: seed0 & 0xff_ff,
+		s1: (seed0 >>> 16) & 0xff_ff,
+		s2: seed1 & 0xff_ff,
+		s3: (seed1 >>> 16) & 0xff_ff,
+	};
 
-	const s4 = seeds[4] ?? 0;
-	const s5 = seeds[5] ?? 0;
-	const s6 = seeds[6] ?? 0;
-	const s7 = seeds[7] ?? 0;
-
-	let {high: smh, low: sml} = mul64(s4, seeds[2] ?? 0);
-	let s2 = add32(mul32(s4, seeds[3] ?? 0), smh);
-	let s3 = add32(mul32(s5, seeds[2] ?? 0), s2);
-	let cf = hasCarry(s6, sml);
-	seeds[2] = add32(s6, sml);
-	seeds[3] = add32(add32(s7, s3), cf ? 1 : 0);
-
-	const s3b = new Uint8Array(4);
-	new DataView(s3b.buffer).setUint32(0, s3, true);
-	const skipBytes = seeds[8] ?? 4;
-	for (let i = 4 - skipBytes; i < 4 && i < result.length; i += 1) {
-		const ri = result[i];
-		if (ri !== undefined) result[i] = ri ^ (s3b[i] ?? 0);
+	let i = 0;
+	for (; i + 4 <= result.length; i += 4) {
+		view.setUint32(i, (view.getUint32(i, true) ^ nextKey(state)) >>> 0, true);
 	}
-
-	let mainEnd = result.length & ~3;
-	if (mainEnd < 4) mainEnd = 4;
-	for (let i = 4; i < mainEnd; i += 4) {
-		({high: smh, low: sml} = mul64(s4, seeds[2] ?? 0));
-		s2 = add32(mul32(s4, seeds[3] ?? 0), smh);
-		cf = hasCarry(s6, sml);
-		s3 = add32(add32(mul32(s5, seeds[2] ?? 0), s2), cf ? 1 : 0);
-		seeds[2] = add32(s6, sml);
-		seeds[3] = add32(s7, s3);
-		const val = view.getUint32(i, true);
-		view.setUint32(i, (val ^ s3) >>> 0, true);
-	}
-
-	const tail = result.length - mainEnd;
-	if (tail > 0) {
-		({high: smh, low: sml} = mul64(s4, seeds[2] ?? 0));
-		s2 = add32(mul32(s4, seeds[3] ?? 0), smh);
-		cf = hasCarry(s6, sml);
-		s3 = add32(add32(mul32(s5, seeds[2] ?? 0), s2), cf ? 1 : 0);
-		seeds[2] = add32(s6, sml);
-		seeds[3] = add32(s7, s3);
-		new DataView(s3b.buffer).setUint32(0, s3, true);
-		for (let i = 0; i < tail; i += 1) {
-			const ri = result[mainEnd + i];
-			if (ri !== undefined) result[mainEnd + i] = ri ^ (s3b[i] ?? 0);
+	if (i < result.length) {
+		const key = nextKey(state);
+		for (let j = 0; i + j < result.length; j += 1) {
+			result[i + j] = (result[i + j] ?? 0) ^ ((key >>> (8 * j)) & 0xff);
 		}
 	}
-
 	return result;
 }
 
@@ -265,12 +243,11 @@ export function lz10Decompress(src: Uint8Array, offset = 0): Uint8Array | null {
 }
 
 /**
- * LZ-decode a file whose `det` has bit 0 set. One shipped file,
- * SENRYAKUMODE.NFP `JID_TOB.YCE`, has an LZ11 header byte (0x11) over an LZ10
- * stream: the ROM decodes it as LZ11 and reads a back-reference from before
- * the buffer. As in sgst-explo's nfp-unpack.ts, a stream that does not decode
- * as its header's type is decoded as the other type; if neither works the
- * stored bytes are kept.
+ * LZ-decode a file whose `det` has bit 0 set. Read with the ROM's key
+ * (`deobfuscate`), every compressed file of the shipped archives is LZ10
+ * under its own header byte and decodes. As in sgst-explo's nfp-unpack.ts, a
+ * stream that does not decode as its header's type is decoded as the other
+ * type; if neither works the stored bytes are kept.
  */
 function decodeLzFile(plain: Uint8Array): Uint8Array {
 	const type = lzType(plain[0] ?? 0);

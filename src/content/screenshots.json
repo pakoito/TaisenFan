@@ -105,6 +105,11 @@
         "caption": "The Card Gallery's sage page. SAGES BY RARITY and the sages' names are now in English."
     },
     {
+        "slug": "card-back",
+        "title": "Card Gallery: card back",
+        "caption": "A card's back in the Card Gallery. The profile, stats and skill labels are now in English, and the name plate is redrawn on its side with the courtesy name in pinyin and the red epithet in English."
+    },
+    {
         "slug": "controls",
         "title": "Controls",
         "caption": "SETTINGS, CONTROLS: how cards link in battle. PAIR AUTO, PAIR TRACE, MULTI TRACE and NO LINK are now in English."
