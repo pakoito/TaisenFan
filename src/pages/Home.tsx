@@ -34,8 +34,8 @@ export function Home() {
 				<p className='mx-auto max-w-lg text-text-faint leading-relaxed'>
 					A fan translation patch for the Nintendo DS real-time strategy card
 					game set in the Three Kingdoms era of China. Menus, cards, skills,
-					cutscenes, and now the lettering on the game's screens, all in
-					English.
+					cutscenes, guides, and the lettering drawn into the game's pictures,
+					all in English.
 				</p>
 			</section>
 
@@ -112,21 +112,27 @@ export function Home() {
 					<StatBlock label='CONQUEST' value='6 Chapters' />
 					<StatBlock label='DUEL' value='80 CPU Decks' />
 					<StatBlock label='Glossary' value='92 Topics' />
+					<StatBlock label='Wi-Fi & Wireless' value='48 Messages' />
 				</div>
 				<h3 className='mt-10 text-center font-sans text-text-dim text-xs uppercase tracking-wider'>
 					Pictures
 				</h3>
+				<p className='mt-2 text-center text-sm text-text-faint'>
+					1,732 pictures redrawn in English, in fonts drawn for this game.
+				</p>
 				<div className='mt-4 grid grid-cols-2 gap-6 md:grid-cols-4'>
 					<StatBlock label='Menus & Titles' value='23 Rows · 31 Titles' />
 					<StatBlock label='Round Buttons' value='35 Buttons' />
 					<StatBlock label='Battle Screens' value='Board & Line-up' />
-					<StatBlock label='Results & Mastery' value='56 Titles' />
+					<StatBlock label='Results & Mastery' value='96 Mastery Titles' />
 				</div>
 				<div className='mt-6 grid grid-cols-2 gap-6 md:grid-cols-4'>
 					<StatBlock label='Card Gallery' value='212 Card Names' />
-					<StatBlock label='Name & Skill Plates' value='1,416 Plates' />
+					<StatBlock label='Name Plates' value='1,447 Plates' />
 					<StatBlock label='DUELS List' value='Easy · Normal · Hard' />
 					<StatBlock label='CONQUEST Map' value='Gold · Regions · Goals' />
+					<StatBlock label='Card Backs' value='93 Epithets' />
+					<StatBlock label='After Battle' value='Class Cards' />
 				</div>
 			</section>
 
