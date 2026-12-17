@@ -1,21 +1,5 @@
 import {Link} from 'react-router';
 import {PageHead} from '@/components/PageHead';
-import {ScreenshotGallery} from '@/components/ScreenshotGallery';
-import {SCREENSHOTS} from '@/lib/screenshots';
-
-/** This version: the lettering drawn into the game's pictures. */
-const WHATS_NEW: readonly string[] = [
-	"The lettering in the game's pictures is English now, drawn in pixel fonts made for this patch: menus, screen titles and 35 round buttons.",
-	'Battles: the board, the line-up before a fight, the placement prompts and the labels of the live battle.',
-	'Results and mastery: KILLS, EXP and the score page, the MASTERY screen and all 56 mastery titles.',
-	'The Card Gallery and Deck Building: headers, tabs, sort labels, the Heaven, Earth and Man icons, and all 212 card names of the gallery.',
-	"The DUELS list with its EASY, NORMAL and HARD medallions, the sage's training panel, and the CONQUEST map's gold, regions, goals and faction labels.",
-	"Card names: the plates under the cards in battle and on the CONQUEST map, and over your units, show the lords' names instead of two initials, and the card build and the deck pickers spell them out in mixed case.",
-	"The Card Gallery's card backs: the profile, stats and skill labels, and every card's name plate, redrawn on its side with the courtesy name in pinyin and the red epithet in English. The deck editor's sage select takes the same labels.",
-	"CONQUEST's month-start overview: REGIONS, COST and LORDS for every army, the INCOME, SPOILS, LOSSES, DEFENSE BONUS and EDICT BONUS pop-ups, and the armies' names in English in the messages and line-ups. A campaign begun on an older version keeps its old army names until its next stage.",
-	"After a battle: the sage's advice after a loss, the class cards from NOVICE CLASS to SHOGUN CLASS with MERIT and FAME, and the booster pack's prompt when you open a pack.",
-	'Stability: the patch now packs the game files exactly as the game reads them. A slip in that packing could corrupt memory when certain pictures loaded, and caused freezes and a crash in our test builds.',
-];
 
 export function Home() {
 	return (
@@ -56,45 +40,6 @@ export function Home() {
 					</p>
 				</div>
 			</section>
-
-			{/* What's New — this version */}
-			<section className='mx-auto mb-20 max-w-3xl'>
-				<InscriptionHeader>What's New</InscriptionHeader>
-				<div className='chronicle-scroll mt-8 bg-surface-low p-6'>
-					<p className='mb-4 font-serif text-gold-dim'>
-						The picture update: the words drawn into the game's pictures, which
-						text patches cannot reach, now read in English.
-					</p>
-					<ul className='flex flex-col gap-3 text-sm text-text-muted leading-relaxed'>
-						{WHATS_NEW.map(item => (
-							<li className='flex gap-3' key={item}>
-								<span aria-hidden='true' className='text-cinnabar-light'>
-									◆
-								</span>
-								<span>{item}</span>
-							</li>
-						))}
-					</ul>
-					<p className='mt-4 text-text-dim text-xs'>
-						Still in Japanese: the rank plates, the town and chapter plates of
-						the CONQUEST map, the lettering on the card fronts, and a few
-						screens we have not reached yet. The card backs keep the courtesy
-						names' readings and the artists' names in Japanese on purpose.
-					</p>
-				</div>
-			</section>
-
-			{/* Screenshots — before / after */}
-			{SCREENSHOTS.length > 0 ? (
-				<section className='mx-auto mb-20 max-w-6xl'>
-					<InscriptionHeader>Screenshots</InscriptionHeader>
-					<p className='mx-auto mt-6 mb-10 max-w-lg text-center text-sm text-text-faint'>
-						Tap a screenshot, or press Before, to see the same screens before
-						this update.
-					</p>
-					<ScreenshotGallery shots={SCREENSHOTS} />
-				</section>
-			) : null}
 
 			{/* What's Translated */}
 			<section className='mx-auto mb-20 max-w-3xl'>
