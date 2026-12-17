@@ -16,11 +16,16 @@ export function Home() {
 					Sangokushi Taisen Ten
 				</p>
 				<div className='brushstroke-sep mx-auto my-6 max-w-xs' />
-				<p className='mx-auto max-w-lg text-text-faint leading-relaxed'>
-					A fan translation patch for the Nintendo DS real-time strategy card
-					game set in the Three Kingdoms era of China. Menus, cards, skills,
-					cutscenes, guides, and the lettering drawn into the game's pictures,
-					all in English.
+				<p className='mx-auto max-w-2xl font-serif text-gold-dim text-lg'>
+					<span className='inline-block'>Charge with Lu Bu.</span>{' '}
+					<span className='inline-block'>Hold the line with Zhang Fei.</span>{' '}
+					<span className='inline-block'>Scheme with Zhuge Liang.</span>
+				</p>
+				<p className='mx-auto mt-3 max-w-lg text-balance text-text-faint leading-relaxed'>
+					Lead the heroes of the Three Kingdoms in card battles fought in real
+					time on the Nintendo DS touch screen. Build your deck, fight through a
+					story campaign in six chapters, and take on 80 duels, all playable in
+					English.
 				</p>
 			</section>
 
@@ -45,7 +50,7 @@ export function Home() {
 			<section className='mx-auto mb-20 max-w-3xl'>
 				<InscriptionHeader>What's Translated</InscriptionHeader>
 				<p className='mx-auto mt-8 max-w-xl text-balance text-center font-serif text-gold-dim text-lg'>
-					Know what every card does before you play it.
+					Every mode, finally playable.
 				</p>
 				<div className='mt-6 grid grid-cols-2 gap-6 md:grid-cols-3'>
 					<StatBlock label='Every Skill Described' value='Command 192 Lords' />
@@ -58,9 +63,6 @@ export function Home() {
 						value='The Rules, Explained'
 					/>
 				</div>
-				<p className='mx-auto mt-6 max-w-xl text-balance text-center text-text-faint text-xs leading-relaxed'>
-					Also in English: the menus, and the Wi-Fi and wireless messages.
-				</p>
 			</section>
 
 			{/* Game Data */}
