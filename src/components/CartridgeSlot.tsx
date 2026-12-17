@@ -102,6 +102,15 @@ function statusLabel(status: RomStatus): string {
 // Popover content by state
 // ============================================================================
 
+/** The release of the patch that the site gives. The title screen of the patched game shows the same label. */
+function ReleaseLine({className = ''}: {className?: string}) {
+	return (
+		<p className={`text-text-faint text-xs ${className}`}>
+			Release {RELEASE_LABEL}
+		</p>
+	);
+}
+
 function EmptyContent({
 	onFileChange,
 }: {
@@ -114,6 +123,7 @@ function EmptyContent({
 				patch.
 			</p>
 			<FilePickerButton onFileChange={onFileChange} />
+			<ReleaseLine className='text-center' />
 		</div>
 	);
 }
@@ -146,6 +156,7 @@ function StaleContent({
 				New image types available. Reload cartridge to update.
 			</p>
 			<FilePickerButton onFileChange={onFileChange} />
+			<ReleaseLine />
 			<button
 				className='text-text-dim text-xs hover:text-gold'
 				onClick={clearAll}
@@ -172,6 +183,7 @@ function CachedContent({
 				Load cartridge to enable the English translation patch.
 			</p>
 			<FilePickerButton onFileChange={onFileChange} />
+			<ReleaseLine />
 			<button
 				className='text-text-dim text-xs hover:text-gold'
 				onClick={clearAll}
@@ -218,7 +230,7 @@ function LoadedContent() {
 				</Button>
 			)}
 
-			<p className='text-text-faint text-xs'>Release {RELEASE_LABEL}</p>
+			<ReleaseLine />
 
 			<div className='flex gap-4'>
 				<button
