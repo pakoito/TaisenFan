@@ -21,7 +21,7 @@ import {
 } from '@/types/gamedata';
 import {getFactionConfig, getFactionLabel} from '@/utils/faction';
 import {EXPLAINERS} from '../explainers';
-import {cardIdForLord} from '../lord-card-map';
+import {cardIdForLord, setCardQuantity} from '../lord-card-map';
 
 const RARITY_OPTS = RARITIES.map(r => ({value: r, label: r}));
 const FACTION_OPTS = FACTIONS.map(f => ({value: f, label: getFactionLabel(f)}));
@@ -54,37 +54,6 @@ function withoutCopies(cards: CardCollection): Record<string, CardEntry> {
 		if (entry.flags) kept[id] = {...entry, quantity: 0};
 	}
 	return kept;
-}
-
-/**
- * Mutate the profile so the given card has `qty` copies. Collapsing the
- * `unlockAll` shorthand into explicit entries is necessary when the user
- * sets a single card to anything other than 1.
- */
-function setCardQuantity(
-	draft: SaveProfile,
-	allLords: LordCard[],
-	cardId: string,
-	qty: CardQuantity,
-	displayName: string,
-): void {
-	if (draft.cards.unlockAll) {
-		// Materialize the implicit "1 copy each" baseline before diverging.
-		const explicit: Record<string, CardEntry> = {};
-		for (const lord of allLords) {
-			const id = cardIdForLord(lord);
-			explicit[id] = {quantity: 1, name: lord.name};
-		}
-		draft.cards = {cards: explicit};
-	}
-	// Keep the entry's save flags: a card at 0 copies stays listed while it
-	// has any (the codec then writes them back unchanged).
-	const prev = draft.cards.cards[cardId];
-	if (qty === 0 && !prev?.flags) {
-		delete draft.cards.cards[cardId];
-	} else {
-		draft.cards.cards[cardId] = {...prev, name: displayName, quantity: qty};
-	}
 }
 
 /* ------------------------------------------------------------------------ */
@@ -406,9 +375,11 @@ export function Cards() {
 
 	if (!profile) return null;
 
-	const totalOwned = profile.cards.unlockAll
-		? lords.length
-		: Object.values(profile.cards.cards).filter(e => e.quantity > 0).length;
+	// Counted per lord, so profile keys with no lord (a stored profile's
+	// leftovers) are not counted.
+	const totalOwned = lords.filter(
+		l => effectiveQuantity(profile, cardIdForLord(l)) > 0,
+	).length;
 
 	return (
 		<div className='flex flex-col gap-4'>

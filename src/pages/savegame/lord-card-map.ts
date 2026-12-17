@@ -1,35 +1,66 @@
 /**
- * Bridge between lords.json (player-facing card data) and the
- * save-tools CARD_TABLE (binary save offsets).
+ * Bridge between lords.json (player-facing card data) and the save-tools
+ * CARD_TABLE (one row per ownership slot), and the Cards tab's edit of one
+ * card's count.
  *
- * lords.json identifies a card by `cardIndex` ("魏001", "蜀040", "LE001",
- * "Ex.008", "DS001", "群007"). CARD_TABLE keys cards by `cardId`
- * ("Wei-001", "Han-007", "LE-001", "EX-008", "DS-001").
- *
- * The two encodings agree on the faction + numeric suffix; we just
- * normalize the prefix.
+ * A lord finds its row by the game's CardId: lords.json `cardId` is the
+ * CARDDATA CardId, which CARD_TABLE keeps as `gameCardId`. The display
+ * prefixes do not line up for the special cards: lords.json "LE001" is Jia
+ * Xu (CardId 0x9006), CARD_TABLE "LE-01" is Cao Cao (CardId 0x9001); "DS001"
+ * is Kuai Yue, "DS-01" is Lady Guo.
  */
 
-import {CARD_BY_ID} from '@/save-tools';
+import type {
+	CardEntry,
+	CardQuantity,
+	CardTableEntry,
+	SaveProfile,
+} from '@/save-tools';
+import {CARD_BY_GAME_ID} from '@/save-tools/card-table';
 import type {LordCard} from '@/types/gamedata';
 
-const FACTION_PREFIX: Record<LordCard['faction'], string> = {
-	Wei: 'Wei',
-	Shu: 'Shu',
-	Wu: 'Wu',
-	Other: 'Han',
-	LE: 'LE',
-	EX: 'EX',
-	DS: 'DS',
-};
-
-/** Normalize lords.json cardIndex into the CARD_TABLE cardId form. */
-export function cardIdForLord(lord: LordCard): string {
-	const digits = lord.cardIndex.replace(/\D/g, '').padStart(3, '0');
-	return `${FACTION_PREFIX[lord.faction]}-${digits}`;
+/** The save-tools card entry (slot, profile key, name) for a lord. */
+export function cardTableEntryForLord(
+	lord: LordCard,
+): CardTableEntry | undefined {
+	return CARD_BY_GAME_ID[lord.cardId];
 }
 
-/** Look up the save-tools card entry (offset, no, name) for a lord. */
-export function cardTableEntryForLord(lord: LordCard) {
-	return CARD_BY_ID[cardIdForLord(lord)];
+/**
+ * The lord's profile key (CARD_TABLE `cardId`). A lord with no row gets a
+ * key the codec never writes, so editing it changes no slot.
+ */
+export function cardIdForLord(lord: LordCard): string {
+	return (
+		cardTableEntryForLord(lord)?.cardId ?? `CardId-${lord.cardId.toString(16)}`
+	);
+}
+
+/**
+ * Mutate the profile so the given card has `qty` copies. The `unlockAll`
+ * shorthand ("1 copy each") becomes explicit entries, one per lord, before a
+ * single card diverges from it.
+ */
+export function setCardQuantity(
+	draft: SaveProfile,
+	allLords: LordCard[],
+	cardId: string,
+	qty: CardQuantity,
+	displayName: string,
+): void {
+	if (draft.cards.unlockAll) {
+		const explicit: Record<string, CardEntry> = {};
+		for (const lord of allLords) {
+			explicit[cardIdForLord(lord)] = {quantity: 1, name: lord.name};
+		}
+		draft.cards = {cards: explicit};
+	}
+	// Keep the entry's save flags: a card at 0 copies stays listed while it
+	// has any (the codec then writes them back unchanged).
+	const prev = draft.cards.cards[cardId];
+	if (qty === 0 && !prev?.flags) {
+		delete draft.cards.cards[cardId];
+	} else {
+		draft.cards.cards[cardId] = {...prev, name: displayName, quantity: qty};
+	}
 }
