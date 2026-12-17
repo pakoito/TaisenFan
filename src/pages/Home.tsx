@@ -12,6 +12,7 @@ const WHATS_NEW: readonly string[] = [
 	"The DUELS list with its EASY, NORMAL and HARD medallions, the sage's training panel, and the CONQUEST map's gold, regions, goals and faction labels.",
 	"Card names: the plates under the cards in battle and on the CONQUEST map, and over your units, show the lords' names instead of two initials, and the card build and the deck pickers spell them out in mixed case.",
 	"The Card Gallery's card backs: the profile, stats and skill labels, and every card's name plate, redrawn on its side with the courtesy name in pinyin and the red epithet in English. The deck editor's sage select takes the same labels.",
+	"CONQUEST's month-start overview: REGIONS, COST and LORDS for every army, the INCOME, SPOILS, LOSSES, DEFENSE BONUS and EDICT BONUS pop-ups, and the armies' names in English in the messages and line-ups. A campaign begun on an older version keeps its old army names until its next stage.",
 	"After a battle: the sage's advice after a loss, the class cards from NOVICE CLASS to SHOGUN CLASS with MERIT and FAME, and the booster pack's prompt when you open a pack.",
 	'Stability: the patch now packs the game files exactly as the game reads them. A slip in that packing could corrupt memory when certain pictures loaded, and caused freezes and a crash in our test builds.',
 ];
@@ -118,7 +119,7 @@ export function Home() {
 					Pictures
 				</h3>
 				<p className='mt-2 text-center text-sm text-text-faint'>
-					1,733 pictures redrawn in English, in fonts drawn for this game.
+					1,735 pictures redrawn in English, in fonts drawn for this game.
 				</p>
 				<div className='mt-4 grid grid-cols-2 gap-6 md:grid-cols-4'>
 					<StatBlock label='Menus & Titles' value='23 Rows · 31 Titles' />
