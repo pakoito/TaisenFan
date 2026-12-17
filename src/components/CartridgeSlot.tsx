@@ -1,6 +1,7 @@
 import {useCallback, useRef} from 'react';
 import {Button} from '@/components/ui/button';
 import {Popover, PopoverContent, PopoverTrigger} from '@/components/ui/popover';
+import {RELEASE_LABEL} from '@/content/release-label';
 import type {RomStatus} from '@/contexts/rom-types';
 import {useRom} from '@/contexts/useRom';
 
@@ -216,6 +217,8 @@ function LoadedContent() {
 					Download English Patch
 				</Button>
 			)}
+
+			<p className='text-text-faint text-xs'>Release {RELEASE_LABEL}</p>
 
 			<div className='flex gap-4'>
 				<button
