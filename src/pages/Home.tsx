@@ -44,42 +44,23 @@ export function Home() {
 			{/* What's Translated */}
 			<section className='mx-auto mb-20 max-w-3xl'>
 				<InscriptionHeader>What's Translated</InscriptionHeader>
-				<h3 className='mt-8 text-center font-sans text-text-dim text-xs uppercase tracking-wider'>
-					Text
-				</h3>
-				<div className='mt-4 grid grid-cols-2 gap-6 md:grid-cols-4'>
-					<StatBlock label='Lord Cards' value='192 Lords' />
-					<StatBlock label='Sage Cards' value='20 Sages' />
-					<StatBlock label='Cutscenes & Tutorials' value='200 Scripts' />
-					<StatBlock label='Menu Text' value='460 Strings' />
-				</div>
-				<div className='mt-6 grid grid-cols-2 gap-6 md:grid-cols-4'>
-					<StatBlock label='Skill Descriptions' value='All 192' />
-					<StatBlock label='CONQUEST' value='6 Chapters' />
-					<StatBlock label='DUEL' value='80 CPU Decks' />
-					<StatBlock label='Glossary' value='92 Topics' />
-					<StatBlock label='Wi-Fi & Wireless' value='48 Messages' />
-				</div>
-				<h3 className='mt-10 text-center font-sans text-text-dim text-xs uppercase tracking-wider'>
-					Pictures
-				</h3>
-				<p className='mt-2 text-center text-sm text-text-faint'>
-					1,735 pictures redrawn in English, in fonts drawn for this game.
+				<p className='mx-auto mt-8 max-w-xl text-balance text-center font-serif text-gold-dim text-lg'>
+					Know what every card does before you play it.
 				</p>
-				<div className='mt-4 grid grid-cols-2 gap-6 md:grid-cols-4'>
-					<StatBlock label='Menus & Titles' value='23 Rows · 31 Titles' />
-					<StatBlock label='Round Buttons' value='35 Buttons' />
-					<StatBlock label='Battle Screens' value='Board & Line-up' />
-					<StatBlock label='Results & Mastery' value='96 Mastery Titles' />
+				<div className='mt-6 grid grid-cols-2 gap-6 md:grid-cols-3'>
+					<StatBlock label='Every Skill Described' value='Command 192 Lords' />
+					<StatBlock label='Tactics & Formations' value='Counsel of 20 Sages' />
+					<StatBlock label='Cutscenes & Tutorials' value='Follow the Story' />
+					<StatBlock label='CONQUEST' value='Six Chapters of War' />
+					<StatBlock label='DUEL' value='80 Decks to Beat' />
+					<StatBlock
+						label='Glossary · 92 Topics'
+						value='The Rules, Explained'
+					/>
 				</div>
-				<div className='mt-6 grid grid-cols-2 gap-6 md:grid-cols-4'>
-					<StatBlock label='Card Gallery' value='212 Card Names' />
-					<StatBlock label='Name Plates' value='1,447 Plates' />
-					<StatBlock label='DUELS List' value='Easy · Normal · Hard' />
-					<StatBlock label='CONQUEST Map' value='Gold · Regions · Goals' />
-					<StatBlock label='Card Backs' value='93 Epithets' />
-					<StatBlock label='After Battle' value='Class Cards' />
-				</div>
+				<p className='mx-auto mt-6 max-w-xl text-balance text-center text-text-faint text-xs leading-relaxed'>
+					Also in English: the menus, and the Wi-Fi and wireless messages.
+				</p>
 			</section>
 
 			{/* Game Data */}
